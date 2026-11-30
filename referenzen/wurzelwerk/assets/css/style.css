@@ -290,3 +290,6 @@ h1, h2, h3, .big, .logo, .btn, .k-w, .k-w2, .eyebrow { font-family: G, I, sans-s
 .op-cta.show { pointer-events: auto; }
 .op-cta p { font: 600 clamp(20px, 2.4vw, 32px)/1.25 I, sans-serif; color: var(--off); }
 @media (max-width: 700px) { .op-h, .op-tag { bottom: 104px; } }
+
+/* Funktionscheck 30.11.: geschlossenes Menü unsichtbar */
+:root:not(.menu-open) .menu { visibility: hidden; transition: opacity .35s, transform .45s cubic-bezier(.7,0,.2,1), visibility 0s linear .45s; }
