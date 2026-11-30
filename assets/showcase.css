@@ -140,3 +140,7 @@
   .pb-head h3 span { display: block; font-size: 16px; margin-top: 4px; }
   .pb-title { margin-bottom: 14px; }
 }
+/* Funktionscheck 30.11.: lange Demo-Titel in der Browserleiste verbreiterten die Seite mobil (473 px bei 390 px) */
+.sc-bar { min-width: 0; overflow: hidden; }
+.sc-url { position: relative; min-width: 0; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+@media (max-width: 860px) { .sc-browser::before { inset: -30px 0 auto; } } /* Glanz nicht über den Bildschirmrand hinaus */

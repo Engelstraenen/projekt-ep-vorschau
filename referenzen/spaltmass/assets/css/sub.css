@@ -1,5 +1,5 @@
 /* Unterseiten: gleiche Farbwelt, ruhiger Lesefluss, Visuals groß. Variablen kommen aus style.css */
-@view-transition{navigation:auto}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
 body.sub{overflow-x:hidden}
 .sub .nav{background:rgba(var(--bg-rgb),.86);backdrop-filter:blur(8px)}

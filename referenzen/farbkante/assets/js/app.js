@@ -74,13 +74,13 @@
       v.addEventListener('loadeddata', function () { ok = true; (own ? box : stage).classList.add('has-vid'); });
       v.load(); var pr = v.play && v.play(); if (pr && pr.then) pr.then(function () { v.pause(); }).catch(function () {});
     }
-    var want = 0, cur = 0;
+    var want = 0, cur = 0, last = -1;
     return function (p, z) {
       if (z != null) box.style.setProperty('--z', z);
       if (ok && v.duration) {
         want = from + (Math.min(to || v.duration, v.duration - .05) - from) * p;
         cur += (want - cur) * .35;
-        if (Math.abs(v.currentTime - cur) > .02) v.currentTime = cur;
+        if (Math.abs(cur - last) > .002) { last = cur; if (Math.abs(v.currentTime - cur) > .02) v.currentTime = cur; }
       }
     };
   }

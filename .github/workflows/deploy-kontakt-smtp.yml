@@ -1,0 +1,106 @@
+# Lädt nur das Kontakt-SMTP (kontakt.php, inc/smtp.php).
+# Zugangsdaten liegen nur in TARGET/.smtp-private/ (per .htaccess gesperrt), nicht im Repo.
+# Kein Voll-Deploy, nichts wird gespiegelt oder gelöscht außer einer versehentlichen
+# Webroot-Kopie von projektex-smtp.php.
+# Secrets: IONOS_SFTP_* (bestehend) und SMTP_ANFRAGEN_PASSWORT (nicht im Repo).
+name: Deploy Kontakt-SMTP (projektex.de)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Nur prüfen, nichts hochladen"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-ionos
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: SMTP-Dateien und Konfig hochladen
+        env:
+          HOST: ${{ secrets.IONOS_SFTP_HOST }}
+          USER: ${{ secrets.IONOS_SFTP_USER }}
+          PASS: ${{ secrets.IONOS_SFTP_PASSWORD }}
+          TARGET: ${{ secrets.IONOS_SFTP_PATH }}
+          KNOWN: ${{ secrets.IONOS_SFTP_KNOWN_HOSTS }}
+          SMTP_PASS: ${{ secrets.SMTP_ANFRAGEN_PASSWORT }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          set +x
+          set -euo pipefail
+          if [ -z "${SMTP_PASS:-}" ]; then
+            echo "Secret SMTP_ANFRAGEN_PASSWORT fehlt"
+            exit 1
+          fi
+          test -f kontakt.php
+          test -f inc/smtp.php
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          mkdir -p ~/.ssh
+          printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+          umask 077
+          export CFG="$RUNNER_TEMP/projektex-smtp.php"
+          python3 - <<'PY'
+          import os, pathlib
+          pw = os.environ["SMTP_PASS"]
+          def php_str(s: str) -> str:
+              return s.replace("\\", "\\\\").replace("'", "\\'")
+          path = pathlib.Path(os.environ["CFG"])
+          path.write_text(
+              "<?php\n"
+              "return [\n"
+              "  'host' => 'smtp.ionos.de',\n"
+              "  'port' => 587,\n"
+              "  'secure' => 'starttls',\n"
+              "  'user' => 'anfragen@projektex.de',\n"
+              "  'pass' => '" + php_str(pw) + "',\n"
+              "  'from' => 'anfragen@projektex.de',\n"
+              "  'to' => 'kontakt@projektex.de',\n"
+              "];\n"
+          )
+          os.chmod(path, 0o600)
+          PY
+          TARGET_NORM="${TARGET%/}"
+          if [ "$DRY" = "true" ]; then
+            echo "Probelauf: kontakt.php und inc/smtp.php ins Webroot. Konfig nur nach TARGET/.smtp-private/ (htaccess). Webroot-Kopie projektex-smtp.php wuerde entfernt. Nichts hochgeladen."
+            exit 0
+          fi
+          umask 077
+          export HTACCESS="$RUNNER_TEMP/smtp-private-htaccess"
+          echo Require all denied > "$HTACCESS"
+          # Kein Upload nach TARGET/../ : dieser Pfad landete im Webroot.
+          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; mkdir ${TARGET_NORM}/.smtp-private; put $HTACCESS -o ${TARGET_NORM}/.smtp-private/.htaccess; put $CFG -o ${TARGET_NORM}/.smtp-private/projektex-smtp.php; chmod 600 ${TARGET_NORM}/.smtp-private/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST"
+          # Versehentliche Webroot-Kopie entfernen (existiert nicht mehr: lftp-Fehler ignorieren)
+          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; set cmd:fail-exit no; rm -f ${TARGET_NORM}/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST" || true
+          echo "Upload fertig (Konfig nur in .smtp-private, Webroot-Kopie entfernt)."
+
+      - name: "HTTP-Prüfung: Konfig nicht öffentlich, Formular-Skript erreichbar"
+        if: ${{ inputs.dry_run == false }}
+        run: |
+          set +x
+          set -euo pipefail
+          sleep 8
+          code=$(curl -sS -o /tmp/smtp-cfg-body -w '%{http_code}' --max-time 20 https://projektex.de/projektex-smtp.php || true)
+          if [ "$code" = "200" ]; then
+            echo "Konfigurationsdatei ist im Webroot erreichbar (HTTP 200), Abbruch"
+            exit 1
+          fi
+          echo "Konfig /projektex-smtp.php nicht lesbar (Status ${code})"
+          code2=$(curl -sS -o /tmp/smtp-priv-body -w '%{http_code}' --max-time 20 https://projektex.de/.smtp-private/projektex-smtp.php || true)
+          if [ "$code2" = "200" ]; then
+            echo "Konfig in .smtp-private ist öffentlich erreichbar (HTTP 200), Abbruch"
+            exit 1
+          fi
+          echo "Konfig /.smtp-private/projektex-smtp.php nicht lesbar (Status ${code2})"
+          curl -sS -o /dev/null -w 'inc/smtp.php %{http_code}\n' --max-time 20 https://projektex.de/inc/smtp.php

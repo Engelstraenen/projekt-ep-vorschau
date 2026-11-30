@@ -41,12 +41,12 @@ export function uebersicht(S) {
   const groups = [['Lager', wo((m) => m.ort_3d.startsWith('lager:') && m.status === 'eingestempelt')], ['Pause', wo((m) => m.status === 'pause')], ['Office', wo((m) => m.ort_3d.startsWith('office:') && m.status === 'eingestempelt')], ['Mobil', wo((m) => m.ort_3d === 'mobil')], ['Nicht da', wo((m) => !['eingestempelt', 'pause'].includes(m.status))]];
   return { title: `Guten Tag, ${esc(me?.vorname || 'Markus')}`, sub: `Do 29.10.2026 · ${S.jetzt} Demo-Uhr · wer da ist, was Lager und Versand brauchen und was rot ist`,
     act: `<a class="btn" href="${LINKS.lager}">${ic('map')}Im Lager ansehen</a><a class="btn p" href="#/plan">${ic('cal')}Schichtplan</a>`,
-    html: `<div class="grid g4">
+    html: `${teamCards(S)}
+    <div class="grid g4" style="margin-top:16px">
       <div class="card stat"><span class="lbl">Eingestempelt</span><b>${k.eingestempelt}</b><small>von ${k.gesamt} · ${k.anwesend} im Betrieb</small></div>
       <div class="card stat"><span class="lbl">Pause</span><b>${k.pause}</b><small>${esc(wo((m) => m.status === 'pause').map((m) => m.anzeige).join(', ') || '–')}</small></div>
       <div class="card stat ${k.krank ? 'bad' : ''}"><span class="lbl">Abwesend</span><b>${k.krank + k.urlaub}</b><small>${k.krank} krank · ${k.urlaub} Urlaub</small></div>
       <div class="card stat"><span class="lbl">Später</span><b>${k.spaeter}</b><small>Spätschicht ab 14:00</small></div></div>
-    ${teamCards(S)}
     <div class="grid g21" style="margin-top:16px">
       <div class="grid" style="align-content:start">
         <div class="card"><div class="ch"><h2>Bedarf je Station</h2><span class="lbl">aus Versand & WWS</span><div class="r"><a class="jump" href="${LINKS.lager}">${ic('pin')}3D-Lager</a></div></div>

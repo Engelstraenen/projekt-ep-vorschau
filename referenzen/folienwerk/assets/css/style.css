@@ -457,3 +457,13 @@ h2{font-size:clamp(34px,4.6vw,72px)}
 .calc select{width:100%;min-width:0}
 
 .sub-split.noimg{grid-template-columns:1fr;max-width:760px}
+
+/* Musterfächer: eigene Links an der Beschriftung (nicht überlappend), Handy offen als Liste */
+.blade{transform:translateY(var(--ty,0px)) rotate(var(--r,0deg)) translateX(var(--lift,0px))}
+.blade-go{position:absolute;right:3%;top:50%;width:calc(var(--L) * .3);height:calc(var(--L) * .04 + 8px);transform:translateY(-50%) rotate(calc(-1 * var(--r,0deg)));border-radius:8px;z-index:2}
+.blade-go:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.fan.compact .blade-go,.fan.mob:not(.open) .blade-go{visibility:hidden}
+.fan.mob:not(.open) .blade{cursor:pointer}
+.fan.list .blade{transition:transform .45s var(--ease),filter .4s}
+.fan.list .blade-go{inset:0;width:auto;height:auto;transform:none;border-radius:inherit}
+.fan.list .blade span{display:block}

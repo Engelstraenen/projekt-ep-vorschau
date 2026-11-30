@@ -41,21 +41,29 @@ const CH = [
   { id: 'angebot', f: 'Lackschutz klar', t: 'Angebot', sw: 'klar' }
 ];
 const fan = $('#fan'), bladesEl = $('#fanBlades'), label = $('#fanLabel');
+/* Jede Folie ist eine sichtbare Fläche (div) mit einem eigenen, nicht überlappenden Link an der Beschriftung.
+   Handy: geschlossen nur Bild (Antippen öffnet), offen als antippbare Liste untereinander. */
+const goTo = (a, e) => { setTimeout(() => { fan.classList.remove('open'); layoutFan(); }, 0); };
 const blades = CH.map((c, i) => {
-  const b = document.createElement('a');
+  const b = document.createElement('div');
   b.className = 'blade' + (c.light ? ' light' : '');
-  b.href = '#' + c.id;
-  b.setAttribute('aria-label', String(i + 1).padStart(2, '0') + ' ' + c.t + ' – Folie ' + c.f);
-  b.innerHTML = '<i class="sw sw-' + c.sw + '"></i><span>' + String(i + 1).padStart(2, '0') + ' · ' + c.t + '</span>';
+  const name = String(i + 1).padStart(2, '0') + ' · ' + c.t;
+  b.innerHTML = '<i class="sw sw-' + c.sw + '"></i><span aria-hidden="true">' + name + '</span>';
+  const a = document.createElement('a');
+  a.className = 'blade-go'; a.href = '#' + c.id;
+  a.setAttribute('aria-label', String(i + 1).padStart(2, '0') + ' ' + c.t + ' – Folie ' + c.f);
+  a.addEventListener('click', e => goTo(a, e));
+  b.appendChild(a);
   bladesEl.appendChild(b);
   b.addEventListener('click', e => {
-    if (fan.classList.contains('compact') && mobile() && !fan.classList.contains('open')) { e.preventDefault(); fan.classList.add('open'); layoutFan(); return; }
-    setTimeout(() => { fan.classList.remove('open'); layoutFan(); }, 0);
+    if (e.target.closest('.blade-go')) return;
+    if (mobile() && !fan.classList.contains('open')) { openFan(); return; }
+    if (!fan.classList.contains('compact')) a.click();
   });
   return b;
 });
+function openFan() { fan.classList.add('open'); layoutFan(); const f = $('.blade-go', fan); f && f.focus({ preventScroll: true }); }
 label.setAttribute('role', 'button'); label.tabIndex = 0; label.setAttribute('aria-label', 'Musterfächer öffnen');
-const openFan = () => { fan.classList.add('open'); layoutFan(); };
 label.addEventListener('click', openFan); $('#fanHit').addEventListener('click', openFan); label.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openFan(); } });
 fan.addEventListener('click', e => { if (e.target === fan && fan.classList.contains('open')) { fan.classList.remove('open'); layoutFan(); } });
 addEventListener('keydown', e => { if (e.key === 'Escape' && fan.classList.contains('open')) { fan.classList.remove('open'); layoutFan(); } });
@@ -64,16 +72,22 @@ let A = 0, openT = reduce ? 1 : 0, lastLab = -1;
 function layoutFan() {
   const m = mobile(), open = fan.classList.contains('open');
   const compact = fan.classList.contains('compact');
+  const list = m && open;
   let L = open ? (m ? innerWidth * .9 : Math.min(innerWidth * .6, 900)) : (m ? innerWidth * .8 : Math.min(innerWidth * .58, 860));
   if (land()) L = open ? innerHeight * 1.25 : innerHeight * .95;
+  const TOP = 84, GAP = 8;
+  if (list) L = Math.min(innerWidth * .9, 560, ((innerHeight - TOP - 24) / CH.length - GAP) / .14);
+  fan.classList.toggle('mob', m); fan.classList.toggle('list', list);
   const s = open ? 1 : compact ? (m ? .4 : .34) : 1;
-  const px = open ? (m ? 18 : innerWidth * .06) : compact ? (m ? 14 : 30) : (m ? -innerWidth * .04 : innerWidth * .02);
-  const py = open ? (m ? innerHeight * .12 : innerHeight * .1) : compact ? (m ? 24 : 34) : (m ? -10 : -innerHeight * .02);
+  const px = list ? (innerWidth - L) / 2 : open ? (m ? 18 : innerWidth * .06) : compact ? (m ? 14 : 30) : (m ? -innerWidth * .04 : innerWidth * .02);
+  const py = list ? innerHeight - TOP - L * .07 : open ? (m ? innerHeight * .12 : innerHeight * .1) : compact ? (m ? 24 : 34) : (m ? -10 : -innerHeight * .02);
   fan.style.setProperty('--L', L + 'px'); fan.style.setProperty('--s', s); fan.style.setProperty('--px', px + 'px'); fan.style.setProperty('--py', py + 'px');
   const F = open ? -6 : compact ? -10 : -4, S = open ? (m ? 8.4 : 8.6) : compact ? (m ? 4 : 4.4) : (m ? 3.2 : 3.4);
   blades.forEach((b, i) => {
     let r, z, lift = 0;
-    if (open) { r = F - i * S; z = 50 - i; }
+    let ty = 0;
+    if (list) { r = 0; z = 50 - i; ty = i * (L * .14 + GAP); }
+    else if (open) { r = F - i * S; z = 50 - i; }
     else {
       const d = i - A;
       if (d >= 0) { r = F - d * S * openT; z = 100 - Math.round(d * 3); }
@@ -82,9 +96,9 @@ function layoutFan() {
     }
     b.style.setProperty('--r', r.toFixed(2) + 'deg');
     b.style.setProperty('--lift', lift.toFixed(1) + 'px');
+    b.style.setProperty('--ty', ty.toFixed(1) + 'px');
     b.style.zIndex = z;
     b.classList.toggle('act', Math.round(A) === i);
-    b.tabIndex = 0;
   });
   const k = Math.round(A);
   if (k !== lastLab) { lastLab = k; const c = CH[k]; label.innerHTML = '<small>Aktuelle Folie</small><b>' + c.f + '</b><i>' + String(k + 1).padStart(2, '0') + ' · ' + c.t + '</i>'; }
@@ -210,7 +224,6 @@ $('#phSend').addEventListener('click', () => { track.forEach(t => t.classList.ad
 const jump = id => { const t = document.getElementById(id); if (!t) return false; scrollTo({ top: id === 'start' ? 0 : t.getBoundingClientRect().top + scrollY, behavior: reduce ? 'auto' : 'smooth' }); history.replaceState(null, '', '#' + id); return true; };
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="#"]'); if (!a) return;
-  if (a.classList.contains('blade') && fan.classList.contains('compact') && mobile() && !fan.classList.contains('open')) return;
   if (jump(a.getAttribute('href').slice(1))) e.preventDefault();
 });
 

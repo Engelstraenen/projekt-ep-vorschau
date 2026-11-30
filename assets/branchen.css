@@ -111,3 +111,4 @@
 .bx2-body img { width: min(620px, 100%); height: auto; border-radius: 14px; display: block; }
 .bx2-body p { color: #3A3A3C; margin-top: 10px; max-width: 60ch; }
 @media (max-width: 640px) { .bx2-body { padding-left: 4px; } .bx2-th { width: 72px; flex-basis: 72px; } }
+.lp .split > * { min-width: 0; } /* Tabellen scrollen in ihrem Rahmen statt die Seite zu verbreitern (Funktionscheck 30.11.) */
