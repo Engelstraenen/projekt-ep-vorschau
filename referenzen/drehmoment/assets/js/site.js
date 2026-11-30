@@ -47,7 +47,7 @@ function tick() {
     if (F === f1 && p < .02) p = Math.max(p, intro * .1);
     F.sec.style.setProperty('--p', p);
     F.ziel = p; F.ist += (F.ziel - F.ist) * .18;
-    if (F.v && F.v.readyState >= 2 && F.v.duration) { const t = F.ist * (F.v.duration - .05); if (Math.abs(F.v.currentTime - t) > .03) F.v.currentTime = t; }
+    if (F.v && F.v.readyState >= 2 && F.v.duration) { const t = F.ist * (F.v.duration - .05); if (F.st === undefined || Math.abs(F.st - t) > .002) { F.st = t; if (Math.abs(F.v.currentTime - t) > .03) F.v.currentTime = t; } }
     for (const x of F.t) x.e.classList.toggle('an', p >= x.a && p <= x.b);
     if (F !== f1 || p > .5) { hudAn = true; hud && hudSetzen(F.sec.id, F === f1 ? (p - .5) * 2 : p); }
     if (F === f1) $('.hero-text', F.sec)?.classList.toggle('aus', p > .3);
