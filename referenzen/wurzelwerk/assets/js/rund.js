@@ -124,7 +124,7 @@
       if (!c) return;
       if (film && i === cur) {
         var d = c.v.duration || 5, want = (o.rev ? 1 - tt : tt) * (d - .05);  /* rev: Film endet genau auf dem Storyboard-Foto der nächsten Station */
-        if (Math.abs(c.v.currentTime - want) > .02 && !c.v.seeking) c.v.currentTime = want;
+        if (!(Math.abs(c.v._w - want) <= .02)) { c.v._w = want; c.v._p = true; } if (c.v._p && !c.v.seeking) { c.v._p = false; if (Math.abs(c.v.currentTime - want) > .02) c.v.currentTime = want; }  /* nur bei Scrollwechsel suchen */
         c.v.style.opacity = (last ? 1 : 1 - seg(tt, .9, 1)).toFixed(3);
         c.v.style.transform = 'translate3d(' + (drift * (1 - tt)).toFixed(2) + '%,0,0) scale(1.05)';
       } else c.v.style.opacity = 0;
@@ -274,7 +274,7 @@
     var src = 'assets/vid/rund/f' + (j + 1) + (port ? '-p' : '') + '.mp4?v=' + VER;
     if (g.src === src) return; g.src = src; g.ok = false;
     g.v.onseeked = function () { filmTick(); };
-    g.v.onloadeddata = function () { g.ok = true; if (j < curSeg) g.v.currentTime = Math.max(0, g.v.duration - .034); if (!filmOn) { filmOn = true; stage.classList.add('filmon'); } filmTick(); };
+    g.v.onloadeddata = function () { g.ok = true; g.v._w = NaN; if (j < curSeg) g.v.currentTime = Math.max(0, g.v.duration - .034); if (!filmOn) { filmOn = true; stage.classList.add('filmon'); } filmTick(); };
     fetch(src).then(function (r) { return r.blob(); }).then(function (bl) {
       if (g.src !== src) return;
       if (g.url) URL.revokeObjectURL(g.url); g.url = URL.createObjectURL(bl);
@@ -298,7 +298,7 @@
     curSeg = i; loadSeg(i); loadSeg(i + 1); loadSeg(i + 2); if (i > 0) loadSeg(i - 1);
     var g = segs[i]; if (!g.ok) return;  /* Datei noch nicht da: bisheriges Bild bleibt stehen */
     var d = g.v.duration || (T[i + 1] - T[i]), t = clamp(x * d, 0, d - .034);
-    if (Math.abs(g.v.currentTime - t) > .015 && !g.v.seeking) g.v.currentTime = t;
+    if (!(Math.abs(g.v._w - t) <= .015)) { g.v._w = t; g.v._p = true; } if (g.v._p && !g.v.seeking) { g.v._p = false; if (Math.abs(g.v.currentTime - t) > .015) g.v.currentTime = t; }  /* nur bei Scrollwechsel suchen */
     if (shown !== i && g.v.seeking) return;  /* erst umschalten, wenn das neue Bild steht */
     if (shown !== i) { segs.forEach(function (h, j) { h.v.style.opacity = j === i ? 1 : 0; }); shown = i; }
   }
