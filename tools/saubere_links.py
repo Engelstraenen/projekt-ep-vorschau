@@ -23,6 +23,7 @@ def sauber(datei, u):
     if ziel == 'index.html': neu = posixpath.relpath('.', basis) + '/'
     elif ziel.endswith('/index.html'): neu = posixpath.relpath(posixpath.dirname(ziel), basis) + '/'
     else: neu = posixpath.relpath(ziel[:-5], basis)
+    if neu == '.': neu = '../' + posixpath.basename(ziel[:-5])  # branchen.html aus branchen/: nicht auf den Ordner zeigen
     if neu == './' and datei == 'index.html' and frag: neu = ''  # index.html#x auf der Startseite -> #x
     return neu + (qs + q if qs else '') + (sep + frag if sep else '')
 def main():

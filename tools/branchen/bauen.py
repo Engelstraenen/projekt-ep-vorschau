@@ -9,7 +9,7 @@ Seitenrahmen (Kopf, Menue, Fuss) wird aus prozess.html bzw. leistungen/websites.
 Handgeschriebene Inhalte zwischen <!--inhalt-start--> und <!--inhalt-ende--> bleiben erhalten.
   --variante v2|v3  nur fuer die Vorschau: andere Kartenansicht (schreibt nach --ziel, nicht ins Repo)
 """
-import os, re, json, html, sys, argparse, datetime
+import posixpath, os, re, json, html, sys, argparse, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 D = json.load(open(os.path.join(ROOT, 'tools', 'branchen', 'branchen.json'), encoding='utf-8'))
 PR37 = '/workspace/pex-seo'  # Quelle fuer den ersten Uebernahmelauf der 7 SEO-Seiten aus PR #37
@@ -44,6 +44,9 @@ def shell(tpl, pre):
     body = s[s.index('<body>'):s.index('<main id="main">')].replace(' aria-current="page"', '')
     foot = s[s.index('</main>') + 7:]
     foot = foot[:foot.index('<script')]
+    if pre == '../' and '/' in tpl:  # Rahmen aus leistungen/: Geschwister-Links (ohne .html) auf ../leistungen/ umstellen
+        sib = lambda x: re.sub(r'href="(?![a-z][a-z0-9+.-]*:|/|#|\.)([^"]+)"', lambda m: 'href="../' + posixpath.dirname(tpl) + '/' + m.group(1) + '"', x)
+        body, foot = sib(body), sib(foot)
     scripts = ''.join('<script src="' + pre + 'assets/' + x + '" defer></script>\n' for x in
                       ('nav.js', 'vendor/cookieconsent/cookieconsent.umd.js', 'consent.js', 'ep-fx.js', 'rubriken.js', 'branchen.js'))
     return head, body, foot, scripts
