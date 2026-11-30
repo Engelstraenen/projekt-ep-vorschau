@@ -135,7 +135,7 @@ function frame() {
     const o = s === ph || s.el.classList.contains('last') ? clamp((s.vis - 0.25) / 0.6) : 0;
     s.ly.style.opacity = o.toFixed(3); s.ly.style.visibility = o > 0.002 ? 'visible' : 'hidden';
     if (!reduce) s.ly.style.transform = `scale(${(1.06 - 0.06 * o + 0.02 * s.t).toFixed(4)})`;
-    if (s.vid) { if (o > 0.05 && s.vid.paused) s.vid.play().catch(() => {}); else if (o <= 0.05 && !s.vid.paused) s.vid.pause(); }
+    if (s.vid) { const an = o > 0.05; if (an !== s.vOn) { s.vOn = an; if (an) s.vid.play().catch(() => { s.vOn = undefined; }); else s.vid.pause(); } }
   });
 
   /* Spur + Punkt (im gezoomten Bild mitgeführt) */
