@@ -36,6 +36,16 @@ DirectoryIndex index.html
   # Branchen-Hub: /branchen/ (mit Schraegstrich) -> /branchen, sonst stimmen relative Links nicht
   RewriteRule ^branchen/$ /branchen [R=301,L]
 
+  # 3b) .html-Doppel der Hauptseiten dauerhaft auf die saubere Adresse (SEO-Lauf 28.11.2026).
+  #     Nur Wurzel, leistungen/ und branchen/ sowie referenzen/index.html; Referenz-Websites und Demos behalten .html.
+  #     THE_REQUEST statt URI: greift nur bei echten Aufrufen, nicht nach der internen Umschreibung in 4) (keine Schleife).
+  RewriteCond %{THE_REQUEST} \s/+index\.html[?\s]
+  RewriteRule ^ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+referenzen/index\.html[?\s]
+  RewriteRule ^ /referenzen/ [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+(?!404\.html)((?:leistungen/|branchen/)?[^/?\s.]+)\.html[?\s]
+  RewriteRule ^ /%1 [R=301,L,NE]
+
   # 4) Saubere URLs: /faq -> faq.html (passend zu den Canonical-Tags).
   #    Ohne "!-d": /branchen (Seite branchen.html UND Ordner branchen/) liefert die Seite statt 403.
   RewriteCond %{REQUEST_FILENAME}.html -f

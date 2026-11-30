@@ -56,6 +56,10 @@ def page(tpl, pre, title, desc, url, ld, main):
     head = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="' + url + '">', head)
     head = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="' + SITE + '/assets/og/websites.jpg">', head)
     head = re.sub(r'<meta property="og:image:alt" content="[^"]*">', '<meta property="og:image:alt" content="Website-Beispiele nach Branche">', head)
+    qs = re.findall(r'<details><summary>(.*?)</summary>(.*?)</details>', main, re.S)  # sichtbare FAQ -> FAQPage (SEO-Lauf 28.11.)
+    if qs and '@graph' in ld:
+        txt = lambda x: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).replace(' ,', ',').replace(' .', '.').strip()
+        ld['@graph'].append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [{'@type': 'Question', 'name': txt(q), 'acceptedAnswer': {'@type': 'Answer', 'text': txt(a)}} for q, a in qs]})
     head += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')) + '</script>\n'
     return head + '</head>\n' + body + '<main id="main">\n' + main + '\n</main>' + foot + scripts + '</body>\n</html>\n'
 
@@ -87,7 +91,7 @@ def karte(ref, pre, mit_branche=True):
                 '<div class="bx2-body"><img src="' + img + '" alt="Startseite von ' + E(r['name']) + '" width="960" height="600" loading="lazy" decoding="async"><p>' + E(r['kurz']) + '</p>'
                 '<p class="bx-acts"><a class="btn small" href="' + href + '" target="_blank" rel="noopener">Website öffnen ↗</a>' + (('<a class="bx-sec" href="' + bh + '">Zur Branchenseite</a>') if bh else '') + '</p></div></details></li>')
     return ('<li class="bx-card"><a class="bx-link" href="' + href + '" target="_blank" rel="noopener"' + attrs + '>'
-            '<span class="bx-img' + ph + '"><img src="' + img + '" alt="" width="960" height="600" loading="lazy" decoding="async"></span>'
+            '<span class="bx-img' + ph + '" aria-hidden="true"><img src="' + img + '" alt="Startseite von ' + E(r['name']) + '" width="960" height="600" loading="lazy" decoding="async"></span>'
             '<span class="bx-t"><b>' + E(r['name']) + '</b><small>' + E(r['label']) + '</small></span>'
             '<span class="bx-badge bx-' + r['art'] + '">' + BADGE[r['art']] + '</span></a></li>')
 
@@ -118,7 +122,7 @@ def jump(items):
             ''.join('<li><a href="#%s"><span class="rb-nr">%02d</span>%s</a></li>' % (i_d, n + 1, E(t)) for n, (i_d, t) in enumerate(items)) + '</ol></div></nav>')
 
 DLG = ('<dialog class="bx-dlg" id="bx-dlg" aria-labelledby="bx-dlg-h"><div class="bx-dlg-in"><button class="bx-x" type="button" aria-label="Schließen">×</button>'
-       '<span class="bx-dlg-img"><img alt="" width="960" height="600"></span><div class="bx-dlg-t"><p class="bx-dlg-k"><span class="bx-badge"></span><span class="bx-dlg-l"></span></p>'
+       '<span class="bx-dlg-img"><img alt="Vorschau der gewählten Website" width="960" height="600"></span><div class="bx-dlg-t"><p class="bx-dlg-k"><span class="bx-badge"></span><span class="bx-dlg-l"></span></p>'
        '<h2 id="bx-dlg-h"></h2><p class="bx-dlg-p"></p><p class="bx-acts"><a class="btn" target="_blank" rel="noopener">Website öffnen ↗</a><a class="bx-sec">Zur Branchenseite</a></p></div></div></dialog>')
 
 def preserved(path, key):
@@ -192,16 +196,16 @@ for g in gruppen:
         img = REFS[refs[0]]['bild'] if refs else ''
         names = ', '.join(REFS[r]['name'] for r in refs) if refs else 'Beispiel folgt'
         ph = ' is-phone' if '-480' in img else ''
-        items.append('<li class="bx-card bx-branche"><a class="bx-link" href="branchen/website-' + b['slug'] + '.html"><span class="bx-img' + ph + (' bx-noimg' if not img else '') + '">' +
-                     (('<img src="' + img + '" alt="" width="960" height="600" loading="lazy" decoding="async">') if img else '<span aria-hidden="true">' + E(b['name'][:1]) + '</span>') +
+        items.append('<li class="bx-card bx-branche"><a class="bx-link" href="branchen/website-' + b['slug'] + '.html"><span class="bx-img' + ph + (' bx-noimg' if not img else '') + '" aria-hidden="true">' +
+                     (('<img src="' + img + '" alt="Website-Beispiel für ' + E(b['name']) + '" width="960" height="600" loading="lazy" decoding="async">') if img else '<span aria-hidden="true">' + E(b['name'][:1]) + '</span>') +
                      '</span><span class="bx-t"><b>' + E(b['name']) + '</b><small>' + E(names) + '</small></span></a></li>')
     secs.append('<section class="block bx-group" id="' + g['id'] + '" aria-labelledby="h-' + g['id'] + '"><div class="bx-gh"><h2 id="h-' + g['id'] + '">' + E(g['name']) + '</h2><p>' + E(g['text']) + '</p></div>'
                 '<ul class="bx-grid" role="list">' + ''.join(items) + '</ul></section>')
 hub_rest = preserved('branchen.html', 'hub') or ''
 if hub_rest.startswith('<!--meta'): hub_rest = hub_rest[hub_rest.index('-->') + 3:]
 hub_rest = hub_rest.replace('<section class="block lp"', '<section class="block lp"') if 'lp wrap' not in hub_rest else hub_rest
-title = 'Websites nach Branche: Handwerk, Gastro, Sport & mehr | PROJEKT EX'
-desc = 'Branchen-Websites von PROJEKT EX: Handwerk, Gebäudeservice, Garten, Fahrzeuge, Gastronomie, Sport, Handel und mehr. Jede Branche mit Live-Beispiel zum Ausprobieren.'
+title = 'Websites nach Branche aus Ratingen & NRW | PROJEKT EX'
+desc = 'Branchen-Websites von PROJEKT EX aus Ratingen: Handwerk, Gebäudeservice, Garten, Fahrzeuge, Gastronomie, Sport und Handel. Jede Branche mit Live-Beispiel.'
 main = ('  ' + crumbs('', [('Branchen', '')]) + '\n  ' + hero('Branchen', 'Websites für eure Branche', 'Jede Branche hat eigene Fragen, die eine Website beantworten muss. Wählt eure Branche und probiert die passende Beispiel-Website live aus. Neue Branchen kommen laufend dazu.') +
         '\n  ' + jump([('top-referenzen', 'Top')] + [(g['id'], g['name'].split(',')[0].split(' und ')[0]) for g in gruppen]) + '\n  ' + top('') + '\n  ' + '\n  '.join(secs) +
         '\n  <p class="bx-alle"><a class="btn ghost" href="referenzen/">Alle Referenzen ansehen</a></p>' +
@@ -220,7 +224,7 @@ for g in gruppen:
 xg = D['extra_gruppe']
 secs.append('<section class="block bx-group bx-extra" id="' + xg['id'] + '" aria-labelledby="h-' + xg['id'] + '"><div class="bx-gh"><h2 id="h-' + xg['id'] + '">' + E(xg['name']) + '</h2><p>' + E(xg['text']) +
             ' <a href="../leistungen/websites.html">Websites</a> · <a href="../leistungen/apps.html">Apps</a></p></div>' + liste(D['shops_apps'], '../') + '</section>')
-title = 'Referenzen nach Branche: Website-Beispiele | PROJEKT EX'
+title = 'Referenzen: Website-Beispiele aus Ratingen | PROJEKT EX'
 desc = 'Alle Website-Referenzen von PROJEKT EX nach Branche sortiert: Musterseiten und Kundenprojekte zum Ausprobieren, dazu Shops, Apps und Systeme.'
 main = ('  ' + crumbs('../', [('Referenzen', '')]) + '\n  ' + hero('Referenzen', 'Referenzen nach Branche', 'Alle Websites zum Ausprobieren, sortiert nach Branche. Klickt auf eine Karte für die große Ansicht. Musterseiten zeigen erfundene Betriebe, Kundenprojekte echte Unternehmen.') +
         '\n  ' + jump([('top-referenzen', 'Top')] + [(g['id'], g['name'].split(',')[0].split(' und ')[0]) for g in gruppen if refs_der_gruppe(g['id'])] + [(xg['id'], 'Shops & Apps')]) +
@@ -248,3 +252,7 @@ if OUT == ROOT:
     else: sm = sm.replace('</urlset>', '  ' + ent + '\n</urlset>')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
 print('gebaut:', len(BR), 'Branchenseiten, Hub, Referenzen-Index, Variante', V)
+# Interne Links ohne .html (SEO-Lauf 28.11.): gleiche Regel wie tools/saubere_links.py
+if V == 'v1' and os.path.abspath(OUT) == os.path.abspath(ROOT):
+    import subprocess, sys
+    subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'saubere_links.py')], check=True)
