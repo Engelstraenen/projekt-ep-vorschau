@@ -11,6 +11,10 @@ on:
         description: "Nur anzeigen, nichts hochladen"
         type: boolean
         default: true
+      kontakt_smtp_only:
+        description: "Nur Kontakt-SMTP hochladen, kein Voll-Deploy"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -27,6 +31,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Sicherheitschecks vor dem Upload
+        if: ${{ !inputs.kontakt_smtp_only }}
         run: |
           set -e
           # keine Drittanbieter-Skripte / -Fonts ohne Einwilligung
@@ -38,11 +43,13 @@ jobs:
           # Offene Platzhalter (span.ph) und ENTWURF-Hinweise meldet tools/launch_build.py als WARNUNG
 
       - name: Paket bauen (nur öffentliche Dateien, Launch-Umstellung, Prüfungen)
+        if: ${{ !inputs.kontakt_smtp_only }}
         # tools/launch_build.py: noindex raus, robots.txt Launch-Version, Vorschau-Pfade raus,
         # Rechtstexte ohne nicht genutzte Dienste (Chat, Tracking). Bricht bei Fehlern ab.
         run: python3 tools/launch_build.py --out "$RUNNER_TEMP/dist"
 
       - name: Upload per SFTP (lftp mirror)
+        if: ${{ !inputs.kontakt_smtp_only }}
         env:
           HOST: ${{ secrets.IONOS_SFTP_HOST }}
           USER: ${{ secrets.IONOS_SFTP_USER }}
@@ -57,8 +64,79 @@ jobs:
           [ "$DRY" = "true" ] && FLAGS="$FLAGS --dry-run"
           lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mirror $FLAGS $RUNNER_TEMP/dist/ $TARGET; bye" -u "$USER","$PASS" "sftp://$HOST"
 
+      - name: Kontakt-SMTP und Konfig außerhalb des Webroots
+        if: ${{ inputs.kontakt_smtp_only }}
+        env:
+          HOST: ${{ secrets.IONOS_SFTP_HOST }}
+          USER: ${{ secrets.IONOS_SFTP_USER }}
+          PASS: ${{ secrets.IONOS_SFTP_PASSWORD }}
+          TARGET: ${{ secrets.IONOS_SFTP_PATH }}
+          KNOWN: ${{ secrets.IONOS_SFTP_KNOWN_HOSTS }}
+          SMTP_PASS: ${{ secrets.SMTP_ANFRAGEN_PASSWORT }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          set +x
+          set -euo pipefail
+          if [ -z "${SMTP_PASS:-}" ]; then
+            echo "Secret SMTP_ANFRAGEN_PASSWORT fehlt"
+            exit 1
+          fi
+          test -f kontakt.php
+          test -f inc/smtp.php
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          mkdir -p ~/.ssh
+          printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+          umask 077
+          export CFG="$RUNNER_TEMP/projektex-smtp.php"
+          python3 - <<'PY'
+          import os, pathlib
+          pw = os.environ["SMTP_PASS"]
+          def php_str(s: str) -> str:
+              return s.replace("\\", "\\\\").replace("'", "\\'")
+          path = pathlib.Path(os.environ["CFG"])
+          path.write_text(
+              "<?php\n"
+              "return [\n"
+              "  'host' => 'smtp.ionos.de',\n"
+              "  'port' => 587,\n"
+              "  'secure' => 'starttls',\n"
+              "  'user' => 'anfragen@projektex.de',\n"
+              "  'pass' => '" + php_str(pw) + "',\n"
+              "  'from' => 'anfragen@projektex.de',\n"
+              "  'to' => 'kontakt@projektex.de',\n"
+              "];\n"
+          )
+          os.chmod(path, 0o600)
+          PY
+          TARGET_NORM="${TARGET%/}"
+          PARENT="${TARGET_NORM%/*}"
+          if [ -z "$PARENT" ] || [ "$PARENT" = "/" ] || [ "$PARENT" = "$TARGET_NORM" ]; then
+            echo "Kein sicherer Ordner außerhalb des Webroots ermittelbar, Abbruch"
+            exit 1
+          fi
+          if [ "$DRY" = "true" ]; then
+            echo "Probelauf: kontakt.php und inc/smtp.php ins Webroot, Konfig eine Ebene darüber. Nichts hochgeladen."
+            exit 0
+          fi
+          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; put $CFG -o ${PARENT}/projektex-smtp.php; chmod 600 ${PARENT}/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST"
+          echo "Upload fertig (Konfig außerhalb des Webroots)."
+
+      - name: HTTP-Prüfung: Konfig nicht öffentlich
+        if: ${{ inputs.dry_run == false && inputs.kontakt_smtp_only }}
+        run: |
+          set +x
+          set -euo pipefail
+          sleep 8
+          code=$(curl -sS -o /tmp/smtp-cfg-body -w '%{http_code}' --max-time 20 https://projektex.de/projektex-smtp.php || true)
+          if [ "$code" = "200" ]; then
+            echo "Konfigurationsdatei ist öffentlich erreichbar (HTTP 200), Abbruch"
+            exit 1
+          fi
+          echo "Konfig per HTTP nicht lesbar (Status ${code})"
+
       - name: Prüfung nach dem Deploy
-        if: ${{ inputs.dry_run == false }}
+        if: ${{ inputs.dry_run == false && !inputs.kontakt_smtp_only }}
         run: |
           sleep 10
           curl -sSI https://projektex.de/ | tee headers.txt
