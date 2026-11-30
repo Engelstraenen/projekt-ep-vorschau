@@ -78,7 +78,7 @@ const T = $$('[data-t]', sec), PB = $$('.n-pick button', sec);
 const seg = (p, k) => clamp((p - SEG[k][0]) / (SEG[k][1] - SEG[k][0]));
 const show = (el, o, tf) => { if (!el) return; el.style.opacity = o.toFixed(3); el.style.visibility = o > .002 ? 'visible' : 'hidden'; if (tf != null) el.style.transform = tf; };
 const zoomAt = (el, P, s) => { el.style.transformOrigin = P.x.toFixed(1) + 'px ' + P.y.toFixed(1) + 'px'; return 'scale(' + s.toFixed(4) + ')'; };
-const scrub = (v, q) => { if (v && v.classList.contains('ok') && v.duration) { const t = q * (v.duration - .05); if (Math.abs(v.currentTime - t) > .02) v.currentTime = t; return true; } return false; };
+const scrub = (v, q) => { if (v && v.classList.contains('ok') && v.duration) { const t = q * (v.duration - .05); if (v._st === undefined || Math.abs(v._st - t) >= .001) { v._st = t; if (Math.abs(v.currentTime - t) > .02) v.currentTime = t; } return true; } return false; };
 
 let auto = RM ? 1 : 0; // Film läuft beim Laden kurz von selbst an (Regel: Aktion ab der ersten Sekunde)
 const t0 = performance.now();
