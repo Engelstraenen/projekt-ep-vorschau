@@ -49,6 +49,11 @@ DirectoryIndex index.html
 
   # 4) Saubere URLs: /faq -> faq.html (passend zu den Canonical-Tags).
   #    Ohne "!-d": /branchen (Seite branchen.html UND Ordner branchen/) liefert die Seite statt 403.
+  # Demo-Unterseiten mit Schrägstrich (z. B. /referenzen/warmherz/foto-check/) auf die .html-Datei umleiten,
+  # sonst laden relative Pfade (assets/…) aus dem falschen Ordner
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^((?:referenzen|demos)/.+)/$ /$1.html [R=301,L]
   RewriteCond %{REQUEST_FILENAME}.html -f
   RewriteRule ^(.+?)/?$ /$1.html [L]
 </IfModule>
