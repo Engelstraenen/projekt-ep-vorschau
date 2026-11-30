@@ -20,7 +20,7 @@
     {
       "id": "fahrzeuge",
       "name": "Fahrzeuge",
-      "text": "Kfz-Gutachter und Fahrzeugfolierung: Schaden melden, Farbe wählen, Termin anfragen."
+      "text": "Kfz-Werkstatt, Kfz-Gutachter und Fahrzeugfolierung: Termin anfragen, Schaden melden, Farbe wählen."
     },
     {
       "id": "gastronomie",
@@ -340,6 +340,14 @@
       "href": "referenzen/drschiwago/",
       "bild": "img/branchen/drschiwago-960.webp",
       "kurz": "Restaurant und Eventlocation in Duisburg: Buffet, Bars, Catering-Anfrage, zweisprachig Deutsch und Russisch."
+    },
+    "drehmoment": {
+      "name": "DREHMOMENT",
+      "label": "Kfz-Werkstatt",
+      "art": "demo",
+      "href": "referenzen/drehmoment/",
+      "bild": "img/branchen/drehmoment-960.webp",
+      "kurz": "Freie Kfz-Meisterwerkstatt: einmal durch die Halle fliegen, Leistungen sehen, Termin anfragen."
     }
   },
   "shops_apps": [
@@ -620,6 +628,36 @@
         [
           "Leistungen nach Saison",
           "Planung, Neuanlage, Pflege, Gehölzschnitt und Winterdienst."
+        ]
+      ]
+    },
+    {
+      "slug": "kfz-werkstatt",
+      "gruppe": "fahrzeuge",
+      "name": "Kfz-Werkstatt",
+      "refs": [
+        "drehmoment"
+      ],
+      "title": "Website für Kfz-Werkstätten | PROJEKT EX",
+      "meta": "Websites für freie Kfz-Werkstätten und Meisterbetriebe: Leistungen von Inspektion bis E-Auto zeigen, Termine online anfragen, Azubis gewinnen. Live-Demo DREHMOMENT.",
+      "h1": "Website für Kfz-Werkstätten: Vertrauen, bevor das Auto auf der Bühne steht",
+      "lead": "PROJEKT EX baut Websites für Kfz-Werkstätten, die Halle, Technik und Team zeigen und Terminanfragen mit Kennzeichen und Anliegen direkt ins Büro bringen.",
+      "text": [
+        "Autofahrer suchen eine Werkstatt, wenn etwas leuchtet, quietscht oder die HU ansteht. Die Website beantwortet dann sofort: Was macht ihr, für welche Marken, wann habe ich einen Termin?",
+        "Gleichzeitig ist sie die beste Stellenanzeige: Wer die Halle und das Team sieht, bewirbt sich eher als Azubi oder Mechatroniker."
+      ],
+      "bausteine": [
+        [
+          "Halle erleben",
+          "Ein Rundgang durch Werkstatt, Technik und Leistungen."
+        ],
+        [
+          "Termin mit Kennzeichen",
+          "Anliegen, Fahrzeug und Wunschtermin in einer Anfrage."
+        ],
+        [
+          "Karriere",
+          "Ausbildung und Jobs für Kfz-Mechatroniker sichtbar machen."
         ]
       ]
     },
