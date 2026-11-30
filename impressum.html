@@ -73,6 +73,17 @@
   /* Audit: Links im Text unterstreichen (WCAG 1.4.1) */
   section.legal p a, section.legal li a, .updated a, .notice a { text-decoration: underline; text-underline-offset: 2px; }
 </style>
+<link rel="stylesheet" href="assets/nav.css">
+<style>/* Kopfzeile mit Menü wie auf den Unterseiten (Funktionscheck 30.11.: Burger-Menü fehlte) */
+header.top nav.links { display: flex; gap: clamp(22px, 2.4vw, 36px); font-size: 13.5px; letter-spacing: -.005em; align-items: center; }
+header.top nav.links a { color: var(--ink); opacity: .72; transition: opacity .2s ease; }
+header.top nav.links a:hover { opacity: 1; text-decoration: none; }
+header.top .right { display: flex; align-items: center; gap: 12px; }
+header.top .btn.small { display: inline-flex; align-items: center; height: 36px; padding: 0 17px; border-radius: 999px; font-size: 14px; font-weight: 500; color: #fff; background: var(--blue); }
+header.top .btn.small:hover { text-decoration: none; }
+@media (max-width: 860px) { header.top nav.links { display: none; } header.top .btn.small { height: 34px; padding: 0 14px; font-size: 13px; } }
+@media (max-width: 430px) { header.top .brand i { display: none; } header.top .menu-mobile { font-size: 0; gap: 0; } }
+</style>
 <link rel="stylesheet" href="assets/vendor/cookieconsent/cookieconsent.css">
 <link rel="stylesheet" href="assets/consent-theme.css">
 <link rel="stylesheet" href="assets/liquid-glass.css">
@@ -81,8 +92,30 @@
 <a class="skip" href="#main">Direkt zum Inhalt</a>
 <header class="top">
   <a class="brand" href="./">PROJEKT <b>EX</b><i aria-hidden="true"></i></a>
-  <a class="back" href="./">‹ Zurück zur Startseite</a>
+  <nav class="links" aria-label="Hauptnavigation"><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mega">Leistungen <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a href="./#finder">Potenzialfinder</a><a href="prozess">Prozess</a><a href="branchen">Branchen</a><a href="faq" aria-current="page">FAQ</a><a href="preise">Preise</a></nav>
+  <div class="right"><button class="menu-mobile" type="button" aria-expanded="false" aria-controls="mega" aria-label="Menü öffnen"><i aria-hidden="true"></i>Menü</button><a class="btn small" href="./#kontakt">Projekt starten ↗</a></div>
 </header>
+<div class="scrollbar" aria-hidden="true"><span id="scrollbar"></span></div>
+<div class="mega" id="mega" data-lenis-prevent role="region" aria-label="Unsere Leistungen">
+    <div class="mega-head"><p>Alle 14 Leistungen<span class="menu-scroll-hint"> · Wischen / scrollen für weitere Punkte</span></p><a href="./#websites">Als Geschichte erleben ›</a></div>
+    <div class="mega-grid">
+      <a class="tile" href="leistungen/websites"><span class="thumb" aria-hidden="true"><img src="lab/digital-design-320.webp" alt="Symbolbild Websites" loading="lazy" decoding="async" width="320" height="213"></span><span><small>01 · Design</small><b>Websites</b><span>Design, Entwicklung, Hosting &amp; Betreuung</span></span></a>
+      <a class="tile" href="leistungen/seo"><span class="thumb" aria-hidden="true"><img src="lab/seo-320.webp" alt="Symbolbild SEO &amp; Sichtbarkeit" loading="lazy" decoding="async" width="320" height="213"></span><span><small>02 · Find</small><b>SEO &amp; Sichtbarkeit</b><span>Audit, On-page, Content</span></span></a>
+      <a class="tile" href="leistungen/systeme"><span class="thumb" aria-hidden="true"><img src="lab/dashboards-320.webp" alt="Symbolbild Systeme &amp; Dashboards" loading="lazy" decoding="async" width="320" height="213"></span><span><small>03 · Manage</small><b>Systeme &amp; Dashboards</b><span>Warenwirtschaft, Personal, Dashboards</span></span></a>
+      <a class="tile" href="leistungen/automatisierung-chatbots"><span class="thumb" aria-hidden="true"><img src="lab/workflow-320.webp" alt="Symbolbild Automatisierung &amp; KI-Agenten" loading="lazy" decoding="async" width="320" height="213"></span><span><small>04 · Connect</small><b>Automatisierung &amp; KI-Agenten</b><span>Agenten, Integrationen, Abläufe</span></span></a>
+      <a class="tile" href="leistungen/apps"><span class="thumb" aria-hidden="true"><img src="lab/app-design-320.webp" alt="Symbolbild App Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>05 · Develop</small><b>App Design</b><span>UX, UI, Prototyp, Entwicklung</span></span></a>
+      <a class="tile" href="leistungen/bewertungs-loeschservice"><span class="thumb" aria-hidden="true"><img src="vorschau/projektex-loeschservice/assets/bewertungen-640.webp" alt="Symbolbild Bewertungs-Löschservice" loading="lazy" decoding="async" width="640" height="427"></span><span><small>06 · Protect</small><b>Bewertungs-Löschservice</b><span>Prüfen, melden, Fallstatus</span></span></a>
+      <a class="tile" href="leistungen/werbeclips"><span class="thumb" aria-hidden="true"><img src="lab/campaign-320.webp" alt="Symbolbild Werbeclips" loading="lazy" decoding="async" width="320" height="213"></span><span><small>07 · Create</small><b>Werbeclips</b><span>Werbefilme, Motion Design, Social Ads</span></span></a>
+      <a class="tile" href="leistungen/ads-management"><span class="thumb" aria-hidden="true"><img src="lab/ads-320.webp" alt="Symbolbild Ads-Management" loading="lazy" decoding="async" width="320" height="213"></span><span><small>08 · Run</small><b>Ads-Management</b><span>Meta, TikTok, Google, laufend betreut</span></span></a>
+      <a class="tile" href="leistungen/newsletter-marketing"><span class="thumb"></span><span><small>09</small><b>Newsletter-Marketing</b><span>Aufbau, Texte, Versand</span></span></a>
+      <a class="tile" href="leistungen/logo-design"><span class="thumb" aria-hidden="true"><img src="lab/logo-design-320.webp" alt="Symbolbild Logo Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>10 · Brand</small><b>Logo Design</b><span>Logo, Farben, Schrift, Brand Guide</span></span></a>
+      <a class="tile" href="leistungen/print-design"><span class="thumb" aria-hidden="true"><img src="lab/print-320.webp" alt="Symbolbild Print Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>11 · Craft</small><b>Print Design</b><span>Textil, Objekte, Packaging</span></span></a>
+      <a class="tile" href="leistungen/merch"><span class="thumb" aria-hidden="true"><img src="lab/merch-320.webp" alt="Symbolbild Merch-Produktion" loading="lazy" decoding="async" width="320" height="213"></span><span><small>12 · Produce</small><b>Merch-Produktion</b><span>Jersey, Denim, Strick, Kollektionen</span></span></a>
+      <a class="tile" href="leistungen/visualisierung"><span class="thumb" aria-hidden="true"><img src="lab/spaces-320.webp" alt="Symbolbild Räume &amp; Visualisierung" loading="lazy" decoding="async" width="320" height="213"></span><span><small>13 · Envision</small><b>Räume &amp; Visualisierung</b><span>Garten, Interior, Architektur</span></span></a>
+      <a class="tile" href="leistungen/individuelle-auftraege"><span class="thumb" aria-hidden="true"><img src="lab/produkt-320.webp" alt="Symbolbild Individuelle Aufträge" loading="lazy" decoding="async" width="320" height="213"></span><span><small>Mehr</small><b>Individuelle Aufträge</b><span>Wenn deine Idee in kein Raster passt</span></span></a>
+    </div>
+    <nav class="mega-extra" aria-label="Weitere Seiten"><a href="./#finder">Potenzialfinder</a><a href="prozess">Prozess</a><a href="branchen">Branchen</a><a href="faq">FAQ</a><a href="./#kontakt">Projekt starten</a><a href="preise">Preise</a></nav>
+  </div>
 
 <main id="main">
 <p class="kicker">PROJEKT EX / Anbieterkennzeichnung</p><h1>Impressum.</h1>
@@ -102,6 +135,7 @@
 
 <footer><span>© 2026 PROJEKT EX · projektex.de</span><span class="wa-ki-wrap"><a href="tel:+4915204388945" aria-describedby="tel-ki-2">+49 1520 4388945</a><small class="wa-ki" id="tel-ki-2">Hier antwortet unser KI-Assistent</small></span><span class="wa-ki-wrap"><a class="btn small" href="https://wa.me/4915204388945" aria-describedby="wa-ki-1">WhatsApp</a><small class="wa-ki" id="wa-ki-1">Hier antwortet unser KI-Assistent</small></span><a href="kontakt">Kontakt</a><a href="impressum">Impressum</a><a href="datenschutz">Datenschutz</a><a href="rechtliches#agb">AGB</a><a href="rechtliches#ki-hinweis">KI-Hinweis</a><a id="cookie-einstellungen" href="#cookie-einstellungen" class="cc-settings-link" data-cc="show-preferencesModal">Cookie-Einstellungen</a></footer>
 <script src="assets/liquid-glass.js" defer></script>
+<script src="assets/nav.js" defer></script>
 <script src="assets/vendor/cookieconsent/cookieconsent.umd.js" defer></script>
 <script src="assets/consent.js" defer></script>
 </body>

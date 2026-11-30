@@ -337,3 +337,7 @@ section.blk { padding: clamp(80px, 12vw, 160px) 0; position: relative; }
   .brand { top: 50%; font-size: 15vw; }
   .dial { top: 46%; width: min(92vh, 60vw); }
 }
+
+/* Funktionscheck 30.11.: ausgeblendete Kapitel-Tafeln auch unsichtbar schalten (ihre Links lagen übereinander) */
+.panel { visibility: hidden; transition: opacity .5s, transform .5s, visibility 0s linear .5s; }
+.panel.on { visibility: visible; transition: opacity .5s, transform .5s; }

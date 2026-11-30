@@ -305,3 +305,4 @@ p{margin:0;text-wrap:pretty}
 .foot__legal{margin-top:48px;font-size:13px;color:var(--muted-d)}
 @media (max-width:700px){.foot__grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-rv]{opacity:1;transform:none}}
+.menu:not([open]) .menu__panel{display:none} /* Funktionscheck 30.11.: geschlossenes Menü nicht mitmessen */

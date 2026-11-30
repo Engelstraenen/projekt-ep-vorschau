@@ -74,8 +74,17 @@ def crumbs(pre, items):
 def bc_ld(items):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(items)]}
 
+# Weiche Trennstellen für lange Wörter in der H1 (Funktionscheck 30.11.: „Umzugsunternehmen“ verbreiterte die Seite mobil)
+TRENN = {'Hausmeisterservice': 'Hausmeister\u00adservice', 'Umzugsunternehmen': 'Umzugs\u00adunternehmen', 'Fahrzeugfolierung': 'Fahrzeug\u00adfolierung',
+         'Landschaftsbau': 'Landschafts\u00adbau', 'Schornsteinfeger': 'Schornstein\u00adfeger', 'Telefonschleife': 'Telefon\u00adschleife',
+         'Steuerkanzleien': 'Steuer\u00adkanzleien', 'Zahnarztpraxen': 'Zahnarzt\u00adpraxen', 'Neubauprojekte': 'Neubau\u00adprojekte',
+         'vertrauenswürdig': 'vertrauens\u00adwürdig', 'Kfz-Werkstätten': 'Kfz-Werk\u00adstätten'}
+def trenn(w):
+    for k, v in TRENN.items(): w = w.replace(k, v)
+    return w
+
 def hero(kicker, h1, lead):
-    words = h1.split(' ')
+    words = [trenn(w) for w in h1.split(' ')]
     h = ' '.join('<span class="hw"><span style="--i:%d">%s</span></span>' % (i, E(w)) for i, w in enumerate(words))
     return ('<section class="hero page-hero solo sc-hero th-hero">\n    <div>\n      <p class="kicker"><span></span><span>' + E(kicker) + '</span></p>\n'
             '      <h1 data-hw>' + h + '</h1>\n      <p class="lead">' + lead + '</p>\n    </div>\n  </section>')

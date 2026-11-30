@@ -234,3 +234,9 @@ button{cursor:pointer;background:none;border:0}
 .top__links{display:flex;gap:.4rem}
 .view--res{background:var(--paper);padding-bottom:0}
 .view--res .bar{z-index:3}
+
+/* Funktionscheck 30.11.: verborgene Ansichten (links/rechts außerhalb) unsichtbar schalten, damit ihre Knöpfe nicht unter den sichtbaren liegen; Sichtbarkeit erst nach der Animation entziehen */
+.view.is-back{visibility:hidden;transition:transform .42s var(--ease-drawer),opacity .3s ease,visibility 0s linear .42s}
+.view.is-next{visibility:hidden}
+.cartbar[hidden],.lock[hidden]{visibility:hidden;transition:opacity .35s ease,transform .45s var(--ease-drawer),visibility 0s linear .45s}
+.sheet[hidden]{visibility:hidden;transition:transform .45s var(--ease-drawer),visibility 0s linear .45s}

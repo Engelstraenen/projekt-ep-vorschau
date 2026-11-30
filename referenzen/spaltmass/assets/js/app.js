@@ -114,7 +114,7 @@
       var el = lys[k]; if (!el) return; var o = visOf(k, p);
       el.style.opacity = o.toFixed(3); el.style.visibility = o > .002 ? 'visible' : 'hidden';
       if (o > .002 || k === 'p01') place(k, p);
-      if (L[k].scrub && film && film.ok && film.v.duration) { var t = seg(p, L[k].scrub[0], L[k].scrub[1]) * (film.v.duration - .05); if (Math.abs(film.v.currentTime - t) > .03) film.v.currentTime = t; }
+      if (L[k].scrub && film && film.ok && film.v.duration) { var t = seg(p, L[k].scrub[0], L[k].scrub[1]) * (film.v.duration - .05); if (film.st !== undefined && Math.abs(film.st - t) < .001) { } else { film.st = t; if (Math.abs(film.v.currentTime - t) > .03) film.v.currentTime = t; } }
     });
     Object.keys(TX).forEach(function (k) { showTx(k, p); });
     $('.shade').style.setProperty('--sh', (MOB ? 1 : 1 - .6 * band(p, -1, 0, .045, .07)).toFixed(3));

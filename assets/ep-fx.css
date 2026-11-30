@@ -4,7 +4,7 @@
 
 /* ---------- Seitenübergänge (Cross-Document View Transitions) ---------- */
 @media (prefers-reduced-motion: no-preference) {
-  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
   ::view-transition-old(root) { animation: ep-vt-out 220ms var(--ease-out) both; }
   ::view-transition-new(root) { animation: ep-vt-in 560ms var(--ease-out) 60ms both; }
   header.top { view-transition-name: ep-top; }

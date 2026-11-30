@@ -53,7 +53,7 @@
       if (j === i) {
         st.opacity = 1; st.zIndex = 1;
         var v = m.querySelector('video');
-        if (v && m.classList.contains('vok') && v.duration) { var tt = cl(t / TZ, 0, 1) * (v.duration - .05); if (Math.abs(v.currentTime - tt) > .02 && !v.seeking) v.currentTime = tt; }
+        if (v && m.classList.contains('vok') && v.duration) { var tt = cl(t / TZ, 0, 1) * (v.duration - .05); if (!(Math.abs(v._w - tt) <= .02)) { v._w = tt; v._p = true; } if (v._p && !v.seeking) { v._p = false; if (Math.abs(v.currentTime - tt) > .02) v.currentTime = tt; } }
         else st.transform = 'scale(' + (1.02 + .05 * cl(t / TZ, 0, 1)) + ')';  /* Foto atmet: leichter Zoom */
         if (k && tr[0] === 'fade') st.opacity = 1 - cl(k / .5, 0, 1);
         if (k && tr[0] === 'zoom') { st.transformOrigin = a[0] + '% ' + a[1] + '%'; st.transform = 'scale(' + (1.07 + 2.6 * k) + ')'; st.opacity = 1 - cl((k - .5) / .28, 0, 1); }  /* Zoom ins Objekt, dann kurz dunkel (nie zwei versetzte Bilder übereinander) */

@@ -150,7 +150,7 @@
     const holen = () => fetch('https://api.open-meteo.com/v1/forecast?latitude=52.02&longitude=8.53&current=temperature_2m')
       .then(r => r.json()).then(d => { live = Math.round(d.current.temperature_2m); reg.value = live; zeige(); $('#w-stand').textContent = 'Bielefeld gerade ' + String(live).replace('-', '−') + ' °C (open-meteo.com).'; })
       .catch(() => { $('#w-stand').textContent = 'Beispielwert, Wetter gerade nicht abrufbar.'; });
-    $('#w-live').onclick = holen; zeige(); holen();
+    $('#w-live').onclick = holen; zeige(); // Wetter nur auf Klick abrufen (vorher automatisch, CSP blockte den Abruf)
   }
 
   /* Foto-Check-Kapitel: Fotos fliegen nacheinander ins Handy, sobald es sichtbar wird */

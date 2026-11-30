@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-Z2bDqGIPmcVKFMBT9xfS4rdRZ90pvzKggQIXe2FWlN4=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-vs9+pzqcNrXcb8XBunFuIivrkBFsUu9w8vDWUYtMvDY=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-iTEMN7Vh8bVPJNF3i8T4dISXTsuigABpTaPf/YQhgHY=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-vs9+pzqcNrXcb8XBunFuIivrkBFsUu9w8vDWUYtMvDY=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>window.__errs = []; addEventListener("error", (e) => window.__errs.push(String(e.message || e.target?.src || e))); addEventListener("unhandledrejection", (e) => window.__errs.push("Promise: " + (e.reason?.message || e.reason))); { const ce = console.error; console.error = (...a) => { window.__errs.push("Konsole: " + a.join(" ").slice(0, 300)); ce.apply(console, a); }; }</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -402,8 +402,8 @@
     .vthumb { width: min(80vw, 480px); margin-top: 20px; }
   }
   @media (prefers-reduced-motion: reduce) { .vthumb .vplay::before { animation: none; } }
-  .kino { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 24px; background: rgba(10,10,14,.72); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); opacity: 0; pointer-events: none; transition: opacity .4s var(--ease); }
-  .kino.open { opacity: 1; pointer-events: auto; }
+  .kino { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 24px; background: rgba(10,10,14,.72); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); opacity: 0; pointer-events: none; visibility: hidden; transition: opacity .4s var(--ease), visibility 0s linear .4s; }
+  .kino.open { opacity: 1; pointer-events: auto; visibility: visible; transition: opacity .4s var(--ease); }
   .kino .vplayer { width: min(1360px, 100%, calc((100svh - 120px) * 16 / 9)); transform: scale(.94); transition: transform .5s var(--ease); }
   .kino.open .vplayer { transform: none; }
   .kino .close { position: absolute; top: 18px; right: 18px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 22px; cursor: pointer; }
@@ -534,7 +534,7 @@
       <a class="tile" href="leistungen/systeme"><span class="thumb" aria-hidden="true"><img src="lab/dashboards-320.webp" alt="Symbolbild Systeme &amp; Dashboards" loading="lazy" decoding="async" width="320" height="213"></span><span><small>03 · Manage</small><b>Systeme &amp; Dashboards</b><span>Warenwirtschaft, Personal, Dashboards</span></span></a>
       <a class="tile" href="leistungen/automatisierung-chatbots"><span class="thumb" aria-hidden="true"><img src="lab/workflow-320.webp" alt="Symbolbild Automatisierung &amp; KI-Agenten" loading="lazy" decoding="async" width="320" height="213"></span><span><small>04 · Connect</small><b>Automatisierung &amp; KI-Agenten</b><span>Agenten, Integrationen, Abläufe</span></span></a>
       <a class="tile" href="leistungen/apps"><span class="thumb" aria-hidden="true"><img src="lab/app-design-320.webp" alt="Symbolbild App Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>05 · Develop</small><b>App Design</b><span>UX, UI, Prototyp, Entwicklung</span></span></a>
-      <a class="tile" href="leistungen/bewertungs-loeschservice"><span class="thumb" aria-hidden="true"><img src="vorschau/projektex-loeschservice/assets/bewertungen-640.webp" alt="Symbolbild Bewertungs-Löschservice" loading="lazy" decoding="async" width="640" height="427"></span><span><small>06 · Protect</small><b>Bewertungs-Löschservice</b><span>10 € netto pro gelöschter Bewertung</span></span></a>
+      <a class="tile" href="leistungen/bewertungs-loeschservice"><span class="thumb" aria-hidden="true"><img src="vorschau/projektex-loeschservice/assets/bewertungen-640.webp" alt="Symbolbild Bewertungs-Löschservice" loading="lazy" decoding="async" width="640" height="427"></span><span><small>06 · Protect</small><b>Bewertungs-Löschservice</b><span>Prüfen, melden, Fallstatus</span></span></a>
       <a class="tile" href="leistungen/werbeclips"><span class="thumb" aria-hidden="true"><img src="lab/campaign-320.webp" alt="Symbolbild Werbeclips" loading="lazy" decoding="async" width="320" height="213"></span><span><small>07 · Create</small><b>Werbeclips</b><span>Werbefilme, Motion Design, Social Ads</span></span></a>
       <a class="tile" href="leistungen/ads-management"><span class="thumb" aria-hidden="true"><img src="lab/ads-320.webp" alt="Symbolbild Ads-Management" loading="lazy" decoding="async" width="320" height="213"></span><span><small>08 · Run</small><b>Ads-Management</b><span>Meta, TikTok, Google, laufend betreut</span></span></a>
       <a class="tile" href="leistungen/newsletter-marketing"><span class="thumb"></span><span><small>09</small><b>Newsletter-Marketing</b><span>Aufbau, Texte, Versand</span></span></a>
@@ -781,6 +781,7 @@
     <div class="sticky"><div class="final">
       <p class="kicker" style="justify-content:center;color:var(--ink-2)">Der erste Schritt</p>
       <h2>Wer zu viel für sein Unternehmen arbeitet, <span class="mute">hat keine Zeit, an seinem Unternehmen zu arbeiten.</span></h2>
+      <a class="more" href="kontakt">Kostenloses Erstgespräch anfragen</a>
     </div>
     <div class="ep-slot" aria-hidden="true"></div>
 
@@ -1032,9 +1033,10 @@ function fitChapters() {
     const padT = parseFloat(cs.paddingTop), padB = parseFloat(cs.paddingBottom);
     let need;
     if (stacked) { // tatsächliche Bildhöhe (CSS kann das Foto unter 3:2-Vollbreite schrumpfen, damit der Link sichtbar bleibt)
+      // Mindesthöhe der Bildzeile (CSS: minmax(96px, 1fr)) statt gemessener Höhe – die gemessene wächst mit dem Kapitel mit
+      // und schaukelte die Höhe bei jedem Aufruf um 20 px hoch (Funktionscheck 30.11.: Detail-Links unter dem sichtbaren Bereich)
       const img = s.querySelector('.dom-img');
-      const imgH = img ? img.getBoundingClientRect().height : 0;
-      need = padT + (imgH ? imgH + 20 : 16) + cp.offsetHeight + padB;
+      need = padT + (img ? 96 + 20 : 16) + cp.offsetHeight + padB;
     }
     else if (W > 860) need = padT + 32 + cp.offsetHeight + 32; // Text neben dem Foto
     else need = 0;

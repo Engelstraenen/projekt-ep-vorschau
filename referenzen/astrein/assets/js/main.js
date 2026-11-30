@@ -214,7 +214,7 @@ a4file.addEventListener('change', () => {
 
 /* ===== Scroll-Motor ===== */
 const prog = el => { const r = el.getBoundingClientRect(), h = el.offsetHeight - innerHeight; return h > 0 ? clamp(-r.top / h) : (r.top < innerHeight / 2 ? 1 : 0); };
-const scrub = (v, p) => { if (!v || v.hidden || !v.duration) return; const t = p * (v.duration - .05); if (Math.abs(v.currentTime - t) > .03) v.currentTime = t; };
+const scrub = (v, p) => { if (!v || v.hidden || !v.duration) return; const t = p * (v.duration - .05); if (v._st !== undefined && Math.abs(v._st - t) < .001) return; v._st = t; if (Math.abs(v.currentTime - t) > .03) v.currentTime = t; };
 
 const hero = $('#hero'), heroImg = $('img', hero), heroVid = $('video', hero), glow = $('#heroGlow'), flash = $('#heroFlash'), heroCopy = $('.copy', hero);
 const makro = $('#makro'), makroImg = $('#makroImg'), planPath = $('#planPath'), makroTxt = $('#makroTxt');
@@ -291,5 +291,5 @@ function frame() {
 }
 requestAnimationFrame(frame);
 /* Hero-Video läuft beim Laden kurz an (Aktion ab Sekunde 1) */
-if (heroVid && !heroVid.hidden) heroVid.addEventListener('loadedmetadata', () => { if (scrollY < 10) { heroVid.dataset.auto = 1; heroVid.play().catch(() => {}); setTimeout(() => { heroVid.pause(); heroVid.currentTime = 0; delete heroVid.dataset.auto; }, 1200); } }, { once: true });
+if (heroVid && !heroVid.hidden) heroVid.addEventListener('loadedmetadata', () => { if (scrollY < 10 && !matchMedia('(prefers-reduced-motion: reduce)').matches) { heroVid.dataset.auto = 1; heroVid.play().catch(() => {}); setTimeout(() => { heroVid.pause(); heroVid.currentTime = 0; delete heroVid.dataset.auto; }, 1200); } }, { once: true });
 })();
