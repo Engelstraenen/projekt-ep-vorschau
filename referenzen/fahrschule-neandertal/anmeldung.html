@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Online-Anmeldung – Fahrschule Neandertal</title>
+<meta name="description" content="Unverbindliche Online-Voranmeldung zum Führerschein bei der Fahrschule Neandertal in Ratingen und Mettmann.">
+<meta name="theme-color" content="#f5f6f2">
+<link rel="icon" href="assets/brand/favicon.png">
+<link rel="preload" href="assets/fonts/poppins-normal-latin-9.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="sub">
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="logo" href="index.html#start" aria-label="Fahrschule Neandertal – zum Start"><img src="assets/brand/logo.png" alt="Fahrschule Neandertal – Kommt Zeit, kommt Rad" width="139" height="48"></a>
+    <nav class="nav" aria-label="Hauptmenü">
+      <a href="index.html#theorie">Theorie</a>
+      <a href="index.html#klassen">Klassen</a>
+      <a href="index.html#weg">Ausbildung</a>
+      <a href="fuhrpark.html">Fuhrpark</a>
+      <a href="index.html#bewertungen">Bewertungen</a>
+      <a href="index.html#karriere">Karriere</a>
+      <a href="index.html#ziel">Standorte</a>
+    </nav>
+    <a class="btn btn-or cta" href="anmeldung.html">Jetzt anmelden</a>
+    <button class="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" data-open-sheet><span></span></button>
+  </div>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <button class="sheet-x" type="button" aria-label="Menü schließen" data-close-sheet>×</button>
+  <a href="index.html#start">Start</a>
+  <a href="index.html#theorie">Theorie &amp; Theorieplan</a>
+  <a href="index.html#klassen">Führerscheinklassen</a>
+  <a href="index.html#weg">Ausbildung &amp; BF17</a>
+  <a href="fuhrpark.html">Fuhrpark</a>
+  <a href="index.html#bewertungen">Bewertungen</a>
+  <a href="index.html#karriere">Karriere</a>
+  <a href="index.html#ziel">Standorte &amp; Zeiten</a>
+  <a href="service.html">Service &amp; Finanzierung</a>
+  <a class="btn btn-or" href="anmeldung.html">Jetzt anmelden</a>
+</div>
+<main>
+<section class="sub-hero"><picture><source media="(max-width:640px)" srcset="assets/img/nts-anm-m.webp"><img src="assets/img/nts-anm.webp" alt="" fetchpriority="high"></picture>
+<div class="wrap"><a class="back" href="index.html#einsteigen">Zurück zur Fahrstunde</a><p class="eyebrow">Unverbindliche Online-Voranmeldung</p><h1>Bereit für deinen Führerschein?</h1><p class="lead" style="margin-top:14px">Fülle das Formular aus – wir melden uns umgehend bei dir. Dauert etwa zwei Minuten.</p></div></section>
+<section class="sec"><div class="wrap"><form class="form-grid" onsubmit="this.querySelector('.ok').hidden=false;return false">
+<label>Vorname<input name="vorname" autocomplete="given-name" required></label><label>Nachname<input name="nachname" autocomplete="family-name" required></label>
+<label>E-Mail<input type="email" name="email" autocomplete="email" required></label><label>Telefon<input type="tel" name="tel" autocomplete="tel" required></label>
+<label class="full">Straße und Hausnummer<input name="strasse" autocomplete="street-address"></label><label>PLZ<input name="plz" inputmode="numeric" autocomplete="postal-code"></label><label>Ort<input name="ort" autocomplete="address-level2"></label>
+<label>Staatsangehörigkeit<input name="staat"></label><label>Geburtsdatum<input type="date" name="geb"></label><label>Geburtsort<input name="gebort"></label>
+<label>Führerscheinklasse<select name="klasse"><option>B</option><option>BF17</option><option>A1</option><option>A2</option><option>A</option><option>BE</option><option>Mofa</option></select></label><label>Filiale<select name="filiale"><option>Ratingen</option><option>Mettmann</option></select></label>
+<label>Vorhandene Klassen<select name="vorhanden"><option>Keine</option><option>B</option><option>BF17</option><option>A</option><option>A1</option><option>A2</option><option>AM</option><option>BE</option><option>Mofa</option></select></label>
+<label class="full">Nachricht<textarea name="msg" rows="4"></textarea></label>
+<label class="full" style="flex-direction:row;gap:10px;align-items:flex-start;font-weight:500"><input type="checkbox" required style="min-height:auto;width:22px;height:22px;flex:none"> Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage gespeichert werden. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</label>
+<div class="full"><button class="btn btn-or" type="submit">Voranmeldung senden</button><p class="ok" hidden style="margin-top:14px;font-weight:700">Danke! (Demo – es wurde nichts gesendet.)</p></div></form></div></section><section class="sec" style="background:#fff"><div class="wrap"><h2>Diese Unterlagen brauchen wir</h2><p class="lead" style="margin-top:10px">Bitte per E-Mail an <a href="mailto:info@fahrschule-neandertal.de">info@fahrschule-neandertal.de</a> – aus Sicherheitsgründen nicht über das Formular.</p><ul class="doc-list"><li>Gültiger Personalausweis oder Reisepass (Vorder- und Rückseite)</li><li>Aktuelles biometrisches Passbild</li><li>Sehtest-Bescheinigung (nicht älter als zwei Jahre, kann nachgereicht werden)</li><li>Nachweis Erste-Hilfe-Schulung (kann nachgereicht werden)</li><li>Zustimmung der Eltern bei Minderjährigen</li><li>BF17: Name, Geburtsdatum und Führerscheinkopie der Begleitperson</li></ul></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><img src="assets/brand/logo.png" alt="Fahrschule Neandertal" width="139" height="48"><p style="margin-top:10px">Unsere Mission ist euer Führerschein.<br>Kommt Zeit, kommt Rad.</p></div>
+    <div><b>Ratingen</b><p>Wallstraße 30<br>40878 Ratingen<br><a href="tel:+4921025797676">02102 579 76 76</a></p></div>
+    <div><b>Mettmann</b><p>Neanderstraße 90<br>40822 Mettmann<br><a href="tel:+4921042102255">02104 210 22 55</a></p></div>
+    <div><b>Seiten</b><p><a href="anmeldung.html">Online-Anmeldung</a><br><a href="klassen.html">Klassen</a><br><a href="theorie.html">Theorieplan</a><br><a href="ausbildung.html">Ausbildung &amp; BF17</a><br><a href="fuhrpark.html">Fuhrpark</a><br><a href="karriere.html">Karriere</a><br><a href="service.html">Service</a></p></div>
+  </div>
+  <div class="wrap legal"><span>© 2026 Fahrschule Neandertal · Inhaber Taner Kacemer</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · Demo-Entwurf von projektex.de</span></div>
+</footer>
+<a class="wa-float" href="https://wa.me/491733246682" target="_blank" rel="noopener" aria-label="WhatsApp schreiben"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.7-.4z"/></svg></a>
+<script src="assets/js/media.js"></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
