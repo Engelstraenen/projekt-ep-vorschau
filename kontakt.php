@@ -1,7 +1,8 @@
 <?php
 /**
  * PROJEKT EX – Kontaktformular-Versand (IONOS Webhosting, PHP 8.x)
- * - keine Zugangsdaten im Code: Versand über PHP mail() des IONOS-Webspace
+ * - keine Zugangsdaten im Code: Versand per SMTP (smtp.ionos.de) als anfragen@, Empfänger kontakt@
+ * - Konfiguration außerhalb des Webroots (projektex-smtp.php)
  * - Schutz: nur POST, Herkunftsprüfung, Honeypot, Mindest-Ausfüllzeit, Rate-Limit (IP nur als Hash, 1 h),
  *   Längenbegrenzung, Header-Injection-Schutz, keine Ausgabe von Nutzereingaben,
  *   Sec-Fetch-Site-Prüfung, Größenlimit, nur Text-Felder (keine Arrays), Auswahlfelder nur mit Formularwerten
@@ -9,7 +10,7 @@
 declare(strict_types=1);
 
 const TO       = 'kontakt@projektex.de';
-const FROM     = 'kontakt@projektex.de';           // Absender muss ein IONOS-Postfach der Domain sein
+const FROM     = 'anfragen@projektex.de';          // SMTP-Konto; Reply-To ist die Adresse der anfragenden Person
 const HOSTS    = ['projektex.de', 'www.projektex.de', 'test.projektex.de']; // test.: geschützte Test-Subdomain laut docs/IONOS-UMZUG.md
 const MIN_SECS = 4;      // schneller ausgefüllt = Bot
 const MAX_PER_HOUR = 5;  // Anfragen je IP-Hash und Stunde
@@ -114,13 +115,13 @@ $body = "Neue Anfrage über das Kontaktformular\n\n"
       . "Was haben Sie schon?: $material\nMaterial sonstiges: $sonstMaterial\n"
       . "Zeitpunkt: $zeitpunkt\nZeitpunkt sonstiges: $sonstZeitpunkt\n"
       . "Wer entscheidet?: $entscheidet\nEntscheidung sonstiges: $sonstEntscheidet\n\nNachricht:\n$nachricht\n";
-$headers = implode("\r\n", [
-  'From: PROJEKT EX Website <' . FROM . '>',
-  'Reply-To: ' . $email,
-  'Content-Type: text/plain; charset=UTF-8',
-  'Content-Transfer-Encoding: 8bit',
-  'X-Mailer: projektex-kontakt',
-]);
-
-$ok = mail(TO, $subject, $body, $headers, '-f' . FROM);
+require_once __DIR__ . '/inc/smtp.php';
+$cfg = projektex_smtp_config();
+$ok = false;
+if (is_array($cfg)) {
+  $cfgTo = (string)($cfg['to'] ?? TO);
+  $cfgFrom = (string)($cfg['from'] ?? FROM);
+  $codes = [];
+  $ok = projektex_smtp_send($cfg, $cfgTo, $cfgFrom, $email, $subject, $body, $codes);
+}
 back($ok ? 'ok=1' : 'err=send');
