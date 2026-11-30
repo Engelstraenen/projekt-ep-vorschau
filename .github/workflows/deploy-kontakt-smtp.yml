@@ -1,0 +1,98 @@
+# Lädt nur das Kontakt-SMTP (kontakt.php, inc/smtp.php) und legt die Zugangsdaten
+# als Datei außerhalb des Webroots ab. Kein Voll-Deploy, nichts wird gelöscht.
+# Secrets: IONOS_SFTP_* (bestehend) und SMTP_ANFRAGEN_PASSWORT (nicht im Repo).
+name: Deploy Kontakt-SMTP (projektex.de)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Nur prüfen, nichts hochladen"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-ionos
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: SMTP-Dateien und Konfig hochladen
+        env:
+          HOST: ${{ secrets.IONOS_SFTP_HOST }}
+          USER: ${{ secrets.IONOS_SFTP_USER }}
+          PASS: ${{ secrets.IONOS_SFTP_PASSWORD }}
+          TARGET: ${{ secrets.IONOS_SFTP_PATH }}
+          KNOWN: ${{ secrets.IONOS_SFTP_KNOWN_HOSTS }}
+          SMTP_PASS: ${{ secrets.SMTP_ANFRAGEN_PASSWORT }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          set +x
+          set -euo pipefail
+          if [ -z "${SMTP_PASS:-}" ]; then
+            echo "Secret SMTP_ANFRAGEN_PASSWORT fehlt"
+            exit 1
+          fi
+          test -f kontakt.php
+          test -f inc/smtp.php
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          mkdir -p ~/.ssh
+          printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+          umask 077
+          export CFG="$RUNNER_TEMP/projektex-smtp.php"
+          python3 - <<'PY'
+          import os, pathlib
+          pw = os.environ["SMTP_PASS"]
+          def php_str(s: str) -> str:
+              return s.replace("\\", "\\\\").replace("'", "\\'")
+          path = pathlib.Path(os.environ["CFG"])
+          path.write_text(
+              "<?php\n"
+              "return [\n"
+              "  'host' => 'smtp.ionos.de',\n"
+              "  'port' => 587,\n"
+              "  'secure' => 'starttls',\n"
+              "  'user' => 'anfragen@projektex.de',\n"
+              "  'pass' => '" + php_str(pw) + "',\n"
+              "  'from' => 'anfragen@projektex.de',\n"
+              "  'to' => 'kontakt@projektex.de',\n"
+              "];\n"
+          )
+          os.chmod(path, 0o600)
+          PY
+          TARGET_NORM="${TARGET%/}"
+          PARENT="${TARGET_NORM%/*}"
+          if [ -z "$PARENT" ] || [ "$PARENT" = "/" ] || [ "$PARENT" = "$TARGET_NORM" ]; then
+            echo "Kein sicherer Ordner außerhalb des Webroots ermittelbar, Abbruch"
+            exit 1
+          fi
+          if [ "$DRY" = "true" ]; then
+            echo "Probelauf: kontakt.php und inc/smtp.php ins Webroot, Konfig eine Ebene darüber. Nichts hochgeladen."
+            exit 0
+          fi
+          # lftp: keine Passwörter oder Konfig-Inhalte ausgeben
+          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; put $CFG -o ${PARENT}/projektex-smtp.php; chmod 600 ${PARENT}/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST"
+          echo "Upload fertig (Konfig außerhalb des Webroots)."
+
+      - name: HTTP-Prüfung: Konfig nicht öffentlich, Formular-Skript erreichbar
+        if: ${{ inputs.dry_run == false }}
+        run: |
+          set +x
+          set -euo pipefail
+          sleep 8
+          code=$(curl -sS -o /tmp/smtp-cfg-body -w '%{http_code}' --max-time 20 https://projektex.de/projektex-smtp.php || true)
+          if [ "$code" = "200" ]; then
+            echo "Konfigurationsdatei ist öffentlich erreichbar (HTTP 200), Abbruch"
+            exit 1
+          fi
+          echo "Konfig per HTTP nicht lesbar (Status ${code})"
+          curl -sS -o /dev/null -w 'inc/smtp.php %{http_code}\n' --max-time 20 https://projektex.de/inc/smtp.php
