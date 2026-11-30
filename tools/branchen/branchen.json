@@ -149,8 +149,6 @@
       "name": "WURZELWERK",
       "label": "Garten- und Landschaftsbau",
       "art": "demo",
-      "status": "offen",
-      "grund": "Eugen 26.11. 10:08: nur Seiten, die Eugen ausdrücklich für fertig erklärt hat",
       "href": "referenzen/wurzelwerk/",
       "bild": "img/branchen/wurzelwerk-960.webp",
       "kurz": "Ein Baum, vier Seiten, ein Jahr: der Garten im Rundgang durch die Jahreszeiten."
@@ -596,13 +594,12 @@
       ]
     },
     {
-      "slug": "gaertner-galabau",
+      "slug": "gaertner",
       "gruppe": "garten",
       "name": "Gärtner und Garten- und Landschaftsbau",
       "refs": [
         "wurzelwerk"
       ],
-      "status": "offen",
       "title": "Website für Gärtner & Garten- und Landschaftsbau | PROJEKT EX",
       "meta": "Websites für Gärtner und GaLaBau-Betriebe: Garten im Jahreslauf zeigen, Angebot per Foto, Pflege und Neuanlage. Live-Demo WURZELWERK.",
       "h1": "Website für Gärtner und Garten- und Landschaftsbau",
