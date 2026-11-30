@@ -20,7 +20,7 @@
     {
       "id": "fahrzeuge",
       "name": "Fahrzeuge",
-      "text": "Kfz-Werkstatt, Kfz-Gutachter und Fahrzeugfolierung: Termin anfragen, Schaden melden, Farbe wählen."
+      "text": "Fahrschule, Kfz-Werkstatt, Kfz-Gutachter und Fahrzeugfolierung: anmelden, Termin anfragen, Schaden melden, Farbe wählen."
     },
     {
       "id": "gastronomie",
@@ -348,6 +348,14 @@
       "href": "referenzen/drehmoment/",
       "bild": "img/branchen/drehmoment-960.webp",
       "kurz": "Freie Kfz-Meisterwerkstatt: einmal durch die Halle fliegen, Leistungen sehen, Termin anfragen."
+    },
+    "fahrschule-neandertal": {
+      "name": "Fahrschule Neandertal",
+      "label": "Fahrschule",
+      "art": "kunde",
+      "href": "referenzen/fahrschule-neandertal/",
+      "bild": "img/branchen/fahrschule-neandertal-960.webp",
+      "kurz": "Kundenprojekt für eine Fahrschule aus Ratingen und Mettmann: Klassen, Theorieplan, Fuhrpark und Online-Anmeldung."
     }
   },
   "shops_apps": [
@@ -628,6 +636,36 @@
         [
           "Leistungen nach Saison",
           "Planung, Neuanlage, Pflege, Gehölzschnitt und Winterdienst."
+        ]
+      ]
+    },
+    {
+      "slug": "fahrschule",
+      "gruppe": "fahrzeuge",
+      "name": "Fahrschule",
+      "refs": [
+        "fahrschule-neandertal"
+      ],
+      "title": "Website für Fahrschulen | PROJEKT EX",
+      "meta": "Websites für Fahrschulen: Führerscheinklassen, Theorieplan, Fuhrpark und Online-Anmeldung auf einen Blick. Kundenprojekt von PROJEKT EX.",
+      "h1": "Website für Fahrschulen: vom ersten Klick zur Anmeldung",
+      "lead": "PROJEKT EX baut Websites für Fahrschulen, auf denen Fahrschüler Klassen, Theoriezeiten und Standorte sofort finden und sich direkt online voranmelden.",
+      "text": [
+        "Fahrschüler suchen auf dem Handy: Was kostet der Führerschein, wann ist Theorie, welche Fahrschule ist in der Nähe? Die Website beantwortet das in Sekunden.",
+        "Eltern wollen Sicherheit, Fahrlehrer suchen ein gutes Team. Beides zeigt die Seite mit Fuhrpark, Ablauf und eigenem Karrierebereich."
+      ],
+      "bausteine": [
+        [
+          "Klassen und Ablauf",
+          "B, BE, A, A2, A1, Mofa und BF17 verständlich erklärt."
+        ],
+        [
+          "Theorieplan",
+          "Termine je Standort, immer aktuell."
+        ],
+        [
+          "Online-Anmeldung",
+          "Voranmeldung in wenigen Minuten, auch für BF17."
         ]
       ]
     },
