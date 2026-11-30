@@ -83,7 +83,7 @@ jobs:
           lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; put $CFG -o ${PARENT}/projektex-smtp.php; chmod 600 ${PARENT}/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST"
           echo "Upload fertig (Konfig außerhalb des Webroots)."
 
-      - name: HTTP-Prüfung: Konfig nicht öffentlich, Formular-Skript erreichbar
+      - name: "HTTP-Prüfung: Konfig nicht öffentlich, Formular-Skript erreichbar"
         if: ${{ inputs.dry_run == false }}
         run: |
           set +x
