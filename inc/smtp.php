@@ -13,6 +13,10 @@ function projektex_smtp_config(): ?array {
   }
   $webroot = dirname(__DIR__);
   $candidates[] = dirname($webroot) . '/projektex-smtp.php';
+  if ($doc !== '') {
+    $candidates[] = rtrim($doc, '/') . '/.smtp-private/projektex-smtp.php';
+  }
+  $candidates[] = $webroot . '/.smtp-private/projektex-smtp.php';
   foreach (array_unique($candidates) as $path) {
     if (!is_readable($path)) continue;
     $cfg = include $path;

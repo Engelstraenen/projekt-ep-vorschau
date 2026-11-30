@@ -70,18 +70,16 @@ jobs:
           os.chmod(path, 0o600)
           PY
           TARGET_NORM="${TARGET%/}"
-          PARENT="${TARGET_NORM%/*}"
-          if [ -z "$PARENT" ] || [ "$PARENT" = "/" ] || [ "$PARENT" = "$TARGET_NORM" ]; then
-            echo "Kein sicherer Ordner außerhalb des Webroots ermittelbar, Abbruch"
-            exit 1
-          fi
           if [ "$DRY" = "true" ]; then
-            echo "Probelauf: kontakt.php und inc/smtp.php ins Webroot, Konfig eine Ebene darüber. Nichts hochgeladen."
+            echo "Probelauf: kontakt.php und inc/smtp.php ins Webroot. Konfig nach TARGET/../projektex-smtp.php und TARGET/.smtp-private/ (htaccess). Nichts hochgeladen."
             exit 0
           fi
-          # lftp: keine Passwörter oder Konfig-Inhalte ausgeben
-          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; put $CFG -o ${PARENT}/projektex-smtp.php; chmod 600 ${PARENT}/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST"
-          echo "Upload fertig (Konfig außerhalb des Webroots)."
+          umask 077
+          export HTACCESS="$RUNNER_TEMP/smtp-private-htaccess"
+          echo Require all denied > "$HTACCESS"
+          # Zuerst Dateien, dann Konfig eine Ebene höher (falls möglich) und zusätzlich geschützt im Webroot
+          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; mkdir ${TARGET_NORM}/.smtp-private; put $HTACCESS -o ${TARGET_NORM}/.smtp-private/.htaccess; put $CFG -o ${TARGET_NORM}/.smtp-private/projektex-smtp.php; chmod 600 ${TARGET_NORM}/.smtp-private/projektex-smtp.php; put $CFG -o ${TARGET_NORM}/../projektex-smtp.php; chmod 600 ${TARGET_NORM}/../projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST" || lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; mkdir ${TARGET_NORM}/.smtp-private; put $HTACCESS -o ${TARGET_NORM}/.smtp-private/.htaccess; put $CFG -o ${TARGET_NORM}/.smtp-private/projektex-smtp.php; chmod 600 ${TARGET_NORM}/.smtp-private/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST"
+          echo "Upload fertig (Konfig außerhalb des Webroots oder in .smtp-private)."
 
       - name: "HTTP-Prüfung: Konfig nicht öffentlich, Formular-Skript erreichbar"
         if: ${{ inputs.dry_run == false }}
@@ -94,5 +92,11 @@ jobs:
             echo "Konfigurationsdatei ist öffentlich erreichbar (HTTP 200), Abbruch"
             exit 1
           fi
-          echo "Konfig per HTTP nicht lesbar (Status ${code})"
+          echo "Konfig /projektex-smtp.php nicht lesbar (Status ${code})"
+          code2=$(curl -sS -o /tmp/smtp-priv-body -w '%{http_code}' --max-time 20 https://projektex.de/.smtp-private/projektex-smtp.php || true)
+          if [ "$code2" = "200" ]; then
+            echo "Konfig in .smtp-private ist öffentlich erreichbar (HTTP 200), Abbruch"
+            exit 1
+          fi
+          echo "Konfig /.smtp-private/projektex-smtp.php nicht lesbar (Status ${code2})"
           curl -sS -o /dev/null -w 'inc/smtp.php %{http_code}\n' --max-time 20 https://projektex.de/inc/smtp.php
