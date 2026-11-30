@@ -31,7 +31,6 @@ EXCLUDE_FILES = {'_config.yml', '.nojekyll', 'package.json', 'package-lock.json'
 # Nachweislich unverlinkt (Prüfung 02.11.: Dateiname bzw. Stamm in keiner HTML/CSS/JS/JSON-Datei) – nur aus dem Paket, nicht aus dem Repo
 EXCLUDE_RE = re.compile(r'^(img/portfolio/effekte-showreel-[^/]+'
                         r'|lab/(campaign|game|print)-gallery(-\d+)?\.webp'
-                        r'|lab/plan-board(-\d+)?\.webp'
                         r'|img/seite/start-prozess-moodboard-[^/]+'
                         r'|img/logo/(physio-kern|waermewerk)-weiss\.svg'
                         r'|assets/vendor/three/build/three\.(core|module)\.js)$')  # Startseite nutzt three.module.min.js
