@@ -32,6 +32,7 @@ DirectoryIndex index.html
   RewriteRule ^leistungen/ki-automatisierung(\.html)?$ /leistungen/automatisierung-chatbots [R=301,L]
   RewriteRule ^leistungen/ki-werbeclips(\.html)?$ /leistungen/werbeclips [R=301,L]
   RewriteRule ^widerruf(\.html)?/?$ /rechtliches [R=301,L]
+  RewriteRule ^demos/nivora-cockpit(\.html)?$ /demos/nivora-cockpit/ [R=301,L]
 
   # Branchen-Hub: /branchen/ (mit Schraegstrich) -> /branchen, sonst stimmen relative Links nicht
   RewriteRule ^branchen/$ /branchen [R=301,L]
