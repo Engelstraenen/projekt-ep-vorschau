@@ -352,10 +352,10 @@
     "fahrschule-neandertal": {
       "name": "Fahrschule Neandertal",
       "label": "Fahrschule",
-      "art": "demo",
+      "art": "kunde",
       "href": "referenzen/fahrschule-neandertal/",
       "bild": "img/branchen/fahrschule-neandertal-960.webp",
-      "kurz": "Fahrschule mit zwei Standorten: Klassen, Theorieplan, Fuhrpark und Online-Anmeldung."
+      "kurz": "Kundenprojekt für eine Fahrschule aus Ratingen und Mettmann: Klassen, Theorieplan, Fuhrpark und Online-Anmeldung."
     }
   },
   "shops_apps": [
@@ -647,7 +647,7 @@
         "fahrschule-neandertal"
       ],
       "title": "Website für Fahrschulen | PROJEKT EX",
-      "meta": "Websites für Fahrschulen: Führerscheinklassen, Theorieplan, Fuhrpark und Online-Anmeldung auf einen Blick. Live-Demo von PROJEKT EX.",
+      "meta": "Websites für Fahrschulen: Führerscheinklassen, Theorieplan, Fuhrpark und Online-Anmeldung auf einen Blick. Kundenprojekt von PROJEKT EX.",
       "h1": "Website für Fahrschulen: vom ersten Klick zur Anmeldung",
       "lead": "PROJEKT EX baut Websites für Fahrschulen, auf denen Fahrschüler Klassen, Theoriezeiten und Standorte sofort finden und sich direkt online voranmelden.",
       "text": [
