@@ -1,5 +1,7 @@
-# Lädt nur das Kontakt-SMTP (kontakt.php, inc/smtp.php) und legt die Zugangsdaten
-# als Datei außerhalb des Webroots ab. Kein Voll-Deploy, nichts wird gelöscht.
+# Lädt nur das Kontakt-SMTP (kontakt.php, inc/smtp.php).
+# Zugangsdaten liegen nur in TARGET/.smtp-private/ (per .htaccess gesperrt), nicht im Repo.
+# Kein Voll-Deploy, nichts wird gespiegelt oder gelöscht außer einer versehentlichen
+# Webroot-Kopie von projektex-smtp.php.
 # Secrets: IONOS_SFTP_* (bestehend) und SMTP_ANFRAGEN_PASSWORT (nicht im Repo).
 name: Deploy Kontakt-SMTP (projektex.de)
 
@@ -71,15 +73,17 @@ jobs:
           PY
           TARGET_NORM="${TARGET%/}"
           if [ "$DRY" = "true" ]; then
-            echo "Probelauf: kontakt.php und inc/smtp.php ins Webroot. Konfig nach TARGET/../projektex-smtp.php und TARGET/.smtp-private/ (htaccess). Nichts hochgeladen."
+            echo "Probelauf: kontakt.php und inc/smtp.php ins Webroot. Konfig nur nach TARGET/.smtp-private/ (htaccess). Webroot-Kopie projektex-smtp.php wuerde entfernt. Nichts hochgeladen."
             exit 0
           fi
           umask 077
           export HTACCESS="$RUNNER_TEMP/smtp-private-htaccess"
           echo Require all denied > "$HTACCESS"
-          # Zuerst Dateien, dann Konfig eine Ebene höher (falls möglich) und zusätzlich geschützt im Webroot
-          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; mkdir ${TARGET_NORM}/.smtp-private; put $HTACCESS -o ${TARGET_NORM}/.smtp-private/.htaccess; put $CFG -o ${TARGET_NORM}/.smtp-private/projektex-smtp.php; chmod 600 ${TARGET_NORM}/.smtp-private/projektex-smtp.php; put $CFG -o ${TARGET_NORM}/../projektex-smtp.php; chmod 600 ${TARGET_NORM}/../projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST" || lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; mkdir ${TARGET_NORM}/.smtp-private; put $HTACCESS -o ${TARGET_NORM}/.smtp-private/.htaccess; put $CFG -o ${TARGET_NORM}/.smtp-private/projektex-smtp.php; chmod 600 ${TARGET_NORM}/.smtp-private/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST"
-          echo "Upload fertig (Konfig außerhalb des Webroots oder in .smtp-private)."
+          # Kein Upload nach TARGET/../ : dieser Pfad landete im Webroot.
+          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; mkdir ${TARGET_NORM}/inc; put kontakt.php -o ${TARGET_NORM}/kontakt.php; put inc/smtp.php -o ${TARGET_NORM}/inc/smtp.php; mkdir ${TARGET_NORM}/.smtp-private; put $HTACCESS -o ${TARGET_NORM}/.smtp-private/.htaccess; put $CFG -o ${TARGET_NORM}/.smtp-private/projektex-smtp.php; chmod 600 ${TARGET_NORM}/.smtp-private/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST"
+          # Versehentliche Webroot-Kopie entfernen (existiert nicht mehr: lftp-Fehler ignorieren)
+          lftp -e "set sftp:auto-confirm no; set net:max-retries 2; set cmd:fail-exit no; rm -f ${TARGET_NORM}/projektex-smtp.php; bye" -u "$USER","$PASS" "sftp://$HOST" || true
+          echo "Upload fertig (Konfig nur in .smtp-private, Webroot-Kopie entfernt)."
 
       - name: "HTTP-Prüfung: Konfig nicht öffentlich, Formular-Skript erreichbar"
         if: ${{ inputs.dry_run == false }}
@@ -89,7 +93,7 @@ jobs:
           sleep 8
           code=$(curl -sS -o /tmp/smtp-cfg-body -w '%{http_code}' --max-time 20 https://projektex.de/projektex-smtp.php || true)
           if [ "$code" = "200" ]; then
-            echo "Konfigurationsdatei ist öffentlich erreichbar (HTTP 200), Abbruch"
+            echo "Konfigurationsdatei ist im Webroot erreichbar (HTTP 200), Abbruch"
             exit 1
           fi
           echo "Konfig /projektex-smtp.php nicht lesbar (Status ${code})"
