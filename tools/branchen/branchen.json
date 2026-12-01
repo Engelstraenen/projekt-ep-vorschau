@@ -135,6 +135,14 @@
       "bild": "img/branchen/bfs-960.webp",
       "kurz": "Website-Relaunch für ein Facility-Unternehmen aus Ratingen: das Haus im Schnitt, Wohn- und Firmenanlage, Hausmeister- und Zusatzleistungen."
     },
+    "service-point": {
+      "name": "Service Point",
+      "label": "Gebäudereinigung",
+      "art": "kunde",
+      "href": "referenzen/service-point/",
+      "bild": "img/branchen/service-point-960.webp",
+      "kurz": "Kundenprojekt für eine Gebäudereinigung aus Ratingen: Glas zum Freiwischen, zehn Leistungen und Angebot in 60 Sekunden."
+    },
     "glanzwerk": {
       "name": "GLANZWERK",
       "label": "Gebäudereinigung",
@@ -583,29 +591,28 @@
       "gruppe": "gebaeudeservice",
       "name": "Gebäudereinigung",
       "refs": [
-        "glanzwerk"
+        "service-point"
       ],
-      "status": "offen",
-      "title": "Website für Gebäudereinigung | PROJEKT EX",
-      "meta": "Websites für Gebäudereinigungen: Unterhalts-, Glas- und Fassadenreinigung zeigen, Angebot per Konfigurator. Live-Demo GLANZWERK von PROJEKT EX.",
-      "h1": "Website für Gebäudereinigung: sauber über Nacht",
-      "lead": "PROJEKT EX baut Websites für Gebäudereinigungen, die zeigen, was nachts im Büro passiert, und Gewerbekunden in wenigen Schritten zu einem Angebot führen.",
+      "title": "Website für Gebäudereinigung in Ratingen & NRW | PROJEKT EX",
+      "meta": "Websites für Gebäudereinigungen: Büro-, Praxis-, Treppenhaus- und Glasreinigung zeigen, Angebot in 60 Sekunden. Kundenprojekt von PROJEKT EX.",
+      "h1": "Website für Gebäudereinigung: sauber, das sieht man",
+      "lead": "PROJEKT EX baut Websites für Gebäudereinigungen, die Gewerbe- und Privatkunden ihre Leistungen klar zeigen und sie in wenigen Schritten zum Angebot führen.",
       "text": [
-        "Gewerbekunden vergleichen Reinigungsfirmen nach Verlässlichkeit, Leistungsumfang und Preis. Die Website sollte alle drei Fragen schnell beantworten und Vertrauen aufbauen, etwa mit festen Teams und dokumentierten Abläufen.",
-        "Ein Angebots-Konfigurator nimmt Fläche, Intervall und Leistungen auf, damit ihr schneller kalkulieren könnt."
+        "Gewerbekunden vergleichen Reinigungsfirmen nach Verlässlichkeit, Leistungsumfang und Preis. Die Website beantwortet alle drei Fragen schnell, mit Team, Bewertungen und klaren Leistungsseiten.",
+        "Ein kurzer Anfrage-Ablauf nimmt Objekt, Fläche und Intervall auf, damit ihr schneller kalkulieren könnt."
       ],
       "bausteine": [
         [
-          "Nachtschicht erzählt",
-          "Das leere Büro am Abend, morgens wie neu: der Ablauf als Scroll-Geschichte."
+          "Sauberkeit zum Anfassen",
+          "Beschlagenes Glas, das Besucher selbst freiwischen."
         ],
         [
-          "Angebot konfigurieren",
-          "Fläche, Intervall und Leistungen auswählen, Anfrage absenden."
+          "Angebot in 60 Sekunden",
+          "Objekt, Fläche und Intervall wählen, Anfrage absenden."
         ],
         [
-          "Leistungsseiten",
-          "Unterhalt, Glas, Fassade und Außenanlagen mit eigenen Unterseiten."
+          "Zehn Leistungsseiten",
+          "Büro, Praxis, Treppenhaus, Glas, Hausmeister, Winterdienst und mehr."
         ]
       ]
     },
