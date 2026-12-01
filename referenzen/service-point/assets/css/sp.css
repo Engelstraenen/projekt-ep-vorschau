@@ -294,3 +294,12 @@ dialog.mod::backdrop{background:rgba(42,49,56,.45);backdrop-filter:blur(6px)}
 @media (max-width:900px){ .hero .hint,.ba .lab{font-size:14px} .fact small a,.cap small a{display:inline-block;min-height:44px;line-height:44px} }
 @media (max-width:900px){ .tm span{font-size:14px;line-height:1.25;display:block} .tm b{font-size:15px} }
 @media (max-width:900px){ .note{font-size:14px} }
+
+/* ---------- Gewerblich / Privat ---------- */
+[hidden]{display:none!important}
+.hero .hero-seg{margin-top:14px}
+@media (min-width:1181px){.hero .hero-seg{display:none}}
+.foot ul.f-serv{display:flex;flex-direction:column}
+.tile{transition:box-shadow .4s,border-color .4s}
+.tile.top{border-color:var(--or);box-shadow:0 0 0 2px var(--or),0 14px 34px rgba(47,100,137,.16)}
+@media (max-width:760px){.toast{top:calc(78px + env(safe-area-inset-top,0px));bottom:auto}}
