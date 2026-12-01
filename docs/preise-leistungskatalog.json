@@ -3,9 +3,7 @@
     "name": "Websites",
     "source": "leistungen/websites.html",
     "einmalig": [
-      "One Pager",
-      "Neue Webseite",
-      "Neuer E-Commerce-Shop"
+      "Kennenlernpreis: Website"
     ],
     "laufend": [],
     "pakete": []
@@ -52,8 +50,7 @@
     "name": "Apps",
     "source": "leistungen/apps.html",
     "einmalig": [
-      "Neue App",
-      "Neue E-Commerce-App"
+      "Kennenlernpreis: App"
     ],
     "laufend": [],
     "pakete": []
