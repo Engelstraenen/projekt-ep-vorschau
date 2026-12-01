@@ -10,6 +10,11 @@
   const kaps = [...document.querySelectorAll('[data-szene]')];
   if (!buehne || !kaps.length) return;
   const szenen = Object.fromEntries([...buehne.querySelectorAll('.szene')].map(s => [s.dataset.k, s]));
+  // Filme weiter unten (data-spaeter) erst laden, wenn ihr Kapitel naht (schneller erster Aufbau)
+  Object.entries(szenen).forEach(([k, sz]) => { const v = sz.querySelector('video[data-spaeter]'); if (!v) return;
+    const lade = () => { if (v.dataset.geladen) return; v.dataset.geladen = 1; v.preload = 'auto'; v.load(); if (v.hasAttribute('data-auto')) v.play().catch(() => {}); };
+    const ks = kaps.filter(x => x.dataset.szene === k); if (!ks.length || !('IntersectionObserver' in window)) return lade();
+    const o = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { o.disconnect(); lade(); } }, { rootMargin: '200% 0px' }); ks.forEach(x => o.observe(x)); });
   const touch = matchMedia('(hover: none)').matches;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let vw = innerWidth, vh = innerHeight;

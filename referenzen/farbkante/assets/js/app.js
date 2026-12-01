@@ -67,13 +67,16 @@
     box = box || $('.media', sec);
     var v = $('.vid', box), stage = $('.stage', sec), ok = false, own = !box.classList.contains('media');
     var base = v.getAttribute('data-src'), key = v.getAttribute('data-key') || sec.id;
-    if (base && (window.FK_VID || {})[key]) {
+    if (base && (window.FK_VID || {})[key]) (sec.id === 'fassade' || !('IntersectionObserver' in window) ? function (f) { f(); } : function (f) {
+      // spätere Kapitel erst kurz vor dem Hinscrollen laden (schneller erster Aufbau)
+      var o = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { o.disconnect(); f(); } }, { rootMargin: '150% 0px' }); o.observe(sec);
+    })(function () {
       var s = document.createElement('source');
       // volle 2K-Auflösung: Desktop 2560, Handy hochkant 1080x1440-Ausschnitt (-p), Handy quer 1280 (-m)
       s.src = base + (mobile() ? (innerWidth / innerHeight <= .75 ? '-p' : '-m') : '') + '.mp4?v=' + FK_VID._v; s.type = 'video/mp4'; v.appendChild(s);
       v.addEventListener('loadeddata', function () { ok = true; (own ? box : stage).classList.add('has-vid'); });
       v.load(); var pr = v.play && v.play(); if (pr && pr.then) pr.then(function () { v.pause(); }).catch(function () {});
-    }
+    });
     var want = 0, cur = 0, last = -1;
     return function (p, z) {
       if (z != null) box.style.setProperty('--z', z);

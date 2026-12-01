@@ -10,6 +10,9 @@ const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 const firma = new URLSearchParams(location.search).get('firma');
 if (firma) { $$('.firma').forEach(e => e.textContent = firma.toUpperCase()); document.title = document.title.replace('ASTREIN', firma); }
 
+/* Scroll-Filme ab Film 2 erst laden, wenn ihr Abschnitt naht (schneller erster Aufbau) */
+const vNah = new WeakSet();
+const vIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { vIO.unobserve(e.target); vNah.add(e.target); loadImgs(); } }), { rootMargin: '150% 0px' }) : null;
 /* Bilder: nur vorhandene laden, fehlende ausblenden (nie Platzhalter) */
 function loadImgs() {
   $$('img[data-k]').forEach(im => {
@@ -23,6 +26,8 @@ function loadImgs() {
     const e = VID[v.dataset.v];
     if (!e) { v.hidden = true; return; }
     const src = mobile() && e.m ? e.m : e.d;
+    const ab = v.closest('section') || v;
+    if (vIO && v.dataset.v !== 'v1' && v.getAttribute('preload') === 'auto' && !v.dataset.src && !vNah.has(ab)) { vIO.observe(ab); return; }
     if (v.dataset.src !== src) { v.dataset.src = src; v.src = src; if (e.poster) v.poster = e.poster; }
     v.hidden = false;
   });

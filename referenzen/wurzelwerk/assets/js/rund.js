@@ -262,7 +262,7 @@
      ohne Stopps an den Stationen. Ankerpunkte: Station n beginnt bei Filmzeit T[n], Seitenende = Filmende.
      Masterfile V2.85/V2.87: Desktop 4K, all-intra (kein Blockflimmern beim Spulen), deshalb je Station eine Datei
      f1…f8 (< 100 MB); die Dateien schließen bildgenau aneinander an, gezeigt wird immer genau eine. */
-  var T = [0, 4.5, 9.6, 13.6, 16.6, 20.6, 24.4, 28.0, 30.04], VER = 3;
+  var T = [0, 4.5, 9.6, 13.6, 16.6, 20.6, 24.4, 28.0, 30.04], VER = 4;
   var segs = [], filmOn = false, port = false;
   for (var q = 0; q < 8; q++) {
     var fv = document.createElement('video'); fv.className = 'clip film'; fv.muted = true; fv.playsInline = true;
