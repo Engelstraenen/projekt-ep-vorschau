@@ -32,16 +32,13 @@ h1,h2,h3{font-weight:650;letter-spacing:-.025em;line-height:1.02}
 .nav ul{display:flex;gap:4px;list-style:none;margin-left:auto}
 .nav ul a{display:block;padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:550;font-size:15px}
 .nav ul a:hover{background:rgba(255,255,255,.6)}
-.seg{display:inline-flex;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);border-radius:999px;padding:3px;backdrop-filter:blur(10px)}
-.seg button{min-height:38px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--mute)}
-.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
 .burger{display:none;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.7);margin-left:auto}
 .burger i{display:block;width:20px;height:2px;background:var(--ink);margin:5px auto;transition:transform .3s}
 .menu{position:fixed;inset:0;z-index:70;background:var(--paper);padding:90px 6vw 40px;display:flex;flex-direction:column;gap:6px;transform:translateY(-100%);transition:transform .45s cubic-bezier(.7,0,.2,1);overflow:auto}
 .menu.open{transform:none}
 .menu a{font-size:30px;font-weight:650;text-decoration:none;padding:8px 0;border-bottom:1px solid var(--line)}
 .menu .x{position:absolute;top:18px;right:5vw;width:48px;height:48px;font-size:30px}
-@media (max-width:1180px){.nav ul{display:none}.burger{display:block}.nav .seg{display:none}.nav .btn-or{display:none}}
+@media (max-width:1180px){.nav ul{display:none}.burger{display:block}.nav .btn-or{display:none}}
 @media (max-width:600px){.nav .logo img{height:36px}}
 
 /* HERO */
@@ -287,7 +284,6 @@ dialog.mod::backdrop{background:rgba(42,49,56,.45);backdrop-filter:blur(6px)}
 /* Handy: Mindestgrößen 14 px Text, 44 px Tipp-Flächen */
 @media (max-width:900px){
   .subnav a span,.k,.hint,.chap-no,.kpis small,.foot small,.f-rv small,.cap small,.fact small,.ex em,.tile .n{font-size:14px}
-  .seg button{min-height:44px}
   .nav .logo{display:inline-flex;align-items:center;min-height:44px}
 }
 @media (max-height:520px) and (orientation:landscape){ .cap small{display:none} }
@@ -295,11 +291,11 @@ dialog.mod::backdrop{background:rgba(42,49,56,.45);backdrop-filter:blur(6px)}
 @media (max-width:900px){ .tm span{font-size:14px;line-height:1.25;display:block} .tm b{font-size:15px} }
 @media (max-width:900px){ .note{font-size:14px} }
 
-/* ---------- Gewerblich / Privat ---------- */
+/* ---------- Hinweis: für Gewerbe und Privat ---------- */
 [hidden]{display:none!important}
-.hero .hero-seg{margin-top:14px}
-@media (min-width:1181px){.hero .hero-seg{display:none}}
-.foot ul.f-serv{display:flex;flex-direction:column}
-.tile{transition:box-shadow .4s,border-color .4s}
-.tile.top{border-color:var(--or);box-shadow:0 0 0 2px var(--or),0 14px 34px rgba(47,100,137,.16)}
+.both{display:inline-block;font-size:14px;font-weight:600;color:var(--or-d);letter-spacing:.01em}
+.tile .both{position:relative;z-index:1;margin-top:8px;line-height:1.3}
+.cap .both{margin-top:10px}
+.sub-hero .cap .both{background:rgba(255,255,255,.85);border-radius:999px;padding:5px 12px;margin:8px 0 6px}
 @media (max-width:760px){.toast{top:calc(78px + env(safe-area-inset-top,0px));bottom:auto}}
+.tile{padding-top:52px}.tile h3{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}@media (max-width:700px){.tile{padding-top:46px}}

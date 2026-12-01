@@ -14,21 +14,7 @@ const menu = $('.menu');
 $$('[data-menu]').forEach(b => b.addEventListener('click', () => { const o = !menu.classList.contains('open'); menu.classList.toggle('open', o); document.body.style.overflow = o ? 'hidden' : ''; }));
 $$('.menu a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); document.body.style.overflow = ''; }));
 
-/* ---------- Gewerblich / Privat: stellt die ganze Seite um ---------- */
-const MODE_MSG = { gewerblich: 'Ansicht Gewerblich: Leistungen für Firmen zuerst.', privat: 'Ansicht Privat: Leistungen für Wohnanlagen und Hausverwaltungen zuerst.' };
-const setMode = (m, user) => {
-  document.documentElement.dataset.mode = m;
-  $$('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === m));
-  $$('[data-only]').forEach(e => e.hidden = e.dataset.only !== m);
-  $$('[data-og]').forEach(e => e.style.order = m === 'privat' ? e.dataset.op : e.dataset.og);
-  $$('.tile[data-og]').forEach(t => { const r = +(m === 'privat' ? t.dataset.op : t.dataset.og); t.querySelector('.n').textContent = String(r).padStart(2, '0'); t.classList.toggle('top', r <= 4); });
-  const msg = $('#msg'); if (msg) msg.placeholder = m === 'privat' ? msg.dataset.phP : msg.dataset.phG;
-  document.dispatchEvent(new CustomEvent('spmode', { detail: { m, user } }));
-  try { localStorage.spMode = m; } catch (e) {}
-  if (user) toast(MODE_MSG[m]);
-};
-$$('.seg button').forEach(b => b.addEventListener('click', () => { if (document.documentElement.dataset.mode !== b.dataset.mode) setMode(b.dataset.mode, true); }));
-const modeStart = (() => { const q = new URLSearchParams(location.search).get('modus'); if (q === 'privat' || q === 'gewerblich') return q; try { return localStorage.spMode || 'gewerblich'; } catch (e) { return 'gewerblich'; } })();
+try { localStorage.removeItem('spMode'); } catch (e) {}
 
 /* ---------- Einblenden ---------- */
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .25 });
@@ -211,21 +197,15 @@ if (calc) {
     if (art === 'glas') { h = m2 / 60; $('#einheit').textContent = 'Stunden je Glasreinigung'; $('#rw').textContent = 'ca. 60 m² Glas/h (Richtwert)'; $('#n').textContent = Math.round(52 / Math.max(1, 52 / (x * 2))) + ' Einsätze/Jahr'; }
     else { h = m2 / per * nights / 12; $('#einheit').textContent = 'Reinigungsstunden pro Monat'; $('#rw').textContent = per + ' m²/h Richtwert (' + (x >= 5 ? 'tägliche' : 'seltenere') + ' Reinigung)'; $('#n').textContent = nights + ' Einsätze/Jahr'; }
     $('#h').textContent = (Math.round(h * 2) / 2).toLocaleString('de-DE', { maximumFractionDigits: 1 });
-    $('#sum').value = `Objekt: ${calc.querySelector('[name=art]:checked').dataset.l}, ${m2} m², ${x}×/Woche, ${fe} Wochen Pause, ca. ${$('#h').textContent} ${$('#einheit').textContent}, Kundenart: ${document.documentElement.dataset.mode === 'privat' ? 'Privat / Wohnanlage' : 'Gewerblich'}`;
+    $('#sum').value = `Objekt: ${calc.querySelector('[name=art]:checked').dataset.l}, ${m2} m², ${x}×/Woche, ${fe} Wochen Pause, ca. ${$('#h').textContent} ${$('#einheit').textContent}`;
   };
-  calc.addEventListener('input', out);
-  const preset = m => {
-    const P = m === 'privat' ? { art: 'treppe', m2: 150, x: 1, fe: 0 } : { art: 'buero', m2: 400, x: 5, fe: 3 };
-    calc.querySelector(`[name=art][value=${P.art}]`).checked = true;
-    $('#m2').value = P.m2; $('#x').value = P.x; $('#fe').value = P.fe; out();
-  };
-  document.addEventListener('spmode', e => preset(e.detail.m));
+  calc.addEventListener('input', out); out();
   $('#send').addEventListener('click', e => {
     e.preventDefault();
     const n = $('#nm').value.trim(), t = $('#tel').value.trim();
     if (!n || !t) { toast('Bitte Name und Telefon eintragen.'); return; }
     const body = encodeURIComponent(`${$('#sum').value}\nName: ${n}\nTelefon: ${t}\nNachricht: ${$('#msg').value}`);
-    location.href = `mailto:info@service-point-ratingen.de?subject=${encodeURIComponent('Anfrage über die Webseite (' + (document.documentElement.dataset.mode === 'privat' ? 'Privat' : 'Gewerblich') + ')')}&body=${body}`;
+    location.href = `mailto:info@service-point-ratingen.de?subject=${encodeURIComponent('Anfrage über die Webseite')}&body=${body}`;
   });
 }
 function toast(m) { const t = $('.toast'); if (!t) return alert(m); t.textContent = m; t.hidden = false; clearTimeout(t._t); t._t = setTimeout(() => t.hidden = true, 3200); }
@@ -248,5 +228,4 @@ if (mod) {
   mod.addEventListener('close', () => clearInterval(iv));
 }
 $$('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
-setMode(modeStart, false);
 })();
