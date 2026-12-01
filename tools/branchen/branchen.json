@@ -197,10 +197,8 @@
       "name": "EISWERK",
       "label": "Eisdiele",
       "art": "demo",
-      "status": "offen",
-      "grund": "Eugen 26.11. 10:08: nur Seiten, die Eugen ausdrücklich für fertig erklärt hat",
       "href": "referenzen/eiswerk/",
-      "bild": "img/branchen/eiswerk-960.webp",
+      "bild": "img/websites/eiswerk-poster-960.webp",
       "kurz": "Eis, Bowls und Shakes: bunt, schnell, mit Karte zum Durchwischen."
     },
     "flutlicht27": {
@@ -842,7 +840,6 @@
       "refs": [
         "eiswerk"
       ],
-      "status": "offen",
       "title": "Website für Eisdielen und Eiscafés | PROJEKT EX",
       "meta": "Websites für Eisdielen: Sorten des Tages, Bowls und Shakes, Öffnungszeiten und Weg. Bunt, schnell, für das Handy gemacht. Live-Demo EISWERK.",
       "h1": "Website für Eisdielen: Lust auf Eis in drei Sekunden",
