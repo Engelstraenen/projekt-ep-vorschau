@@ -1,0 +1,131 @@
+/* WETTERSEITE V6 „Höhenmeter“: Schiefer-Anthrazit + Kupfer (Storyboard OA-1a). Nur Startseite, Rest aus style.css */
+.hm-seite{--hb:#101418;--hb-rgb:16,20,24;--ku:#c8814f;--ku-rgb:200,129,79;--rail:clamp(64px,7.5vw,120px);background:var(--hb)}
+.hm-seite .kopf{background:linear-gradient(180deg,rgba(var(--hb-rgb),.75),transparent)}
+.hm-seite .knopf{background:var(--ku);color:#1a0e06}
+.hm-seite .knopf.hohl{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.hm-seite em{color:var(--ku);font-style:italic}
+.hm-seite .kicker{color:var(--ku)}
+
+.hm{position:relative;height:calc(var(--n) * 125svh)}
+.hm .buehne{position:sticky;top:0;height:100svh;overflow:hidden}
+.hm .bilder,.hm .st{position:absolute;inset:0;margin:0}
+.hm .st{opacity:0;will-change:transform,opacity;transform-origin:var(--fx) var(--fy)}
+.hm .st.an{opacity:1}
+.hm .st>img,.hm .st>video,.hm .dach img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx) var(--fy)}
+.hm .schleier{position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(90deg,rgba(var(--hb-rgb),.82) 0,rgba(var(--hb-rgb),.45) calc(var(--rail) + 30%),transparent 62%),
+  linear-gradient(0deg,rgba(var(--hb-rgb),.72),transparent 38%),linear-gradient(180deg,rgba(var(--hb-rgb),.55),transparent 22%)}
+.hm .blitz{position:absolute;inset:0;background:#e8eeff;opacity:0;mix-blend-mode:screen;pointer-events:none;z-index:3}
+
+/* Höhenmesser = Navigation */
+.hoehe{position:absolute;left:0;top:0;bottom:0;width:var(--rail);z-index:5;border-right:1px solid rgba(255,255,255,.12);background:rgba(var(--hb-rgb),.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hoehe .lineal{position:absolute;right:0;top:0;bottom:0;width:22px;
+  background:repeating-linear-gradient(180deg,rgba(255,255,255,.32) 0 1px,transparent 1px 12px),repeating-linear-gradient(180deg,rgba(255,255,255,.6) 0 1px,transparent 1px 60px);
+  background-size:10px 100%,22px 100%;background-repeat:no-repeat;background-position:right top,right top;transform:translateY(calc(var(--lauf,0) * -1px))}
+.hoehe .wert{position:absolute;left:0;right:0;bottom:clamp(28px,8vh,80px);display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--ku)}
+.hoehe .wert b{font:400 clamp(44px,6vw,92px)/.9 var(--serif);writing-mode:vertical-rl;transform:rotate(180deg);font-variant-numeric:tabular-nums;letter-spacing:-.02em;min-height:3.2ch;text-align:right}
+.hoehe .wert span{font:600 13px var(--sans);letter-spacing:.12em;color:rgba(255,255,255,.7)}
+.hoehe .skala{position:absolute;left:100%;top:calc(var(--kopf) + 24px);display:flex;flex-direction:column;gap:2px;padding-left:14px;opacity:0;pointer-events:none;transition:opacity .3s}
+.hoehe:hover .skala,.hoehe:focus-within .skala{opacity:1;pointer-events:auto}
+.hoehe .skala a{display:flex;gap:10px;align-items:baseline;min-height:36px;padding:6px 12px;border-radius:10px;background:rgba(var(--hb-rgb),.82);color:var(--ink);font:500 15px var(--sans);text-decoration:none;white-space:nowrap}
+.hoehe .skala a b{color:var(--ku);min-width:58px;font-weight:600}
+.hoehe .skala a.an{box-shadow:inset 0 0 0 1px var(--ku)}
+
+/* Texte je Station */
+.texte{position:absolute;inset:0;z-index:4;pointer-events:none}
+.tx{position:absolute;left:calc(var(--rail) + var(--pad));right:var(--pad);bottom:clamp(56px,12vh,120px);max-width:620px;display:grid;gap:16px;opacity:0;transform:translateY(24px);transition:opacity .45s,transform .45s;pointer-events:none}
+.tx.an{opacity:1;transform:none;pointer-events:auto}
+.tx h1,.tx h2{font:400 clamp(44px,6.4vw,104px)/.98 var(--serif);letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
+.tx h2{font-size:clamp(38px,5vw,80px)}
+.tx p{font:400 clamp(16px,1.3vw,19px)/1.5 var(--sans);color:rgba(255,255,255,.88);max-width:34em;text-shadow:0 1px 18px rgba(0,0,0,.5)}
+.tx .reihe{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.tx .quelle{font:12px var(--sans);color:rgba(255,255,255,.55)}
+.tx .zahl{display:flex;gap:14px;align-items:baseline}.tx .zahl b{font:400 44px/1 var(--serif);color:var(--ku)}.tx .zahl span{font:15px/1.4 var(--sans);color:rgba(255,255,255,.85);max-width:22em}
+.tx .mehr{color:var(--ink);font:600 15px var(--sans);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.tx .mehr::after{content:"→";color:var(--ku)}
+.tx.mit-form{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,400px);gap:clamp(24px,5vw,80px);align-items:end}
+.tx.mit-form>*:not(.karte){grid-column:1}
+.tx.mit-form .karte{grid-column:2;grid-row:1/span 4;padding:24px;border-radius:20px;background:rgba(var(--hb-rgb),.86);border:1px solid rgba(255,255,255,.14);display:grid;gap:12px}
+.tx .karte label{display:grid;gap:6px;font:500 14px var(--sans);color:rgba(255,255,255,.8)}
+.tx .karte input,.tx .karte select{min-height:48px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.35);color:var(--ink);padding:0 14px;font:16px var(--sans)}
+.tx .danke{display:none}.tx .danke.an{display:grid}
+
+/* Station 2: Baustellen-Pins */
+.pins{position:absolute;inset:0}
+.pin{position:absolute;left:calc(var(--sx,var(--px)) * 1%);top:calc(var(--sy,var(--py)) * 1%);width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:none;border:0;cursor:pointer;z-index:2}
+.pin i{position:absolute;inset:14px;border-radius:50%;background:var(--ku);box-shadow:0 0 0 0 rgba(var(--ku-rgb),.6);animation:puls 2s infinite}
+.pin span{position:absolute;left:36px;top:50%;transform:translateY(-50%);white-space:nowrap;padding:8px 12px;border-radius:10px;background:rgba(var(--hb-rgb),.86);color:var(--ink);font:500 13px/1.35 var(--sans);text-align:left;opacity:.0;transition:opacity .3s}
+.pin span b{display:block;color:var(--ku);font-weight:600}
+.st.an .pin span,.pin:hover span,.pin:focus span{opacity:1}
+@keyframes puls{70%{box-shadow:0 0 0 16px rgba(var(--ku-rgb),0)}100%{box-shadow:0 0 0 0 rgba(var(--ku-rgb),0)}}
+
+/* Station 3: Wärmebild-Ring */
+.ring{position:absolute;left:calc(var(--sx,var(--px)) * 1%);top:calc(var(--sy,var(--py)) * 1%)}
+.ring i{display:block;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:1.5px solid var(--ku);box-shadow:0 0 0 10px rgba(var(--ku-rgb),.14);animation:ping 2s infinite}
+.ring span{position:absolute;left:72px;top:-16px;white-space:nowrap;padding:8px 12px;border-radius:10px;background:rgba(var(--hb-rgb),.86);font:600 14px var(--sans);color:var(--ink)}
+@keyframes ping{50%{transform:scale(1.1)}}
+
+/* Station 4: Dach-Konfigurator (deckungsgleiche Bilder, Wechsel als Eindecken von oben nach unten) */
+.daecher{position:absolute;inset:0}
+.dach{position:absolute;inset:0;clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.dach.an{clip-path:inset(0 0 0 0)}
+.stoffe{display:flex;flex-wrap:wrap;gap:10px}
+.stoffe button{display:grid;grid-template-columns:36px auto;grid-template-rows:auto auto;column-gap:10px;align-items:center;min-height:56px;padding:8px 16px 8px 8px;border-radius:16px;border:1px solid rgba(255,255,255,.2);background:rgba(var(--hb-rgb),.7);color:var(--ink);font:600 15px var(--sans);text-align:left;cursor:pointer}
+.stoffe button i{grid-row:span 2;width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.stoffe button small{font:400 12px var(--sans);color:rgba(255,255,255,.65)}
+.stoffe button.an{border-color:var(--ku);background:rgba(var(--ku-rgb),.16)}
+
+/* Station 7: Kinetik */
+.tx .kin{display:flex;flex-direction:column;gap:2px}
+.tx .kin span{font:400 clamp(30px,3.6vw,56px)/1.05 var(--serif);color:var(--ink);opacity:0;transform:translateX(-40px);transition:opacity .5s,transform .5s}
+.tx.an .kin span{opacity:1;transform:none}
+.tx.an .kin span:nth-child(2){transition-delay:.15s}.tx.an .kin span:nth-child(3){transition-delay:.3s}.tx.an .kin span:nth-child(4){transition-delay:.45s;color:var(--ku)}
+
+.hm .scrolltipp{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);z-index:4;font:600 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.7);opacity:calc(1 - var(--p0,0) * 6)}
+
+/* Stimmen ganz unten */
+.stimmen-hm{background:var(--hb);padding:clamp(72px,12vh,140px) 0 clamp(56px,8vh,96px)}
+.stimmen-hm .innen{margin-left:calc(var(--rail) + var(--pad));margin-right:var(--pad);display:grid;gap:18px}
+.stimmen-hm h2{font:400 clamp(38px,5vw,72px)/1 var(--serif);color:var(--ink)}
+.laufband{position:relative;min-height:170px}
+.hm-stimme{position:absolute;inset:0;margin:0;display:grid;gap:10px;align-content:start;max-width:760px;opacity:0;transition:opacity .8s}
+.hm-stimme.an{opacity:1}
+.hm-stimme blockquote{font:400 clamp(26px,2.8vw,40px)/1.2 var(--serif);color:var(--ink)}
+.hm-stimme figcaption{font:600 13px var(--sans);color:var(--ku);letter-spacing:.04em}
+.stimmen-hm .quelle{font:13px var(--sans);color:rgba(255,255,255,.55);max-width:40em}
+
+@media (max-width:860px){
+  .hm-seite{--rail:46px}
+  .hoehe .wert{bottom:auto;top:calc(var(--kopf) + 16px)}
+  .hoehe .wert b{font-size:34px}
+  .hoehe .skala{display:none}
+  .tx{left:calc(var(--rail) + 14px);right:14px;bottom:clamp(28px,6vh,56px);gap:12px}
+  .tx h1{font-size:clamp(38px,11vw,56px)}.tx h2{font-size:clamp(32px,9vw,46px)}
+  .tx p{font-size:16px}
+  .tx.mit-form{grid-template-columns:1fr}
+  .tx.mit-form .karte{grid-column:1;grid-row:auto;padding:16px}
+  .hm .schleier{background:linear-gradient(0deg,rgba(var(--hb-rgb),.92) 0,rgba(var(--hb-rgb),.55) 48%,transparent 72%),linear-gradient(180deg,rgba(var(--hb-rgb),.6),transparent 20%)}
+  .pin span{left:auto;right:36px}
+  .ring span{left:-80px;top:70px}
+  .stoffe button{flex:1 1 calc(50% - 5px);font-size:14px}
+  .tx .kin span{font-size:30px}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .tx{bottom:16px;gap:8px}.tx p,.tx .quelle,.tx .zahl,.stoffe button small{display:none}
+  .tx h1,.tx h2{font-size:34px}.tx .kin span{font-size:24px}
+  .tx.mit-form{grid-template-columns:1fr 280px}.tx.mit-form .karte{grid-column:2;padding:10px;gap:6px}.tx .karte input,.tx .karte select{min-height:40px}
+  .hoehe .wert{top:auto;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){.hm .st{transform:none!important}.pin i,.ring i{animation:none}}
+.hm .tx .danke:not([style*="block"]){display:none}
+@media (max-width:860px){.tx.mit-form .karte label:nth-of-type(2){display:none}.tx.mit-form .karte .demo{font-size:12px}.tx.mit-form{bottom:16px}}
+
+/* Etiketten klappen zur Bildmitte, Mindestgröße 14 px */
+.pin.links span{left:auto;right:36px}
+.ring.links span{left:auto;right:72px}
+@media (max-width:860px){.pin span{left:36px;right:auto}.pin.links span{left:auto;right:36px}.ring span,.ring.links span{left:-100px;right:auto;top:70px}}
+.tx .quelle,.hm .scrolltipp,.stoffe button small,.tx .karte .demo,.hm .demo{font-size:14px}
+.stoffe button small{font-size:13.5px}
+.hm .tx p.demo{font-size:14px!important}
+
+@media (max-width:860px){.ring span,.ring.links span{left:-100px;right:auto;top:-96px}.hm .st>img,.hm .st>video,.hm .dach img{object-position:var(--fxm,var(--fx)) var(--fy)}}

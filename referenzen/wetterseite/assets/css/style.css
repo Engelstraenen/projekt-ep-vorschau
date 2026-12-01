@@ -3,8 +3,8 @@
 @font-face{font-family:"Newsreader";src:url(../fonts/newsreader-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
 :root{
-  --bg:#0f2b2f; --bg-rgb:15,43,47; --bg2:#0a1f22; --bg3:#153a3f;
-  --or:#ff7a5c; --or-rgb:255,122,92; --on-or:#14262a;
+  --bg:#101418; --bg-rgb:16,20,24; --bg2:#0b0e11; --bg3:#1a2027;
+  --or:#c8814f; --or-rgb:200,129,79; --on-or:#1a0e06;
   --ink:#f3efe8; --ink-rgb:243,239,232; --mut:#a9bcbc; --paper:#f3efe8; --paper-ink:#14262a;
   --serif:"Newsreader",Georgia,serif; --sans:"Inter Tight",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   --pad:clamp(16px,4vw,56px); --kopf:68px;
@@ -291,3 +291,8 @@ body.hell{background:var(--paper);color:var(--paper-ink)}
   .kinetik span{font-size:30px}
   .szene[data-k="6"] .txt.tu{display:none}
 }
+
+/* V6 Höhenmeter: kein Split mehr auf Unterseiten, ein Vollbild, unten dunkel verlaufen */
+.u-hero .unten,.u-hero .linie{display:none}
+.u-hero .oben{clip-path:none!important}
+.u-hero .oben::after{background:linear-gradient(0deg,rgba(var(--bg-rgb),.88),rgba(var(--bg-rgb),.2) 55%,rgba(var(--bg-rgb),.45))}
