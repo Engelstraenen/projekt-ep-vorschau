@@ -21,8 +21,11 @@ $$('img[data-n]', sec).forEach(im => { const id = im.dataset.n; if (IMG[id]) { i
 /* Filme (Scroll spult). Fehlt ein Film, übernimmt das Standbild. */
 const V = $$('video[data-v]', sec);
 const VID = window.VID || {};
-V.forEach(v => { v.muted = true; v.playsInline = true; v.preload = 'auto'; const id = v.dataset.v, x = VID[id]; if (!x) return;
-  v.src = 'assets/vid/' + id + (mob() ? '-m' : '') + '.mp4?v=' + x.v; v.load(); v.addEventListener('loadeddata', () => v.classList.add('ok'), { once: true }); });
+V.forEach((v, i) => { v.muted = true; v.playsInline = true; v.preload = 'auto'; const id = v.dataset.v, x = VID[id]; if (!x) return;
+  const lade = () => { if (v.getAttribute('src')) return; v.src = 'assets/vid/' + id + (mob() ? '-m' : '') + '.mp4?v=' + x.v; v.load(); v.addEventListener('loadeddata', () => v.classList.add('ok'), { once: true }); };
+  // Film 1 sofort, die weiteren erst beim ersten Scrollen (schneller erster Aufbau)
+  if (i === 0) lade(); else { const los = () => { removeEventListener('scroll', los); removeEventListener('touchstart', los); removeEventListener('wheel', los); lade(); };
+    addEventListener('scroll', los, { passive: true }); addEventListener('touchstart', los, { passive: true }); addEventListener('wheel', los, { passive: true }); if (scrollY > 0) los(); } });
 
 /* Punkte in Bild-Anteilen (u, v): wohin die Kamera fährt (gemessen an den Fotos LRD*) */
 const PT = {

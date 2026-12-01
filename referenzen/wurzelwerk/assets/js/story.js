@@ -9,6 +9,7 @@
   function cl(v, a, b) { return Math.max(a, Math.min(b, v)); }
   function ez(x) { return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
 
+  var LQ = [];
   // Medien: Foto sofort, Film nur wenn vorhanden (nie Platzhalter, fehlt beides: Station bleibt dunkel und Text trägt)
   M.forEach(function (m) {
     var k = m.dataset.img, im = m.querySelector('img'), v = m.querySelector('video');
@@ -20,9 +21,17 @@
       v.addEventListener('loadeddata', function () { m.classList.add('vok'); tick(); });
       var u = '../assets/vid/sub/' + vid + (port ? '-p' : '') + '.mp4?v=' + (window.WW_VER || 1);
       /* 4K all-intra als Blob laden: Spulen springt sonst beim Nachladen einzelner Bereiche (Masterfile V2.88) */
-      fetch(u).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (b) { v.src = URL.createObjectURL(b); }).catch(function () { v.src = u; });
+      LQ.push(function () { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (b) { v.src = URL.createObjectURL(b); }).catch(function () { v.src = u; }); });
     } else v.remove();
   });
+  /* Ladereihenfolge: erster Film sofort, die weiteren nacheinander ab dem ersten Scrollen (schneller erster Aufbau) */
+  (function () {
+    var first = LQ.shift(), started = false;
+    function weiter() { var f = LQ.shift(); if (f) f().then(weiter, weiter); }
+    function los() { if (started) return; started = true; ['scroll', 'touchstart', 'wheel'].forEach(function (t) { removeEventListener(t, los); }); weiter(); }
+    if (first) first();
+    if (scrollY > 0) los(); else ['scroll', 'touchstart', 'wheel'].forEach(function (t) { addEventListener(t, los, { passive: true }); });
+  })();
 
   function geo(m) { /* sichtbare 16:9-Bildfläche eines Mediums in px (object-fit: cover + object-position) */
     var w = innerWidth, h = innerHeight, r = 16 / 9, fw, fh, px = parseFloat((m.dataset.posm || '50% 50%').split(' ')[0]) / 100;

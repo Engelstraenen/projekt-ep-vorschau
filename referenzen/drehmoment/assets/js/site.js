@@ -16,7 +16,10 @@ menue && $$('a', menue).forEach(a => a.addEventListener('click', () => menue.cla
 // ---------- Scroll-Filme ----------
 const filme = $$('.film').map(sec => {
   const v = $('video', sec), bars = $('.fortschritt-film', sec);
-  if (v) { v.src = klein ? v.dataset.srcM : v.dataset.srcD; v.load(); v.addEventListener('loadeddata', () => v.classList.add('da'), { once: true }); }
+  if (v) { const lade = () => { if (v.getAttribute('src')) return; v.src = klein ? v.dataset.srcM : v.dataset.srcD; v.load(); v.addEventListener('loadeddata', () => v.classList.add('da'), { once: true }); };
+    // nur Film 1 sofort, die anderen erst kurz bevor man hinscrollt (schneller erster Aufbau)
+    if (sec === document.querySelector('.film') || !('IntersectionObserver' in window)) lade();
+    else { const o = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { o.disconnect(); lade(); } }, { rootMargin: '150% 0px' }); o.observe(sec); } }
   return { sec, v, ziel: 0, ist: 0, t: $$('[data-t]', sec).map(e => { const [a, b] = e.dataset.t.split('-').map(Number); return { e, a, b }; }), bars };
 });
 const zw = $$('.zwischen');
