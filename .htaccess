@@ -36,6 +36,8 @@ DirectoryIndex index.html
 
   # Branchen-Hub: /branchen/ (mit Schraegstrich) -> /branchen, sonst stimmen relative Links nicht
   RewriteRule ^branchen/$ /branchen [R=301,L]
+  # Eisdiele ausgeblendet (Eugen 01.12.): EISWERK steht unter Gastronomie
+  RewriteRule ^branchen/website-eisdiele(\.html)?$ /branchen/website-gastronomie [R=301,L]
 
   # 3b) .html-Doppel der Hauptseiten dauerhaft auf die saubere Adresse (SEO-Lauf 28.11.2026).
   #     Nur Wurzel, leistungen/ und branchen/ sowie referenzen/index.html; Referenz-Websites und Demos behalten .html.

@@ -34,8 +34,13 @@
     },
     {
       "id": "handel",
-      "name": "Handel und Studios",
-      "text": "Juwelier und Friseur: Läden, die man schon auf dem Handy betreten möchte."
+      "name": "Handel",
+      "text": "Shops und Produktverkäufer: Ware, die man online von allen Seiten sehen will."
+    },
+    {
+      "id": "friseure",
+      "name": "Friseure",
+      "text": "Salons und Barbershops: Look ansehen, Termin buchen."
     },
     {
       "id": "umzug",
@@ -43,9 +48,24 @@
       "text": "Umzugsunternehmen: Festpreis-Anfrage in wenigen Minuten statt Besichtigungstermin."
     },
     {
-      "id": "beratung",
-      "name": "Beratung, Gesundheit und Immobilien",
-      "text": "Steuerkanzlei, Zahnarztpraxis und Neubauprojekt: Vertrauen aufbauen, Termine und Anfragen vereinfachen."
+      "id": "immobilien",
+      "name": "Immobilien",
+      "text": "Neubau und Vermarktung: Wohnungen erleben, bevor sie stehen."
+    },
+    {
+      "id": "gesundheit",
+      "name": "Gesundheit",
+      "text": "Praxen, denen Patienten schon online vertrauen."
+    },
+    {
+      "id": "steuerberatung",
+      "name": "Steuerberatung",
+      "text": "Kanzleien, die klar und ruhig auftreten."
+    },
+    {
+      "id": "software",
+      "name": "Software",
+      "text": "Software-Anbieter, deren Produkt sich in Sekunden erklärt."
     }
   ],
   "extra_gruppe": {
@@ -183,7 +203,7 @@
       "art": "demo",
       "href": "referenzen/ofen-olive/",
       "bild": "img/websites/ofen-olive-poster-960.webp",
-      "kurz": "Holzofen-Pizzeria mit Speisekarte zuerst, dazu die passende Bestell-App."
+      "kurz": "Holzofen-Pizzeria mit Speisekarte zuerst."
     },
     "alma": {
       "name": "ALMA",
@@ -207,7 +227,7 @@
       "art": "demo",
       "href": "referenzen/flutlicht27/",
       "bild": "img/websites/flutlicht27-poster-960.webp",
-      "kurz": "Padelhalle zum Erleben, mit Live-Belegung der Courts und eigener App."
+      "kurz": "Padelhalle zum Erleben, mit Live-Belegung der Courts."
     },
     "lupenrein": {
       "name": "LUPENREIN",
@@ -216,16 +236,6 @@
       "href": "referenzen/lupenrein/",
       "bild": "img/branchen/lupenrein-960.webp",
       "kurz": "Juwelier in Schwarz: Diamanten unter der Lupe, Ringe virtuell anprobieren."
-    },
-    "goldene-schere": {
-      "name": "Goldene Schere",
-      "label": "Herrenfriseur",
-      "art": "kunde",
-      "status": "offen",
-      "grund": "Eugen 26.11. 10:08: nur Seiten, die Eugen ausdrücklich für fertig erklärt hat",
-      "href": "referenzen/goldene-schere/",
-      "bild": "img/branchen/goldene-schere-960.webp",
-      "kurz": "Herrenfriseur in Ratingen-Lintorf: Live-Öffnungsstatus statt Terminbuchung, echte Bewertungen."
     },
     "zugvogel": {
       "name": "ZUGVOGEL",
@@ -277,11 +287,11 @@
     },
     "kruemel": {
       "name": "KRÜMEL",
-      "label": "Spar-App",
+      "label": "Startseite für eine Spar-App",
       "art": "demo",
       "href": "leistungen/websites.html#kruemel",
       "bild": "img/websites/kruemel-poster-960.webp",
-      "kurz": "App, die Sparen spielerisch macht."
+      "kurz": "Startseite, die Sparen spielerisch erklärt."
     },
     "volta": {
       "name": "VOLTA",
@@ -347,6 +357,14 @@
       "bild": "img/branchen/drschiwago-960.webp",
       "kurz": "Restaurant und Eventlocation in Duisburg: Buffet, Bars, Catering-Anfrage, zweisprachig Deutsch und Russisch."
     },
+    "naniwa": {
+      "name": "NANIWA",
+      "label": "Ramen und Sushi",
+      "art": "demo",
+      "href": "referenzen/naniwa/",
+      "bild": "img/branchen/naniwa-960.webp",
+      "kurz": "Design-Entwurf für ein Ramen- und Sushi-Restaurant in Düsseldorf: Nudeln und Sushi als eigene Welten."
+    },
     "drehmoment": {
       "name": "DREHMOMENT",
       "label": "Kfz-Werkstatt",
@@ -354,6 +372,14 @@
       "href": "referenzen/drehmoment/",
       "bild": "img/branchen/drehmoment-960.webp",
       "kurz": "Freie Kfz-Meisterwerkstatt: einmal durch die Halle fliegen, Leistungen sehen, Termin anfragen."
+    },
+    "carservice-tan": {
+      "name": "Car Service TAN",
+      "label": "Lackiererei und Karosserie",
+      "art": "kunde",
+      "href": "referenzen/carservice-tan/",
+      "bild": "img/branchen/carservice-tan-960.webp",
+      "kurz": "Lackiermeisterbetrieb in Düsseldorf: zwölf Leistungen mit eigenem Film, Ersatzwagen und Terminanfrage."
     },
     "fahrschule-neandertal": {
       "name": "Fahrschule Neandertal",
@@ -365,10 +391,6 @@
     }
   },
   "shops_apps": [
-    "nivora",
-    "kyrzen",
-    "kruemel",
-    "volta",
     "ofen-olive-app",
     "flutlicht27-app",
     "nova-app",
@@ -679,7 +701,8 @@
       "gruppe": "fahrzeuge",
       "name": "Kfz-Werkstatt",
       "refs": [
-        "drehmoment"
+        "drehmoment",
+        "carservice-tan"
       ],
       "title": "Website für Kfz-Werkstätten in Ratingen | PROJEKT EX",
       "meta": "Websites für freie Kfz-Werkstätten: Leistungen von Inspektion bis E-Auto zeigen, Termine online anfragen, Azubis gewinnen. Live-Demo DREHMOMENT.",
@@ -808,7 +831,9 @@
       "gruppe": "gastronomie",
       "name": "Gastronomie",
       "refs": [
-        "drschiwago"
+        "drschiwago",
+        "naniwa",
+        "eiswerk"
       ],
       "title": "Website für Gastronomie & Catering in Ratingen | PROJEKT EX",
       "meta": "Websites für Gastronomie: Speisen und Abende zeigen, Reservierung und Catering anfragen, mehrsprachig. Kundenprojekt Dr. Schiwago Duisburg.",
@@ -861,7 +886,8 @@
           "Saison und Aktionen",
           "Neue Sorten und Angebote schnell selbst eintragen."
         ]
-      ]
+      ],
+      "status": "offen"
     },
     {
       "slug": "doener-imbiss",
@@ -927,8 +953,39 @@
       ]
     },
     {
-      "slug": "friseur",
+      "slug": "online-shop",
       "gruppe": "handel",
+      "name": "Online-Shop und Mode",
+      "refs": [
+        "nivora",
+        "kyrzen"
+      ],
+      "title": "Website für Online-Shops und Modehandel | PROJEKT EX",
+      "meta": "Websites für Online-Shops und Modehändler: Produkte in 3D und 360°, klare Produktseiten, Warenkorb. Musterseiten NIVORA und KYRZEN von PROJEKT EX.",
+      "h1": "Website für Online-Shops: Ware, die man von allen Seiten sehen will",
+      "lead": "PROJEKT EX baut Online-Shops, in denen Kunden Produkte drehen, Farben wählen und ohne Umwege kaufen.",
+      "text": [
+        "Online wird verglichen, bevor gekauft wird. Der Shop muss das Produkt zeigen, wie es im Laden niemand kann: drehbar, im Detail und schnell auf dem Handy.",
+        "Klare Produktseiten mit Größe, Farbe und Preis machen aus Interesse einen Kauf."
+      ],
+      "bausteine": [
+        [
+          "Produkt in 3D und 360°",
+          "Jedes Teil drehen, Farben wählen, Details groß ansehen."
+        ],
+        [
+          "Produktseite und Warenkorb",
+          "Größe, Farbe, Preis und Kauf ohne Umwege."
+        ],
+        [
+          "Shop wie ein Magazin",
+          "Kollektionen als Geschichte statt als Liste."
+        ]
+      ]
+    },
+    {
+      "slug": "friseur",
+      "gruppe": "friseure",
       "name": "Friseursalon",
       "refs": [
         "haarscharf"
@@ -987,38 +1044,38 @@
       ]
     },
     {
-      "slug": "steuerberater",
-      "gruppe": "beratung",
-      "name": "Steuerkanzlei",
+      "slug": "immobilien",
+      "gruppe": "immobilien",
+      "name": "Immobilien und Neubauprojekte",
       "refs": [
-        "feld"
+        "quartier"
       ],
-      "title": "Website für Steuerberater in Ratingen & NRW | PROJEKT EX",
-      "meta": "Websites für Steuerkanzleien: Leistungen klar sortiert, Steuertermine, Team und Erstgespräch. Ruhiges Editorial-Design. Live-Demo FELD & PARTNER.",
-      "h1": "Website für Steuerkanzleien: ruhig, klar, vertrauenswürdig",
-      "lead": "PROJEKT EX baut Websites für Steuerberater und Kanzleien, die Leistungen verständlich sortieren, das Team zeigen und Mandanten unkompliziert zum Erstgespräch führen.",
+      "title": "Website für Immobilienprojekte in Ratingen | PROJEKT EX",
+      "meta": "Websites für Neubauprojekte und Immobilien: 3D-Kamerafahrt, Wohnungen und Ausstattung, Exposé anfragen. Live-Demo QUARTIER AERO.",
+      "h1": "Website für Neubauprojekte: das Haus erleben, bevor es steht",
+      "lead": "PROJEKT EX baut Websites für Bauträger, Projektentwickler und Makler, auf denen Interessenten das Projekt in 3D erleben, Wohnungen vergleichen und ein Exposé anfordern.",
       "text": [
-        "Mandanten suchen eine Kanzlei, der sie vertrauen. Die Website wirkt deshalb ruhig und klar, zeigt Fachgebiete, Ansprechpartner und den Weg zum Erstgespräch.",
-        "Steuertermine, Checklisten und ein einfaches Formular machen die Seite auch für bestehende Mandanten nützlich. Ein Ratgeberbereich verbessert die Sichtbarkeit bei Google."
+        "Bei Neubauprojekten gibt es noch nichts zu besichtigen. Die Website übernimmt diese Rolle: Lage, Architektur, Grundrisse und Ausstattung in einer Fahrt durch das Projekt.",
+        "Interessenten filtern Wohnungen nach Größe und Etage und fordern das Exposé direkt an."
       ],
       "bausteine": [
         [
-          "Leistungen im Überblick",
-          "Privat, Unternehmen, Gründung: jede Zielgruppe findet ihren Bereich."
+          "3D-Kamerafahrt",
+          "Um das Gebäude, hinein, durch die Wohnung."
         ],
         [
-          "Team mit Fachgebieten",
-          "Ansprechpartner mit Titel und Schwerpunkt."
+          "Wohnungen vergleichen",
+          "Größe, Etage, Ausstattung und Verfügbarkeit."
         ],
         [
-          "Erstgespräch anfragen",
-          "Kurzes Formular statt langer Telefonschleife."
+          "Exposé anfordern",
+          "Kurzes Formular mit Wunschwohnung."
         ]
       ]
     },
     {
       "slug": "zahnarzt",
-      "gruppe": "beratung",
+      "gruppe": "gesundheit",
       "name": "Zahnarztpraxis",
       "refs": [
         "lumen"
@@ -1047,32 +1104,63 @@
       ]
     },
     {
-      "slug": "immobilien",
-      "gruppe": "beratung",
-      "name": "Immobilien und Neubauprojekte",
+      "slug": "steuerberater",
+      "gruppe": "steuerberatung",
+      "name": "Steuerkanzlei",
       "refs": [
-        "quartier"
+        "feld"
       ],
-      "title": "Website für Immobilienprojekte in Ratingen | PROJEKT EX",
-      "meta": "Websites für Neubauprojekte und Immobilien: 3D-Kamerafahrt, Wohnungen und Ausstattung, Exposé anfragen. Live-Demo QUARTIER AERO.",
-      "h1": "Website für Neubauprojekte: das Haus erleben, bevor es steht",
-      "lead": "PROJEKT EX baut Websites für Bauträger, Projektentwickler und Makler, auf denen Interessenten das Projekt in 3D erleben, Wohnungen vergleichen und ein Exposé anfordern.",
+      "title": "Website für Steuerberater in Ratingen & NRW | PROJEKT EX",
+      "meta": "Websites für Steuerkanzleien: Leistungen klar sortiert, Steuertermine, Team und Erstgespräch. Ruhiges Editorial-Design. Live-Demo FELD & PARTNER.",
+      "h1": "Website für Steuerkanzleien: ruhig, klar, vertrauenswürdig",
+      "lead": "PROJEKT EX baut Websites für Steuerberater und Kanzleien, die Leistungen verständlich sortieren, das Team zeigen und Mandanten unkompliziert zum Erstgespräch führen.",
       "text": [
-        "Bei Neubauprojekten gibt es noch nichts zu besichtigen. Die Website übernimmt diese Rolle: Lage, Architektur, Grundrisse und Ausstattung in einer Fahrt durch das Projekt.",
-        "Interessenten filtern Wohnungen nach Größe und Etage und fordern das Exposé direkt an."
+        "Mandanten suchen eine Kanzlei, der sie vertrauen. Die Website wirkt deshalb ruhig und klar, zeigt Fachgebiete, Ansprechpartner und den Weg zum Erstgespräch.",
+        "Steuertermine, Checklisten und ein einfaches Formular machen die Seite auch für bestehende Mandanten nützlich. Ein Ratgeberbereich verbessert die Sichtbarkeit bei Google."
       ],
       "bausteine": [
         [
-          "3D-Kamerafahrt",
-          "Um das Gebäude, hinein, durch die Wohnung."
+          "Leistungen im Überblick",
+          "Privat, Unternehmen, Gründung: jede Zielgruppe findet ihren Bereich."
         ],
         [
-          "Wohnungen vergleichen",
-          "Größe, Etage, Ausstattung und Verfügbarkeit."
+          "Team mit Fachgebieten",
+          "Ansprechpartner mit Titel und Schwerpunkt."
         ],
         [
-          "Exposé anfordern",
-          "Kurzes Formular mit Wunschwohnung."
+          "Erstgespräch anfragen",
+          "Kurzes Formular statt langer Telefonschleife."
+        ]
+      ]
+    },
+    {
+      "slug": "software",
+      "gruppe": "software",
+      "name": "Software-Anbieter",
+      "refs": [
+        "volta",
+        "kruemel"
+      ],
+      "title": "Website für Software-Anbieter | PROJEKT EX",
+      "meta": "Websites für Software-Anbieter: Startseiten, die das Produkt mit Bewegung in Sekunden erklären. Musterseiten VOLTA und KRÜMEL von PROJEKT EX.",
+      "h1": "Website für Software-Anbieter: das Produkt in Sekunden verstehen",
+      "lead": "PROJEKT EX baut Startseiten für Software, die zeigen, was das Produkt macht, statt es nur zu beschreiben.",
+      "text": [
+        "Software kauft niemand nach Feature-Listen. Die Startseite muss den Nutzen sichtbar machen: Abläufe, die sich selbst sortieren, Zahlen, die hochzählen.",
+        "Ein klarer Weg zur Demo-Anfrage oder zum Download schließt die Seite ab."
+      ],
+      "bausteine": [
+        [
+          "Produkt in Bewegung",
+          "Animationen zeigen den Ablauf, statt ihn zu erklären."
+        ],
+        [
+          "Zahlen und Nutzen",
+          "Ersparnis und Wirkung auf einen Blick."
+        ],
+        [
+          "Demo anfragen",
+          "Kurzer Weg zum Termin oder Test."
         ]
       ]
     }
