@@ -66,6 +66,11 @@
       "id": "software",
       "name": "Software",
       "text": "Software-Anbieter, deren Produkt sich in Sekunden erklärt."
+    },
+    {
+      "id": "finanzen",
+      "name": "Finanzdienstleistung",
+      "text": "Finanz-Apps und Finanzdienstleister: Startseiten, die Geld verständlich und sympathisch machen."
     }
   ],
   "extra_gruppe": {
@@ -360,10 +365,10 @@
     "naniwa": {
       "name": "NANIWA",
       "label": "Ramen und Sushi",
-      "art": "demo",
+      "art": "kunde",
       "href": "referenzen/naniwa/",
       "bild": "img/branchen/naniwa-960.webp",
-      "kurz": "Design-Entwurf für ein Ramen- und Sushi-Restaurant in Düsseldorf: Nudeln und Sushi als eigene Welten."
+      "kurz": "Ramen- und Sushi-Restaurant in Düsseldorf: Nudeln und Sushi als eigene Welten."
     },
     "drehmoment": {
       "name": "DREHMOMENT",
@@ -388,6 +393,22 @@
       "href": "referenzen/fahrschule-neandertal/",
       "bild": "img/branchen/fahrschule-neandertal-960.webp",
       "kurz": "Kundenprojekt für eine Fahrschule aus Ratingen und Mettmann: Klassen, Theorieplan, Fuhrpark und Online-Anmeldung."
+    },
+    "wetterseite": {
+      "name": "WETTERSEITE",
+      "label": "Dachdecker",
+      "art": "demo",
+      "href": "referenzen/wetterseite/",
+      "bild": "img/branchen/wetterseite-960.webp",
+      "kurz": "Dachdecker in Dortmund: das Wetter von heute entscheidet, was die Seite zeigt. Mit Dach-Check-Anfrage."
+    },
+    "barbershop": {
+      "name": "KANTE",
+      "label": "Barbershop",
+      "art": "demo",
+      "href": "referenzen/barbershop/",
+      "bild": "img/branchen/barbershop-960.webp",
+      "kurz": "Barbershop in Düsseldorf: Fade-Höhe wählen, Barber aussuchen, Termin buchen."
     }
   },
   "shops_apps": [
@@ -452,9 +473,30 @@
       "gruppe": "handwerk",
       "name": "Dachdecker",
       "refs": [
-        "firstwerk"
+        "wetterseite"
       ],
-      "status": "offen"
+      "title": "Website für Dachdecker in Ratingen | PROJEKT EX",
+      "meta": "Websites für Dachdecker: Leistungen vom Steildach bis Solar, Sturmschaden-Notdienst und Dach-Check online anfragen. Musterseite WETTERSEITE von PROJEKT EX.",
+      "h1": "Website für Dachdecker: Anfragen, bevor es reinregnet",
+      "lead": "PROJEKT EX baut Websites für Dachdecker, die Leistungen klar zeigen, im Sturmfall den Notdienst nach vorn holen und den Dach-Check mit wenigen Tipps anfragen lassen.",
+      "text": [
+        "Ein Dach kauft man selten. Wer einen Dachdecker sucht, will sehen, dass der Betrieb sein Handwerk kann: Steildach, Flachdach, Dämmung, Dachfenster, Solar.",
+        "Nach einem Sturm zählt Tempo. Die Seite zeigt dann den Notdienst zuerst, und die Anfrage dauert keine Minute."
+      ],
+      "bausteine": [
+        [
+          "Leistungen im Bild",
+          "Steildach, Flachdach, Dämmung und Solar mit großen Fotos."
+        ],
+        [
+          "Sturmschaden-Notdienst",
+          "Bei Unwetter rückt die Bereitschaft nach vorn."
+        ],
+        [
+          "Dach-Check anfragen",
+          "Wenige Tipps statt langer Formulare."
+        ]
+      ]
     },
     {
       "slug": "tischler",
@@ -988,10 +1030,11 @@
       "gruppe": "friseure",
       "name": "Friseursalon",
       "refs": [
-        "haarscharf"
+        "haarscharf",
+        "barbershop"
       ],
       "title": "Website für Friseursalons in Ratingen | PROJEKT EX",
-      "meta": "Websites für Friseursalons: Look-Finder, Farbberatung, Team und Online-Termin mit Stylistenwahl. Live-Demo HAARSCHARF von PROJEKT EX.",
+      "meta": "Websites für Friseursalons und Barbershops: Look-Finder, Team und Online-Termin mit Stylistenwahl. Musterseiten HAARSCHARF und KANTE von PROJEKT EX.",
       "h1": "Website für Friseursalons: der Look vor dem Termin",
       "lead": "PROJEKT EX baut Websites für Friseursalons, auf denen Kundinnen und Kunden ihren neuen Look finden, ihre Stylistin wählen und den Termin direkt buchen.",
       "text": [
@@ -1138,11 +1181,10 @@
       "gruppe": "software",
       "name": "Software-Anbieter",
       "refs": [
-        "volta",
-        "kruemel"
+        "volta"
       ],
       "title": "Website für Software-Anbieter | PROJEKT EX",
-      "meta": "Websites für Software-Anbieter: Startseiten, die das Produkt mit Bewegung in Sekunden erklären. Musterseiten VOLTA und KRÜMEL von PROJEKT EX.",
+      "meta": "Websites für Software-Anbieter: Startseiten, die das Produkt mit Bewegung in Sekunden erklären. Musterseite VOLTA von PROJEKT EX.",
       "h1": "Website für Software-Anbieter: das Produkt in Sekunden verstehen",
       "lead": "PROJEKT EX baut Startseiten für Software, die zeigen, was das Produkt macht, statt es nur zu beschreiben.",
       "text": [
@@ -1161,6 +1203,36 @@
         [
           "Demo anfragen",
           "Kurzer Weg zum Termin oder Test."
+        ]
+      ]
+    },
+    {
+      "slug": "finanzdienstleistung",
+      "gruppe": "finanzen",
+      "name": "Finanzdienstleistung",
+      "refs": [
+        "kruemel"
+      ],
+      "title": "Website für Finanzdienstleister | PROJEKT EX",
+      "meta": "Websites für Finanzdienstleister und Finanz-Apps: Sparen, Vorsorge und Geldanlage verständlich erklärt. Musterseite KRÜMEL von PROJEKT EX.",
+      "h1": "Website für Finanz-Apps und Berater: Geld verständlich machen",
+      "lead": "PROJEKT EX baut Websites für Finanzdienstleister und Finanz-Apps, die Sparen und Vorsorge einfach erklären und Vertrauen schaffen.",
+      "text": [
+        "Bei Geld entscheidet Vertrauen. Eine gute Startseite erklärt das Angebot in wenigen Sätzen, zeigt Zahlen ehrlich und nimmt die Angst vor dem ersten Schritt.",
+        "Bewegung hilft dabei: Eine Figur oder ein Ablauf, der mitspielt, macht aus einem trockenen Thema etwas, das man gern ausprobiert."
+      ],
+      "bausteine": [
+        [
+          "Angebot in Sekunden",
+          "Was die App oder der Dienst macht, auf einen Blick."
+        ],
+        [
+          "Zahlen, die man versteht",
+          "Sparziele und Ergebnisse anschaulich statt in Tabellen."
+        ],
+        [
+          "Klarer nächster Schritt",
+          "App laden, Konto eröffnen oder Beratung anfragen."
         ]
       ]
     }

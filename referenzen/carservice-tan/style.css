@@ -303,7 +303,7 @@ a.row{text-decoration:none}
   .nav{position:fixed;inset:76px 0 0;flex-direction:column;align-items:stretch;gap:0;background:rgba(5,13,24,.98);padding:6px 24px 120px;margin:0;overflow:auto;opacity:0;visibility:hidden;transform:translateY(-10px);transition:.25s}
   .nav.is-open{opacity:1;visibility:visible;transform:none}
   .nav a{padding:15px 0;border-bottom:1px solid var(--line);font-size:1.1rem}
-  .nav__menu{position:static;width:auto;opacity:1;visibility:visible;transform:none;padding:0 0 6px 14px;grid-template-columns:1fr 1fr}
+  .nav__menu{position:static;width:auto;opacity:1;visibility:inherit;transform:none;padding:0 0 6px 14px;grid-template-columns:1fr 1fr}
   .nav__menu::before{display:none}.nav__menu a{padding:10px 0;font-size:.95rem;border:0;color:var(--txt)}
   .cards{grid-template-columns:repeat(2,1fr)}.cards--3{grid-template-columns:1fr}
   .detail,.kontakt,.posts{grid-template-columns:1fr}.detail__card{position:static}
