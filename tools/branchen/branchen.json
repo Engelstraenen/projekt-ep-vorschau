@@ -417,11 +417,20 @@
       "href": "referenzen/golfclub/",
       "bild": "img/websites/golfclub-poster-960.webp",
       "kurz": "Der Rundflug über 18 Löcher: Platz erleben, Startzeit online buchen, Golf lernen, Mitgliedschaft und Club-App."
+    },
+    "golfclub-app": {
+      "name": "Golfclub Hohe Weide App",
+      "label": "Club-App Golfclub",
+      "art": "demo",
+      "href": "referenzen/golfclub/app/",
+      "bild": "img/apps/golfclub-mobil-480.webp",
+      "kurz": "Startzeiten buchen, 18 Löcher auf der 3D-Platzkarte, Scorekarte und Mitgliederausweis."
     }
   },
   "shops_apps": [
     "ofen-olive-app",
     "flutlicht27-app",
+    "golfclub-app",
     "nova-app",
     "noctra-app",
     "werkakte-app"
