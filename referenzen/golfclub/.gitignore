@@ -1,0 +1,5 @@
+.anker*
+.vmaf*
+.ref-*
+*.mkv
+_build/__pycache__/

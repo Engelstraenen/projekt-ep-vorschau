@@ -409,6 +409,14 @@
       "href": "referenzen/barbershop/",
       "bild": "img/branchen/barbershop-960.webp",
       "kurz": "Barbershop in Düsseldorf: Fade-Höhe wählen, Barber aussuchen, Termin buchen."
+    },
+    "golfclub": {
+      "name": "Golfclub Hohe Weide",
+      "label": "Golfclub",
+      "art": "demo",
+      "href": "referenzen/golfclub/",
+      "bild": "img/websites/golfclub-poster-960.webp",
+      "kurz": "Der Rundflug über 18 Löcher: Platz erleben, Startzeit online buchen, Golf lernen, Mitgliedschaft und Club-App."
     }
   },
   "shops_apps": [
@@ -947,6 +955,36 @@
         "flutlicht27"
       ],
       "aus_pr37": true
+    },
+    {
+      "slug": "golfclub",
+      "gruppe": "sport",
+      "name": "Golfclub",
+      "refs": [
+        "golfclub"
+      ],
+      "title": "Website für Golfclubs in Ratingen & NRW | PROJEKT EX",
+      "meta": "Websites für Golfclubs: Platz erleben, Startzeiten online buchen, Golf lernen, Mitgliedschaft und Club-App. Musterseite Golfclub Hohe Weide von PROJEKT EX.",
+      "h1": "Website für Golfclubs: der Platz, bevor man ihn betritt",
+      "lead": "PROJEKT EX baut Websites für Golfclubs, auf denen Gäste den Platz erleben, Startzeiten buchen, den Einstieg ins Golfen finden und sich über die Mitgliedschaft informieren.",
+      "text": [
+        "Wer einen Golfclub sucht, entscheidet nach dem Platz, dem Einstieg und dem Gefühl im Club. Die Website muss das zeigen: jede Bahn, die Startzeiten, der Weg vom Schnupperkurs zur Platzreife und was eine Mitgliedschaft kostet.",
+        "Als Musterseite dient der fiktive Golfclub Hohe Weide. Dazu gibt es eine Club-App für Mitglieder und Gäste."
+      ],
+      "bausteine": [
+        [
+          "Der Platz im Überflug",
+          "Alle 18 Bahnen mit Par, Länge und Tipps, beim Scrollen erlebbar."
+        ],
+        [
+          "Startzeiten online buchen",
+          "Greenfee, Platzregeln für Gäste und Buchung der Startzeit an einer Stelle."
+        ],
+        [
+          "Einstieg und Mitgliedschaft",
+          "Schnupperkurs, Platzreife, Jugend und Familie, dazu klare Mitgliedschaftsmodelle."
+        ]
+      ]
     },
     {
       "slug": "yoga-pilates-studio",
