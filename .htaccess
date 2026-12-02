@@ -49,6 +49,16 @@ DirectoryIndex index.html
   RewriteCond %{THE_REQUEST} \s/+(?!404\.html)((?:leistungen/|branchen/)?[^/?\s.]+)\.html[?\s]
   RewriteRule ^ /%1 [R=301,L,NE]
 
+  # 3c) Seiten mit Schrägstrich am Ende (z. B. /leistungen/systeme/) auf die saubere Adresse ohne Schrägstrich.
+  #     Sonst liefert 4) dieselbe Seite unter .../systeme/ aus, und relative Pfade (../assets, ../demos) zeigen ins Leere.
+  #     Nur wenn es die Seite als .html gibt und kein echter Ordner gleichen Namens existiert (Demos, Referenzen bleiben unberührt).
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^((?:leistungen/|branchen/)?[^/.]+)/$ /$1 [R=301,L]
+  #     Unterpfade unter einer Seite (z. B. /leistungen/systeme/websites) gibt es nicht: 404 statt Schleife mit 500.
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(?:leistungen|branchen)/[^/.]+/.+$ - [R=404,L]
+
   # 4) Saubere URLs: /faq -> faq.html (passend zu den Canonical-Tags).
   #    Ohne "!-d": /branchen (Seite branchen.html UND Ordner branchen/) liefert die Seite statt 403.
   # Demo-Unterseiten mit Schrägstrich (z. B. /referenzen/warmherz/foto-check/) auf die .html-Datei umleiten,
