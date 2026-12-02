@@ -116,6 +116,9 @@ def check_reference_videos(root, errors):
 
             def resolve(src):
                 clean = src.split('?', 1)[0].split('#', 1)[0]
+                # Root-relative URLs (/video/…) gehören zur Website-Wurzel, nicht zur Dateisystemwurzel.
+                if clean.startswith('/'):
+                    return os.path.normpath(os.path.join(root, clean.lstrip('/'))), clean
                 return os.path.normpath(os.path.join(d, clean)), clean
 
             # Jede referenzierte Videodatei muss physisch existieren
