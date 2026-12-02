@@ -1,36 +1,98 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Hohe Weide – Club-App</title><meta name="theme-color" content="#3f5b3a"><meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><link rel="stylesheet" href="app.css?v=3"></head><body>
-<header><h1>Hohe Weide</h1><a href="../index.html">Zur Webseite</a></header>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hohe Weide · Club-App</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Club-App des Golfclubs Hohe Weide (Demo): Startzeiten buchen, Runde auf der 3D-Platzkarte spielen, Handicap verfolgen.">
+<meta name="theme-color" content="#efede6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hohe Weide">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-latin.woff2" crossorigin>
+<link rel="stylesheet" href="app.css?v=6">
+</head>
+<body>
+<canvas id="map" aria-label="3D-Karte des Golfplatzes mit 18 Löchern"></canvas>
+<div id="labels" aria-hidden="false"></div>
+
+<header class="top">
+  <a class="brand" href="#platz" aria-label="Hohe Weide, Übersicht"><svg viewBox="0 0 512 512" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"><path d="M256 440V170"/><path d="M256 170c-45-60-110-75-170-60 45 30 95 60 170 60zM256 170c45-75 110-105 180-90-45 45-95 90-180 90zM256 260c-60-30-120-30-180 0 60 15 120 15 180 0zM256 260c60-45 135-45 195-15-60 30-135 30-195 15z"/></g></svg><span>Hohe Weide<small>Golfclub</small></span></a>
+  <div class="wx" title="Wetter (Demo)"><b>14°</b><span>leicht bewölkt<br>Wind 3 m/s W</span></div>
+  <a class="to-site" href="../">Zur Website</a>
+</header>
+
 <main>
-<section class="view on" id="v-start" aria-label="Startzeiten">
- <div class="box"><h2>Startzeit buchen</h2><div class="row" id="adays" role="group" aria-label="Tag"></div>
- <div class="grid" id="aslots" role="group" aria-label="Uhrzeit"></div>
- <p class="note" id="ainfo"></p><button class="btn" id="abook">Buchen</button></div>
- <div class="box"><h2>Meine Buchungen</h2><div id="mine"><p class="note">Noch keine Buchung.</p></div></div>
-</section>
-<section class="view" id="v-score" aria-label="Scorekarte">
- <div class="box"><div class="hole"><div><span class="note">Loch</span><b id="hn">1</b></div><div style="text-align:right"><span class="note">Par <span id="hp">4</span> · <span id="hm">345</span> m</span></div></div>
- <div style="display:flex;align-items:center;justify-content:space-between;margin-top:18px"><button class="step" id="minus" aria-label="Ein Schlag weniger">−</button><div class="big" id="strokes" aria-live="polite">4</div><button class="step" id="plus" aria-label="Ein Schlag mehr">+</button></div>
- <div style="display:flex;gap:8px"><button class="btn" id="prev" style="background:#fff;color:var(--ink);border:1.5px solid var(--line)">Zurück</button><button class="btn" id="next">Nächstes Loch</button></div>
- <div class="tot"><span>Gesamt <b id="tot">0</b></span><span>zu Par <b id="topar">0</b></span><span>Stableford <b id="stb">0</b></span></div></div>
- <div class="box"><table class="sc" id="sct"></table><button class="btn" id="reset" style="background:#fff;color:var(--ink);border:1.5px solid var(--line)">Neue Runde</button></div>
-</section>
-<section class="view" id="v-hcp" aria-label="Handicap">
- <div class="box"><h2>Handicap</h2><div class="big" id="hcp">36,4</div><p class="note" style="text-align:center">Beispielwert · Vorgabe für Gelb: <b id="vg">40</b> Schläge</p>
- <p class="note">Für ein echtes Handicap braucht es den DGV-Server. Hier sehen Sie die Darstellung mit Beispieldaten.</p></div>
-</section>
-<section class="view" id="v-card" aria-label="Mitgliedsausweis">
- <div class="card"><div><div style="font:400 1.5rem Fraunces,serif">Ihr Name</div><div style="opacity:.85;font-size:.9rem">Young · Mitglied seit 2026<br>DGV 0000 0000 (Demo)</div></div><svg class="q" viewBox="0 0 21 21" id="aqr" aria-label="QR-Code (Demo)"></svg></div>
- <p class="note">Ausweis an der Rezeption, im Pro-Shop und auf fremden Plätzen vorzeigen. Funktioniert offline.</p>
-</section>
+  <!-- Übersicht -->
+  <section class="sheet" id="v-platz" aria-labelledby="h-platz">
+    <span class="grab" aria-hidden="true"></span>
+    <p class="kicker" id="greet">Guten Morgen</p>
+    <h1 id="h-platz">Ihr Platz. <em>Heute.</em></h1>
+    <div id="next"></div>
+    <div class="facts"><div><b>18</b>Löcher</div><div><b>72</b>Par</div><div><b>6.180</b>Meter</div><div><b id="freeToday">–</b>frei heute</div></div>
+    <p class="hint">Karte ziehen zum Drehen · Lochnummer antippen</p>
+  </section>
+
+  <!-- Buchen -->
+  <section class="sheet tall" id="v-buchen" aria-labelledby="h-buchen" hidden>
+    <span class="grab" aria-hidden="true"></span>
+    <p class="kicker">Startzeit buchen</p>
+    <h2 id="h-buchen">Wann spielen Sie?</h2>
+    <div class="days" id="days" role="group" aria-label="Tag wählen"></div>
+    <div class="slots" id="slots" role="group" aria-label="Abschlagzeit wählen"></div>
+    <div class="row"><span class="lbl">Spieler</span><div class="seg" id="players" role="group" aria-label="Spieler"><button aria-pressed="false">1</button><button aria-pressed="true">2</button><button aria-pressed="false">3</button><button aria-pressed="false">4</button></div></div>
+    <div class="row"><span class="lbl">Runde</span><div class="seg" id="round" role="group" aria-label="Runde"><button aria-pressed="true" data-p="69" data-l="18 Löcher">18 Löcher</button><button aria-pressed="false" data-p="39" data-l="9 Löcher">9 Löcher</button></div></div>
+    <div class="sum"><div><b id="sum">138 €</b><span id="sumtxt"></span></div><button class="btn" id="book">Buchen</button></div>
+  </section>
+
+  <!-- Buchungen -->
+  <section class="sheet tall" id="v-buchungen" aria-labelledby="h-bk" hidden>
+    <span class="grab" aria-hidden="true"></span>
+    <p class="kicker">Meine Startzeiten</p>
+    <h2 id="h-bk">Gebucht. <em>Überall.</em></h2>
+    <p class="sync"><i></i>Webseite und App sind verbunden. Was Sie auf hoheweide gebucht haben, steht sofort hier.</p>
+    <ul class="list" id="list"></ul>
+    <p class="note">Demo: Buchungen werden in diesem Browser gespeichert. Im echten Betrieb über Ihr Clubkonto auf allen Geräten.</p>
+  </section>
+
+  <!-- Runde -->
+  <section class="sheet" id="v-runde" aria-labelledby="h-runde" hidden>
+    <span class="grab" aria-hidden="true"></span>
+    <div class="holebar" id="holebar" role="tablist" aria-label="Loch wählen"></div>
+    <div class="hole">
+      <div><p class="kicker" id="hpar">Par 4 · HCP 7</p><h2 id="h-runde">Loch 1</h2><p class="tip" id="htip"></p></div>
+      <div class="dist"><b id="hdist">345</b><span>m bis zur Fahne</span><small id="hwind">Wind 3 m/s von links</small></div>
+    </div>
+    <div class="score"><span class="lbl">Ihre Schläge</span><button class="rnd" id="minus" aria-label="Ein Schlag weniger">−</button><b id="strokes" aria-live="polite">4</b><button class="rnd" id="plus" aria-label="Ein Schlag mehr">+</button><span class="tot" id="tot">Gesamt 0 · ±0</span></div>
+  </section>
+
+  <!-- Ich -->
+  <section class="sheet tall" id="v-ich" aria-labelledby="h-ich" hidden>
+    <span class="grab" aria-hidden="true"></span>
+    <p class="kicker">Mein Spiel</p>
+    <h2 id="h-ich">Handicap <em id="hcpv">24,8</em></h2>
+    <svg class="chart" id="chart" viewBox="0 0 340 170" role="img" aria-label="Handicap-Verlauf der letzten 10 Runden, sinkt von 31,2 auf 24,8">
+      <g class="cl"></g><path class="area"/><path class="line"/><g class="pts"></g>
+    </svg>
+    <div class="facts"><div><b>10</b>Runden</div><div><b>−6,4</b>seit Mai</div><div><b>89</b>Ø Schläge</div></div>
+    <div class="card"><div><p class="kicker">Mitgliedsausweis</p><b>Ihr Name</b><small>Mitglied seit 2026 · Demo</small></div><svg viewBox="0 0 21 21" id="qr" aria-label="QR-Code (Demo)"></svg></div>
+  </section>
 </main>
-<nav aria-label="App-Navigation">
-<button data-v="start" aria-current="page"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Startzeiten</button>
-<button data-v="score"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Scorekarte</button>
-<button data-v="hcp"><svg viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-9"/></svg>Handicap</button>
-<button data-v="card"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 14h4"/></svg>Ausweis</button>
-</nav><div class="toast" id="toast" role="status"></div>
-<script src="app.js?v=2" defer></script></body></html>
+
+<nav class="tabs" aria-label="Hauptnavigation">
+  <a href="#platz" data-v="platz"><svg viewBox="0 0 24 24"><path d="M3 18l5-10 4 6 3-4 6 8z"/></svg>Platz</a>
+  <a href="#buchen" data-v="buchen"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Buchen</a>
+  <a href="#runde" data-v="runde"><svg viewBox="0 0 24 24"><path d="M6 21V3l11 4-11 4"/></svg>Runde</a>
+  <a href="#buchungen" data-v="buchungen"><svg viewBox="0 0 24 24"><path d="M4 7h16v4a2 2 0 000 4v4H4v-4a2 2 0 000-4z"/></svg>Termine<i class="badge" id="badge" hidden></i></a>
+  <a href="#ich" data-v="ich"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Ich</a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="conf" id="conf" hidden><div class="ccard"><p class="kicker">Bestätigt</p><h3 id="ctitle">Bis gleich am ersten Abschlag.</h3><p id="ctext"></p><div class="seal"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><button class="btn" id="cclose">Zu meinen Startzeiten</button></div></div>
+<noscript><p style="padding:20px">Die Club-App braucht JavaScript.</p></noscript>
+<script type="module" src="app.js?v=5"></script>
+</body>
+</html>
