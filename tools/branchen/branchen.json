@@ -417,6 +417,14 @@
       "href": "referenzen/golfclub/",
       "bild": "img/websites/golfclub-poster-960.webp",
       "kurz": "Der Rundflug über 18 Löcher: Platz erleben, Startzeit online buchen, Golf lernen, Mitgliedschaft und Club-App."
+    },
+    "tennisclub": {
+      "name": "TC Kreidelinie",
+      "label": "Tennisclub",
+      "art": "demo",
+      "href": "referenzen/tennisclub/",
+      "bild": "img/websites/tennisclub-poster-960.webp",
+      "kurz": "Beim Scrollen durch Aufschlag, Training und Terrasse: Plätze online buchen, auch als Gast, plus Probetraining, Verleih und Clubhaus."
     }
   },
   "shops_apps": [
@@ -983,6 +991,36 @@
         [
           "Einstieg und Mitgliedschaft",
           "Schnupperkurs, Platzreife, Jugend und Familie, dazu klare Mitgliedschaftsmodelle."
+        ]
+      ]
+    },
+    {
+      "slug": "tennisclub",
+      "gruppe": "sport",
+      "name": "Tennisclub",
+      "refs": [
+        "tennisclub"
+      ],
+      "title": "Website für Tennisclubs in Ratingen & NRW | PROJEKT EX",
+      "meta": "Websites für Tennisclubs: Plätze online buchen, Probetraining, Verleih, Jugend und Clubhaus. Musterseite TC Kreidelinie von PROJEKT EX.",
+      "h1": "Website für Tennisclubs: der Platz, die Stunde, das Clubhaus",
+      "lead": "PROJEKT EX baut Websites für Tennisclubs, auf denen Gäste freie Plätze sehen und buchen, Probetraining finden, Schläger leihen und das Clubhaus kennenlernen.",
+      "text": [
+        "Wer einen Tennisclub sucht, entscheidet nach den Plätzen, dem Training und dem Gefühl im Club. Die Website muss das zeigen: freie Stunden, den Weg ins Probetraining, den Verleih und was nach dem Spiel auf der Terrasse passiert.",
+        "Als Musterseite dient der fiktive Tennisclub TC Kreidelinie."
+      ],
+      "bausteine": [
+        [
+          "Plätze online buchen",
+          "Freie Stunden im Überblick, auch als Gast, Verleih gleich mit dazu."
+        ],
+        [
+          "Training und Jugend",
+          "Probetraining für Erwachsene und Kinder, Trainerteam, Jugend und Familie."
+        ],
+        [
+          "Clubhaus und Mitgliedschaft",
+          "Terrasse und Bistro, Partnerbörse, klare Mitgliedschaftsmodelle."
         ]
       ]
     },
