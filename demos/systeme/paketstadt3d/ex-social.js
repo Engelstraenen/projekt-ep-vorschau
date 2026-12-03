@@ -17,10 +17,10 @@
 
   // ---------- Beispieldaten (Shop-Inhalte) ----------
   const CH = {
-    instagram: { name: "Instagram", col: "#d9735a" },
-    tiktok: { name: "TikTok", col: "#2b231f" },
-    youtube: { name: "YouTube", col: "#b8794f" },
-    google: { name: "Google", col: "#5f6c57" }
+    instagram: { name: "Instagram", get col() { return document.body.dataset.farbe ? "#0071e3" : "#d9735a"; } },
+    tiktok: { name: "TikTok", get col() { return document.body.dataset.farbe ? "#1d1d1f" : "#2b231f"; } },
+    youtube: { name: "YouTube", get col() { return document.body.dataset.farbe ? "#8e8e93" : "#b8794f"; } },
+    google: { name: "Google", get col() { return document.body.dataset.farbe ? "#4da3ff" : "#5f6c57"; } }
   };
   const GLYPH = {
     all: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>',
@@ -130,7 +130,7 @@
     const xl = [0, Math.floor((N - 1) / 2), N - 1].map((i) => `<text x="${X(i)}" y="${h - 7}" text-anchor="middle" class="ax">${dateAt(i)}</text>`).join("");
     const single = S.length === 1;
     return { w, h, L, R, T, B, X, Y, S, svg: `<svg viewBox="0 0 ${w} ${h}" class="sxp-svg" role="img" aria-label="Verlauf ${single ? CH[S[0].id].name : "alle Kanäle"} · ${demo.ranges[st.range].label} · Beispieldaten">
-      <defs><linearGradient id="sxpFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${single ? CH[S[0].id].col : "#d9735a"}" stop-opacity=".22"/><stop offset="1" stop-color="${single ? CH[S[0].id].col : "#d9735a"}" stop-opacity="0"/></linearGradient></defs>
+      <defs><linearGradient id="sxpFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${single ? CH[S[0].id].col : (document.body.dataset.farbe ? "#0071e3" : "#d9735a")}" stop-opacity=".22"/><stop offset="1" stop-color="${single ? CH[S[0].id].col : (document.body.dataset.farbe ? "#0071e3" : "#d9735a")}" stop-opacity="0"/></linearGradient></defs>
       ${grid}${xl}${single ? `<path class="ar" fill="url(#sxpFill)"/>` : ""}
       ${S.map((s) => `<path class="ln" data-id="${s.id}" stroke="${CH[s.id].col}" stroke-width="${single ? 2.6 : 2}"/>`).join("")}
       <line class="guide" y1="${T}" y2="${h - B}" x1="-10" x2="-10"/>

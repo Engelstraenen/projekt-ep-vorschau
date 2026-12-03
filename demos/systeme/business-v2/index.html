@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Business-System Demo · V2 Belegfluss · PROJEKT EX</title>
+<link rel="icon" href="../business-shared/img/ex-zeichen.svg">
+<link rel="stylesheet" href="../business-shared/fonts.css?v=20261202c">
+<link rel="stylesheet" href="../business-shared/base.css?v=20261202c">
+<link rel="stylesheet" href="../business-shared/ex-paket-nav.css?v=20261203">
+<link rel="stylesheet" href="v2.css">
+</head>
+<body>
+<header class="hd">
+  <img class="hd__logo" src="../business-shared/img/wortmarke-dunkel.png" alt="PROJEKT EX" width="140" height="19">
+  <span class="hd__demo">Demo von PROJEKT EX, Beispieldaten</span>
+  <div class="hd__right">
+    <div class="seg" role="tablist" aria-label="Ansicht">
+      <button type="button" role="tab" data-mode="excel" id="mode-excel">Vorher: Excel</button>
+      <button type="button" role="tab" data-mode="system" id="mode-system">Mit System</button>
+    </div>
+    <button type="button" class="btn btn--ghost btn--sm hd__reset" data-act="reset" aria-label="Demo zurücksetzen"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><span class="hide-s">Zurücksetzen</span></button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>Ein Beleg, eine Kette.</h1>
+    <p>Paketstadt, ein fiktiver Beispiel-Shop mit Großkunden. Jede Karte ist ein echter Datensatz. Tippen Sie eine Karte an und verfolgen Sie, wie Angebot, Lager, Rechnung, E-Rechnung und Finanzen aufeinander reagieren.</p>
+  </section>
+  <div class="pitchwrap" id="pitch"></div>
+  <p class="roomlinks" id="rooms"></p>
+  <div id="kpis" class="kpis"></div>
+  <div id="board"></div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Module"></nav>
+  <section id="module" class="module"></section>
+</main>
+<div id="scrim" class="scrim"></div>
+<aside id="drawer" class="drawer" aria-hidden="true" aria-label="Details"></aside>
+<script src="cfg.js"></script>
+<script src="../business-shared/core.js?v=20261202c"></script>
+<script src="../business-shared/views.js?v=20261202c"></script>
+<script src="../business-shared/rooms.js?v=20261202c"></script>
+<script src="v2.js"></script>
+<script src="../business-shared/ex-paket-nav.js?v=20261203"></script>
+</body>
+</html>

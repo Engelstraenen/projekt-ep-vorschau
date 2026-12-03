@@ -6,7 +6,7 @@
   'use strict';
   var D = '../demos/systeme/';
   var LOOKS = [
-    { id: 'klassisch', name: 'Klassisch', desc: 'Warmes Licht, ruhige Flächen. Der Standard für jeden Tag.', sys: {} },
+    { id: 'klassisch', name: 'Klassisch', desc: 'Helles Licht, ruhige Flächen, PROJEKT-EX-Blau. Der Standard für jeden Tag.', sys: {} },
     { id: 'liquid', name: 'Liquid', desc: 'Glasinseln auf ruhigem Wasser — so könnte das System aussehen.', sys: {
       paketstadt: { img: 'liquid-paketstadt', alt: 'Paketstadt Liquid: Glasinseln auf Wasser mit Shopraum, Lager, Problemcenter, Personal und Bots' },
       lager: { img: 'liquid-lager', alt: 'Lager als Glaskuppel auf Wasser, Liquid-Look' },

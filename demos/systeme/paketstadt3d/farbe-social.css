@@ -1,0 +1,49 @@
+/* AUTOMATISCH ERZEUGT (Shop-Raum): warme Farben -> CI hell. Nur mit body[data-farbe]. */
+:where(body[data-farbe]) #exSocialPanel{--bg:#e9e9ec;--card:#f7f7fa;--ink:#1d1d1f;--ink2:#66666b;--ink3:#66666b;--rule:rgba(102,102,107,0.13);--coral:#0066cc;--coral-ink:#0066cc;--copper:#b8794f;--amber:#c9963f}
+body:where([data-farbe]).ex-social-open #exSocialPanel .sheet{background:linear-gradient(180deg,#f0f0f3 0%,#e9e9ec 40%,#e2e2e5 100%)!important}
+body:where([data-farbe]).ex-social-open #exSocialPanel{background:rgba(29,29,31,0.22)!important}
+:where(body[data-farbe]) .sxp-x{background:#fdfdff}
+:where(body[data-farbe]) .sxp-chip{background:#fdfdff}
+:where(body[data-farbe]) .sxp-seg{background:rgba(102,102,107,0.08)}
+:where(body[data-farbe]) .sxp-thumb{box-shadow:0 1px 0 #fff inset,0 3px 10px -3px rgba(29,29,31,0.3)}
+:where(body[data-farbe]) .sxp-tabs{background:linear-gradient(180deg,rgba(236,236,239,0.97),rgba(236,236,239,0.9))}
+:where(body[data-farbe]) .sxp-tabs button[aria-selected="true"]{box-shadow:0 3px 12px -4px rgba(29,29,31,0.32)}
+:where(body[data-farbe]) .sxp-card{box-shadow:0 1px 0 #fff inset,0 18px 36px -26px rgba(29,29,31,0.42)}
+:where(body[data-farbe]) .sxp-kpi{box-shadow:0 1px 0 #fff inset,0 14px 28px -24px rgba(29,29,31,0.5)}
+:where(body[data-farbe]) .sxp-svg .gl{stroke:rgba(102,102,107,0.12)}
+:where(body[data-farbe]) .sxp-tip{box-shadow:0 10px 24px -10px rgba(29,29,31,0.6)}
+:where(body[data-farbe]) .sxp-post .ph{background:#d9d9dc;box-shadow:0 16px 30px -20px rgba(29,29,31,0.6)}
+:where(body[data-farbe]) .sxp-post .ph .ch{background:rgba(253,253,255,0.94)}
+:where(body[data-farbe]) .sxp-post .ph .bsp{background:rgba(29,29,31,0.62)}
+:where(body[data-farbe]) .sxp-tag.c{background:#e7e7ea}
+:where(body[data-farbe]) .sxp-tag.n{background:#e3e3e6;color:#8a5f1e}
+:where(body[data-farbe]) .sxp-mini{background:#fdfdff}
+:where(body[data-farbe]) .sxp-flow .st{background:#fdfdff}
+:where(body[data-farbe]) .sxp-flow .ic{background:#e7e7ea}
+:where(body[data-farbe]) .sxp-flow .ar{background:var(--sand,#c0c0c3)}
+:where(body[data-farbe]) .sxp-cm{box-shadow:0 14px 28px -24px rgba(29,29,31,0.5)}
+:where(body[data-farbe]) .sxp-cm textarea:focus{outline:2px solid rgba(0,102,204,0.45)}
+:where(body[data-farbe]) .sxp-camp{box-shadow:0 14px 28px -24px rgba(29,29,31,0.5)}
+:where(body[data-farbe]) .sxp-sw{background:#cfcfd2}
+:where(body[data-farbe]) .sxp-sw i{box-shadow:0 2px 6px rgba(29,29,31,0.25)}
+:where(body[data-farbe]) .sxp-camp .bar{background:rgba(102,102,107,0.1)}
+:where(body[data-farbe]) .sxp-camp input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--coral) var(--p),rgba(102,102,107,0.14) var(--p))}
+:where(body[data-farbe]) .sxp-camp input[type=range]::-moz-range-track{background:linear-gradient(90deg,var(--coral) var(--p),rgba(102,102,107,0.14) var(--p))}
+:where(body[data-farbe]) .sxp-camp input[type=range]::-webkit-slider-thumb{box-shadow:0 3px 8px rgba(29,29,31,0.3)}
+:where(body[data-farbe]) .sxp-week .day{background:rgba(253,253,255,0.6);border:1px dashed rgba(102,102,107,0.2)}
+:where(body[data-farbe]) .sxp-week .day.over{background:#eeeef1}
+:where(body[data-farbe]) .sxp-draft{background:#fdfdff;box-shadow:0 8px 18px -14px rgba(29,29,31,0.6)}
+:where(body[data-farbe]) .sxp-draft.ghost{box-shadow:0 20px 40px -12px rgba(29,29,31,0.45)}
+:where(body[data-farbe]) .sxp-mover{box-shadow:0 18px 40px -14px rgba(29,29,31,0.6)}
+:where(body[data-farbe]) .sxp-mover .lnk{color:#0066cc}
+:where(body[data-farbe]) .sxp-detail{background:rgba(29,29,31,0.3)}
+:where(body[data-farbe]) .sxp-dsheet{background:linear-gradient(180deg,#f0f0f3,#e4e4e7)}
+:where(body[data-farbe]) .sxp-dsheet header{background:rgba(240,240,243,0.94)}
+:where(body[data-farbe]) .sxp-dsheet .pv{box-shadow:0 24px 48px -24px rgba(29,29,31,0.7)}
+:where(body[data-farbe]) .sxp-dsheet .pv .bsp{background:rgba(29,29,31,0.62)}
+:where(body[data-farbe]) .sxp-dsheet .pv .cap{background:linear-gradient(180deg,transparent,rgba(29,29,31,0.72))}
+:where(body[data-farbe]) .sxp-toast{background:var(--ink,#1d1d1f);box-shadow:0 16px 36px -12px rgba(29,29,31,0.6)}
+:where(body[data-farbe]) #exSocialTab{color:#1d1d1f}
+:where(body[data-farbe]) #exSocialFab button{background:rgba(248,248,251,0.9);color:#1d1d1f;box-shadow:0 8px 24px rgba(29,29,31,0.12)}
+:where(body[data-farbe]) #exSocialPanel{background:rgba(29,29,31,0.28)}
+:where(body[data-farbe]) #exSocialPanel .sheet{background:linear-gradient(180deg,#f8f8fb,#e6e6e9);color:#1d1d1f}

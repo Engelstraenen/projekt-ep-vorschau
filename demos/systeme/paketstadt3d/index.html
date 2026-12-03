@@ -4,12 +4,12 @@
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" /><meta name="theme-color" content="#f2e9e0" />
 <meta name="robots" content="noindex" />
 <title>Paketstadt · Beispiel-Shop</title>
-  <script src="./ep-mock.js"></script>
+  <script defer src="./ep-mock.js?v=20261202b"></script>
 <link rel="stylesheet" href="./ep-hinweis.css">
-<link rel="stylesheet" href="../shared/ex-paket-nav.css">
-<link rel="stylesheet" href="./ex-social-ps.css">
-  <script type="module" crossorigin src="./assets/index-3aR-DhqV.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B8FX1vDO.css">
+<link rel="stylesheet" href="../shared/ex-paket-nav.css?v=20261203">
+<link rel="stylesheet" href="./ex-social-ps.css?v=20261203">
+  <script type="module" crossorigin src="./assets/index-Bubgru45.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-z729WImz.css">
 <style id="ex-social-css">
 #exSocialTab{font:600 13px/1 system-ui,-apple-system,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.55);color:#3a2a1c;cursor:pointer}
 #exSocialTab[aria-selected="true"],#exSocialTab:hover{background:#fff;color:#0071e3;box-shadow:0 2px 10px rgba(0,113,227,.12)}
@@ -21,8 +21,34 @@
 #exSocialPanel .sheet{width:min(920px,100%);height:100%;overflow:auto;background:linear-gradient(180deg,#fff8f1,#f3e7da);padding:16px 16px 88px;color:#2b2118;-webkit-overflow-scrolling:touch}
 @media(max-width:440px){.switch button[data-view=bots]{display:inline-flex!important}}
 </style>
+<style id="bootcss">
+#bootLoader{position:fixed;inset:0;z-index:2147483001;display:grid;place-items:center;background:#f5f5f7;color:#1d1d1f;font:500 14px/1.4 Inter,system-ui,sans-serif;transition:opacity .35s ease}
+#bootLoader.done{opacity:0;pointer-events:none}
+#bootLoader .bl-card{width:min(360px,calc(100vw - 40px));text-align:center}
+#bootLoader b{display:block;font-size:17px;margin-bottom:12px}
+#bootLoader .bl-bar{height:6px;border-radius:99px;background:rgba(29,29,31,.12);overflow:hidden}
+#bootLoader .bl-bar i{display:block;height:100%;width:100%;background:#0071e3;border-radius:99px;transform-origin:left;transform:scaleX(.06);transition:transform .5s ease}
+#bootLoader.wait .bl-bar i{animation:blCreep 9s cubic-bezier(.1,.6,.3,1) forwards}
+@keyframes blCreep{to{transform:scaleX(.42)}}
+#bootLoader small{display:block;margin-top:10px;color:#66666b}
+#bootLoader .bl-fb{display:none;margin-top:18px;text-align:left}
+#bootLoader.nogl .bl-fb,#bootLoader.slow .bl-fb{display:block}
+#bootLoader.nogl .bl-bar{display:none}
+#bootLoader .bl-fb a{display:block;margin:6px 0;padding:10px 12px;border-radius:12px;background:#fff;color:#0066cc;font-weight:700;text-decoration:none;box-shadow:0 0 0 1px rgba(29,29,31,.12)}
+</style>
+<link rel="stylesheet" href="./farbe-social.css?v=20261203">
 </head>
 <body>
+<div id="bootLoader" class="wait" role="status" aria-live="polite"><div class="bl-card"><b>Paketstadt wird geladen …</b><div class="bl-bar"><i id="blFill"></i></div><small id="blTxt">Skripte werden geladen</small>
+<div class="bl-fb"><small>Die 3D-Ansicht ist gerade nicht verfügbar oder braucht länger. Die Räume lassen sich auch ohne 3D öffnen:</small><a href="?style=A&amp;q=2">Leichte 3D-Ansicht starten</a><a href="../business-v1/">Cockpit (V1) öffnen</a><a href="../business-v1/#einkauf">Einkauf, CRM, Produktion, Projekte, Touren</a><a href="../business-v2/">Belegfluss (V2)</a><a href="../business-v3/">Vorher/Nachher (V3)</a></div></div></div>
+<script>
+(function(){var L=document.getElementById('bootLoader');if(!L)return;var ok=!1;try{var c=document.createElement('canvas');ok=!!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){}
+if(!ok){L.classList.remove('wait');L.classList.add('nogl');document.getElementById('blTxt').textContent='WebGL ist in diesem Browser nicht verfügbar.';L.querySelector('b').textContent='Paketstadt (3D) nicht verfügbar';window.__noGL=!0;return}
+var t0=performance.now();setTimeout(function(){if(!window.__ready)L.classList.add('slow')},12000);
+window.__prog=function(p,txt){L.classList.remove('wait');document.getElementById('blFill').style.transform='scaleX('+p+')';txt&&(document.getElementById('blTxt').textContent=txt)};
+window.__progDone=function(){L.classList.add('done');setTimeout(function(){L.remove()},500)};
+})();
+</script>
 <canvas id="c"></canvas>
 <div id="labels"></div>
 <header class="top">
@@ -54,8 +80,8 @@
 </div>
 <script src="../../../assets/vendor/gsap/gsap.min.js"></script>
 <script src="../shared/ep-shared-demo.js"></script>
-<script src="../shared/ex-paket-nav.js"></script>
-<script src="./ex-social.js"></script>
+<script src="../shared/ex-paket-nav.js?v=20261203"></script>
+<script src="./ex-social.js?v=20261203"></script>
 
 </body>
 </html>
