@@ -1,0 +1,32 @@
+/* AUTOMATISCH ERZEUGT (Shop-Raum): warme Farben -> CI hell. Nur mit body[data-farbe]. */
+body[data-farbe]{--bg:#e9e9ec;--bg-2:#e2e2e5;--card:rgba(247,247,250,0.88);--card-2:rgba(241,241,244,0.82);--ink:#1d1d1f;--ink-2:#66666b;--ink-3:#66666b;--rule:rgba(102,102,107,0.12);--rule2:rgba(102,102,107,0.07);--coral:#0066cc;--coral-2:#0066cc;--coral-ink:#0066cc;--coral-bg:rgba(0,102,204,0.12);--amber:#c48a3c;--amber-ink:#87581c;--amber-bg:rgba(214,160,82,0.17);--sand:#c0c0c3;--sand-bg:rgba(102,102,107,0.12);--shadow:0 1px 0 rgba(255,255,255,.9) inset,0 22px 44px -24px rgba(29,29,31,0.32),0 3px 8px -2px rgba(29,29,31,0.08);--shadow-s:0 1px 0 #fff inset,0 8px 18px -12px rgba(29,29,31,0.35)}
+body[data-farbe]{background:radial-gradient(90% 80% at 10% 0%,#f2f2f5 0%,#e4e4e7 55%,#dcdcdf 100%) fixed}
+body[data-farbe] .light{background:linear-gradient(118deg,transparent 0 18%,rgba(251,251,254,0.5) 18% 26%,transparent 26% 44%,rgba(251,251,254,0.38) 44% 50%,transparent 50%)}
+body[data-farbe] .brand-btn{background:linear-gradient(180deg,#fafafd,#ececef)}
+body[data-farbe] .seg{background:rgba(251,251,254,0.62);box-shadow:0 1px 0 #fff inset,0 10px 24px -16px rgba(29,29,31,0.3)}
+body[data-farbe] .seg .on{background:linear-gradient(180deg,#fdfdff,#f3f3f6);box-shadow:0 1px 0 #fff inset,0 6px 14px -4px rgba(29,29,31,0.24),0 1px 2px rgba(29,29,31,0.12)}
+body[data-farbe] .pillb{background:rgba(251,251,254,0.75)}
+body[data-farbe] .sample{background:#e2e2e5;color:#6b5200;border:1px solid #e9cf72}
+body[data-farbe] .sample i{background:#d9a400}
+body[data-farbe] .av{background:linear-gradient(180deg,#66666b,#66666b);box-shadow:0 0 0 3px rgba(251,251,254,0.9),var(--shadow-s)}
+body[data-farbe] .av::after{border:2px solid #f3f3f6}
+body[data-farbe] .demo{background:rgba(226,226,229,0.7);border:1px dashed #e0c25a;color:#6b5200}
+body[data-farbe] .demo button{border:1px solid rgba(233,207,114,0.8);color:#1d1d1f}
+body[data-farbe] .btn.pri{background:linear-gradient(180deg,#0066cc,#0066cc);box-shadow:0 14px 26px -14px rgba(29,29,31,0.8),0 1px 0 rgba(255,255,255,.35) inset}
+body[data-farbe] .btn.sec{background:linear-gradient(180deg,#fdfdff,#efeff2)}
+body[data-farbe] .live i{box-shadow:0 0 0 4px rgba(29,29,31,0.2),0 0 0 9px rgba(29,29,31,0.08)}
+body[data-farbe] .call{background:radial-gradient(70% 120% at 0% 0%,rgba(0,102,204,0.28),transparent 60%),linear-gradient(180deg,var(--card),var(--card-2))}
+body[data-farbe] .call .ring{background:radial-gradient(circle,rgba(0,102,204,0.18),transparent 70%)}
+body[data-farbe] .call .ring::before,body[data-farbe] .call .ring::after{border:2px solid rgba(0,102,204,0.35)}
+body[data-farbe] .bub.r{color:#0066cc}
+body[data-farbe] .bub.du{background:linear-gradient(180deg,#0066cc,#0066cc)}
+body[data-farbe] .node.c{background:radial-gradient(80% 100% at 50% 0%,rgba(0,102,204,0.28),transparent 70%),linear-gradient(180deg,var(--card),var(--card-2))}
+body[data-farbe] .slots button{background:linear-gradient(180deg,#fdfdff,#efeff2)}
+body[data-farbe] .people .pav{background:linear-gradient(180deg,#66666b,#66666b)}
+body[data-farbe] .ov{background:rgba(29,29,31,0.32)}
+body[data-farbe] .wa-phone{background:linear-gradient(160deg,#66666b,#1d1d1f);box-shadow:0 60px 110px -40px rgba(29,29,31,0.6)}
+body[data-farbe] .wa-in{background:#e6e6e9}
+body[data-farbe] .wa-head{background:#f1f1f4}
+body[data-farbe] .toast{background:rgba(29,29,31,0.92)}
+body[data-farbe] .toast a{color:#e6e6e9}
+@media (max-width:760px){body[data-farbe] .tabbar{background:rgba(247,247,250,0.92)}}
