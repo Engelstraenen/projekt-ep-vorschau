@@ -69,3 +69,18 @@
 
 /* Vierer-Reihe: Zusatz immer in eigener Zeile, damit alle Titel gleich hoch stehen */
 .sd-grid:not(.sd-feature):not(.sd-looks) .sd-t span { display: block; margin-top: 3px; font-size: 15px; letter-spacing: -.01em; }
+
+/* SYS-12: Einzel-Systeme mit Kurznutzen (Verkaufstexte) */
+.sd-einzeln { margin: clamp(40px, 6vh, 64px) 0 0; }
+.sd-einzeln-list { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sd-einzeln-list a { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-height: 88px; padding: 16px 18px; border-radius: 16px; background: #FFFFFF; color: var(--ink, #1d1d1f); text-decoration: none; transition: transform .12s var(--sd-ease, cubic-bezier(.23,1,.32,1)), box-shadow .25s var(--sd-ease, cubic-bezier(.23,1,.32,1)); }
+.sd-einzeln-list a:active { transform: scale(.99); }
+.sd-einzeln-list b { font-size: 17px; font-weight: 650; letter-spacing: -.01em; }
+.sd-einzeln-list span { color: var(--ink-2, #66666b); font-size: 15px; line-height: 1.45; text-wrap: pretty; }
+@media (hover: hover) and (pointer: fine) {
+  .sd-einzeln-list a:hover { box-shadow: 0 12px 28px -14px rgba(29, 29, 31, .35); }
+}
+@media (max-width: 640px) {
+  .sd-einzeln-list { grid-template-columns: 1fr; }
+  .sd-einzeln-list a { min-height: 72px; }
+}
