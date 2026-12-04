@@ -1,0 +1,387 @@
+{
+ "sprache": "fr",
+ "name": "Französisch",
+ "anrede": "'vous' (Standard im B2B, auch bei Agenturen). Kein 'tu'.",
+ "formate": "Datum 4 décembre 2026 bzw. 04/12/2026; Zahlen 1 250,50 (schmales Leerzeichen als Tausendertrenner); Währung 1 250 € (Zeichen nach der Zahl); 'HT' bzw. 'hors TVA' statt 'zzgl. MwSt.'; Leerzeichen vor : ; ? ! (geschützt); Uhrzeit 24 h; '7j/7, 24h/24'.",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "nie übersetzen"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "création de site internet / faire créer son site",
+   "typ": "Keyword",
+   "hinweis": "'site internet' häufiger als 'site web'"
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "agence web",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Website",
+   "ziel": "site internet",
+   "typ": "Fachbegriff",
+   "hinweis": "im Titel 'site internet', im Text auch 'site'"
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "boutique en ligne / site e-commerce",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Unternehmenswebsite",
+   "ziel": "site vitrine",
+   "typ": "Fachbegriff",
+   "hinweis": "fester FR-Begriff für Firmenpräsenz"
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "page d'atterrissage / landing page",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "nom de domaine, hébergement",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Betreuung / Wartung",
+   "ziel": "maintenance",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App entwickeln lassen",
+   "ziel": "développement d'application",
+   "typ": "Keyword",
+   "hinweis": "'appli' umgangssprachlich ok im Text"
+  },
+  {
+   "de": "KI",
+   "ziel": "IA",
+   "typ": "Fachbegriff",
+   "hinweis": "nie 'KI' oder 'AI'"
+  },
+  {
+   "de": "KI-Agentur",
+   "ziel": "agence IA",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "agent IA",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "chatbot IA",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "assistant téléphonique IA / accueil téléphonique IA",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "automatisation",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "tableau de bord",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "génération de leads",
+   "typ": "Keyword",
+   "hinweis": "nicht 'génération de prospects' im Titel"
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "liste d'entreprises",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "signaux d'avis",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "premier échange gratuit",
+   "typ": "Fachbegriff",
+   "hinweis": "alternativ 'premier rendez-vous offert'"
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "devis",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "HT (hors TVA)",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "réservé aux entreprises",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "joignables 7j/7, 24h/24",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "demander un projet / demander un devis",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "références",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "artisanat",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "restauration",
+   "typ": "Fachbegriff",
+   "hinweis": "nicht 'gastronomie'"
+  },
+  {
+   "de": "KMU",
+   "ziel": "PME",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum (mentions légales)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "politique de confidentialité / RGPD",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "NRW",
+   "ziel": "NRW (Rhénanie-du-Nord-Westphalie)",
+   "typ": "Ort",
+   "hinweis": ""
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "conseil dans votre langue",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass l'assistant téléphonique IA jede Sprache spricht."
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "site web (im Titel)",
+   "stattdessen": "site internet",
+   "grund": "wird seltener gesucht"
+  },
+  {
+   "nicht": "solutions innovantes / révolutionner / à l'ère du numérique",
+   "stattdessen": "konkreter Nutzen",
+   "grund": "KI-typische Floskeln"
+  },
+  {
+   "nicht": "n'hésitez pas à nous contacter",
+   "stattdessen": "écrivez-nous",
+   "grund": "abgenutzt"
+  },
+  {
+   "nicht": "tu / ton",
+   "stattdessen": "vous / votre",
+   "grund": "B2B"
+  },
+  {
+   "nicht": "intelligence artificielle (in kurzen Titeln)",
+   "stattdessen": "IA",
+   "grund": "zu lang"
+  },
+  {
+   "nicht": "gastronomie",
+   "stattdessen": "restauration",
+   "grund": "falscher Begriff für Gastgewerbe"
+  },
+  {
+   "nicht": "Anglizismen wie 'customer service'",
+   "stattdessen": "service client",
+   "grund": "Franzosen bevorzugen FR-Begriffe"
+  },
+  {
+   "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+   "stattdessen": "nicht erwähnen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Muttersprachler-Lektorat inklusive",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "agence web",
+   "neben": [
+    "création site internet professionnel",
+    "agence ia",
+    "agent ia pour entreprise",
+    "assistant ia pour entreprise",
+    "agence web allemagne"
+   ]
+  },
+  "websites": {
+   "haupt": "création site internet",
+   "neben": [
+    "création site internet professionnel",
+    "création site vitrine",
+    "agence web professionnelle",
+    "combien coute un site internet pour une entreprise"
+   ]
+  },
+  "preise": {
+   "haupt": "création site internet prix",
+   "neben": [
+    "prix site internet vitrine",
+    "prix site internet par mois",
+    "tarif agence web"
+   ]
+  },
+  "lokal": {
+   "haupt": "agence web düsseldorf",
+   "neben": [
+    "création site internet allemagne",
+    "site internet en allemand",
+    "webdesign düsseldorf"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex contact",
+   "neben": [
+    "demande de devis site internet"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "assistant téléphonique ia",
+   "neben": [
+    "secrétaire téléphonique ia",
+    "accueil téléphonique ia",
+    "standard téléphonique ia",
+    "standard téléphonique virtuel ia"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "agence ia",
+   "neben": [
+    "agent ia pour entreprise",
+    "agence intelligence artificielle",
+    "assistant ia pour entreprise",
+    "agent ia gestion entreprise"
+   ]
+  },
+  "chatbots": {
+   "haupt": "chatbot ia entreprise",
+   "neben": [
+    "chatbot site internet",
+    "bot site internet",
+    "assistant ia pour entreprise",
+    "agent ia pour entreprise"
+   ]
+  },
+  "apps": {
+   "haupt": "développement application mobile",
+   "neben": [
+    "création application mobile",
+    "développeur application mobile",
+    "conception application mobile",
+    "créer application mobile avec ia"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "combien coûte un site internet",
+   "neben": [
+    "combien coûte un site internet professionnel",
+    "combien coute un site internet pour une entreprise",
+    "prix site internet par mois",
+    "prix site internet vitrine"
+   ]
+  },
+  "referenzen": {
+   "haupt": "exemple site internet entreprise",
+   "neben": [
+    "site internet artisan",
+    "exemple site vitrine"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "génération de leads b2b",
+   "neben": [
+    "génération de leads",
+    "génération de leads qualifiés",
+    "agence génération de leads b2b",
+    "génération de leads agence"
+   ]
+  }
+ }
+}

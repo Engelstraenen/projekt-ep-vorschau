@@ -1,0 +1,366 @@
+{
+ "sprache": "ko",
+ "name": "Koreanisch",
+ "anrede": "존댓말: Überschriften und Meta im 합니다체 (formell-höflich), FAQ/Buttons dürfen 해요체 sein. '귀사' für 'Ihr Unternehmen' im formellen Text, '사장님' nur für Gastro/Kleinbetrieb-Texte.",
+ "formate": "Datum 2026년 12월 4일; Zahlen 1,250; Währung 1,250유로 bzw. €1,250; '부가세 별도'; '연중무휴 24시간'.",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "keine Hangul-Umschrift (프로젝트 엑스 verboten)"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "홈페이지 제작",
+   "typ": "Keyword",
+   "hinweis": "'웹사이트 제작' als Nebenform"
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "홈페이지 제작 업체 / 웹 에이전시",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Website",
+   "ziel": "홈페이지 / 웹사이트",
+   "typ": "Fachbegriff",
+   "hinweis": "Titel: 홈페이지"
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "쇼핑몰",
+   "typ": "Fachbegriff",
+   "hinweis": "nicht '온라인 상점'"
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "랜딩 페이지",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "도메인, 호스팅",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Betreuung",
+   "ziel": "유지관리",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App-Entwicklung",
+   "ziel": "앱 개발",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI",
+   "ziel": "AI",
+   "typ": "Fachbegriff",
+   "hinweis": "'인공지능' nur im Fließtext"
+  },
+  {
+   "de": "KI-Agentur / KI-Beratung",
+   "ziel": "AI 도입 컨설팅 / AI 에이전시",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "AI 에이전트",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "AI 챗봇",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "AI 전화 상담원 / AI 전화 응대",
+   "typ": "Keyword",
+   "hinweis": "'AI 콜센터' für größere Betriebe"
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "업무 자동화",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "대시보드",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "리드 생성",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "기업 리스트",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "리뷰 시그널",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "첫 상담 무료",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "견적",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "부가세 별도",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "기업 전용",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "연중무휴 24시간 연락 가능",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "프로젝트 문의",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "포트폴리오",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "수공업·시공",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "요식업",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KMU",
+   "ziel": "중소기업",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum(사업자 정보)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "개인정보처리방침 / GDPR(DSGVO)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Ratingen / Düsseldorf / NRW / Ruhrgebiet",
+   "ziel": "라팅겐 / 뒤셀도르프 / NRW 주 / 루르 지역",
+   "typ": "Ort",
+   "hinweis": ""
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "고객님의 언어로 상담",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der AI 전화 상담원 jede Sprache spricht."
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "프로젝트 엑스",
+   "stattdessen": "PROJEKT EX",
+   "grund": "Marke"
+  },
+  {
+   "nicht": "반말 (해라체)",
+   "stattdessen": "합니다체 / 해요체",
+   "grund": "unhöflich"
+  },
+  {
+   "nicht": "당신",
+   "stattdessen": "귀사 / 고객님",
+   "grund": "im Koreanischen unhöflich"
+  },
+  {
+   "nicht": "온라인 상점",
+   "stattdessen": "쇼핑몰",
+   "grund": "nicht gesucht"
+  },
+  {
+   "nicht": "혁신적인 솔루션으로 비즈니스를 한 단계 업그레이드",
+   "stattdessen": "구체적인 효과",
+   "grund": "Übersetzungsfloskel"
+  },
+  {
+   "nicht": "Preise in Won",
+   "stattdessen": "nur Euro",
+   "grund": "Preise netto in €"
+  },
+  {
+   "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+   "stattdessen": "nicht erwähnen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Muttersprachler-Lektorat inklusive",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "독일 홈페이지 제작",
+   "neben": [
+    "홈페이지 제작 업체",
+    "웹사이트 제작",
+    "기업 ai 도입 컨설팅",
+    "ai 콜센터 솔루션"
+   ]
+  },
+  "websites": {
+   "haupt": "홈페이지 제작",
+   "neben": [
+    "웹사이트 제작",
+    "홈페이지 제작 업체 추천",
+    "쇼핑몰 홈페이지 제작",
+    "독일 홈페이지 제작"
+   ]
+  },
+  "preise": {
+   "haupt": "홈페이지 제작 단가표",
+   "neben": [
+    "홈페이지 제작 비용",
+    "앱 개발 비용"
+   ]
+  },
+  "lokal": {
+   "haupt": "뒤셀도르프 홈페이지 제작",
+   "neben": [
+    "독일 홈페이지 제작",
+    "뒤셀도르프 한인",
+    "독일 창업 지원"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex 문의",
+   "neben": [
+    "홈페이지 제작 견적"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "ai 전화 상담원",
+   "neben": [
+    "ai 콜센터 솔루션",
+    "ai 콜센터 구축",
+    "ai 전화 서비스"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "기업 ai 도입 컨설팅",
+   "neben": [
+    "ai 자동화 에이전시",
+    "ai 도입 회사",
+    "ai 도입 방법"
+   ]
+  },
+  "chatbots": {
+   "haupt": "ai 챗봇 도입",
+   "neben": [
+    "ai 챗봇 도입 사례",
+    "ai 챗봇 도입 효과",
+    "ai 상담 챗봇 만들기"
+   ]
+  },
+  "apps": {
+   "haupt": "앱 개발",
+   "neben": [
+    "앱 개발 비용",
+    "앱 개발 외주",
+    "웹 앱 개발"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "홈페이지 제작 비용",
+   "neben": [
+    "홈페이지 제작 비용 평균",
+    "독일 홈페이지 제작 비용",
+    "쇼핑몰 홈페이지 제작 비용"
+   ]
+  },
+  "referenzen": {
+   "haupt": "웹 에이전시 포트폴리오",
+   "neben": [
+    "홈페이지 제작 사례"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "리드 생성",
+   "neben": [
+    "b2b 리드 생성",
+    "잠재 고객 발굴"
+   ]
+  }
+ }
+}

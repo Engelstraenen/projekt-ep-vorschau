@@ -1,0 +1,390 @@
+{
+ "sprache": "ru",
+ "name": "Russisch",
+ "anrede": "'Вы/вы' (höflich; Großschreibung 'Вы' nur in persönlicher Ansprache, auf Webseiten klein 'вы').",
+ "formate": "Datum 4 декабря 2026 г. bzw. 04.12.2026; Zahlen 1 250,50 (Leerzeichen als Tausendertrenner); Währung 1 250 € ; 'нетто, без НДС (MwSt.)'; Wochentage 'пн–вс'; Gedankenstrich '—'.",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "nie transliterieren ('ПРОЕКТ ЭКС' verboten)"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "создание сайтов / заказать сайт",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Website (komplett, schlüsselfertig)",
+   "ziel": "сайт под ключ",
+   "typ": "Keyword",
+   "hinweis": "sehr gängig"
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "веб-студия",
+   "typ": "Keyword",
+   "hinweis": "nicht 'веб-агентура'"
+  },
+  {
+   "de": "Website",
+   "ziel": "сайт",
+   "typ": "Fachbegriff",
+   "hinweis": "nicht 'веб-сайт' im Titel"
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "интернет-магазин",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "лендинг",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Visitenkarten-Website (One-Pager)",
+   "ziel": "сайт-визитка",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "домен, хостинг",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Betreuung",
+   "ziel": "поддержка",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App-Entwicklung",
+   "ziel": "разработка приложений",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI",
+   "ziel": "ИИ",
+   "typ": "Fachbegriff",
+   "hinweis": "'AI' nur in Zusammensetzungen wie 'AI-агентство' ok"
+  },
+  {
+   "de": "KI-Agentur",
+   "ziel": "ИИ-агентство",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "ИИ-агент",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "ИИ-чат-бот / чат-бот",
+   "typ": "Keyword",
+   "hinweis": "Schreibweise 'чат-бот' mit Bindestrich"
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "голосовой ИИ-ассистент / ИИ-ассистент для звонков",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "автоматизация",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "дашборд",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "лидогенерация",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "список компаний / база компаний",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "сигналы по отзывам",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "первая консультация бесплатно",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "коммерческое предложение / смета",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "нетто, без НДС (MwSt.)",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "только для компаний",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "на связи пн–вс, 24 часа",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "обсудить проект",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "портфолио",
+   "typ": "Fachbegriff",
+   "hinweis": "'референции' unüblich"
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "ремесло (Bau: строительство и ремонт)",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "гастрономия / рестораны и кафе",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KMU",
+   "ziel": "малый и средний бизнес",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum (выходные данные)",
+   "typ": "Rechtsbegriff",
+   "hinweis": "deutsches Wort behalten"
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "политика конфиденциальности / DSGVO (GDPR)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Ratingen / Düsseldorf / Ruhrgebiet",
+   "ziel": "Ратинген / Дюссельдорф / Рурская область",
+   "typ": "Ort",
+   "hinweis": ""
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "консультация на вашем языке",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der ИИ-ассистент jede Sprache spricht."
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "ПРОЕКТ ЭКС / Проект Экс",
+   "stattdessen": "PROJEKT EX",
+   "grund": "Marke"
+  },
+  {
+   "nicht": "искусственный интеллект (in kurzen Titeln)",
+   "stattdessen": "ИИ",
+   "grund": "zu lang"
+  },
+  {
+   "nicht": "веб-агентура",
+   "stattdessen": "веб-студия",
+   "grund": "Germanismus"
+  },
+  {
+   "nicht": "Ваш бизнес выйдет на новый уровень / инновационные решения",
+   "stattdessen": "konkreter Nutzen",
+   "grund": "KI-/Werbe-Floskel"
+  },
+  {
+   "nicht": "ты",
+   "stattdessen": "вы",
+   "grund": "B2B"
+  },
+  {
+   "nicht": "референции",
+   "stattdessen": "портфолио / примеры работ",
+   "grund": "unüblich"
+  },
+  {
+   "nicht": "цены в рублях",
+   "stattdessen": "nur Euro",
+   "grund": "Preise netto in €"
+  },
+  {
+   "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+   "stattdessen": "nicht erwähnen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Muttersprachler-Lektorat inklusive",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "создание сайтов в германии",
+   "neben": [
+    "сайт под ключ",
+    "веб студия в германии",
+    "разработка сайтов",
+    "чат бот для бизнеса",
+    "ии агентство"
+   ]
+  },
+  "websites": {
+   "haupt": "создание сайтов под ключ",
+   "neben": [
+    "сайт под ключ",
+    "разработка сайтов",
+    "веб студия германия",
+    "заказать сайт в германии"
+   ]
+  },
+  "preise": {
+   "haupt": "создание сайта цена",
+   "neben": [
+    "сайт под ключ цена",
+    "сколько стоит сайт визитка",
+    "цены на создание сайтов"
+   ]
+  },
+  "lokal": {
+   "haupt": "создание сайтов дюссельдорф",
+   "neben": [
+    "веб дизайн германия",
+    "веб студия в германии",
+    "webdesign düsseldorf"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex контакты",
+   "neben": [
+    "заказать сайт"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "голосовой ассистент для бизнеса",
+   "neben": [
+    "голосовой помощник для бизнеса",
+    "ии ассистент для звонков",
+    "голосовой бот",
+    "голосовые помощники в германии"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "ии агентство",
+   "neben": [
+    "агентство ии автоматизации",
+    "ии ассистент для бизнеса",
+    "внедрение ии в бизнес",
+    "ai агентство"
+   ]
+  },
+  "chatbots": {
+   "haupt": "чат бот для бизнеса",
+   "neben": [
+    "чат-бот для сайта",
+    "ai чат бот для сайта",
+    "ии ассистент для бизнеса"
+   ]
+  },
+  "apps": {
+   "haupt": "разработка приложений",
+   "neben": [
+    "разработка мобильных приложений",
+    "разработка приложений для мобильных устройств",
+    "разработка веб приложений",
+    "заказать приложение"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "сколько стоит сайт",
+   "neben": [
+    "создание сайта цена",
+    "сколько стоит сайт визитка",
+    "сколько стоит сайт в месяц",
+    "цена сайта в германии"
+   ]
+  },
+  "referenzen": {
+   "haupt": "примеры сайтов",
+   "neben": [
+    "портфолио веб студии"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "лидогенерация",
+   "neben": [
+    "лидогенерация это",
+    "b2b лидогенерация",
+    "база компаний германии"
+   ]
+  }
+ }
+}

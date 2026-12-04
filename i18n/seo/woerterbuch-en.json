@@ -1,0 +1,374 @@
+{
+ "sprache": "en",
+ "name": "Englisch",
+ "anrede": "'you' (standard in English B2B, including at Düsseldorf agencies). No 'thou', no over-formal 'one'. Spelling: international English with British-leaning forms where EU agencies use them (enquiry, not inquiry).",
+ "formate": "Date 4 December 2026 or 4 Dec 2026; numbers 1,250.50; currency €1,250 or EUR 1,250 (use € consistently, symbol before the amount); 'net of VAT (MwSt.)' / 'prices net, plus German VAT'; days 'Mon–Sun'; 24-hour clock.",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "never translate or abbreviate"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "website design / have a website built",
+   "typ": "Keyword",
+   "hinweis": "'website design germany' is the search form"
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "web design agency",
+   "typ": "Keyword",
+   "hinweis": "also 'web design company', 'web agency'"
+  },
+  {
+   "de": "Website",
+   "ziel": "website",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Unternehmenswebsite",
+   "ziel": "company website / company site",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "online shop",
+   "typ": "Fachbegriff",
+   "hinweis": "British 'shop', not 'store' in titles"
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "landing page",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "domain, hosting",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Betreuung / Wartung",
+   "ziel": "maintenance",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App entwickeln lassen",
+   "ziel": "app development",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI",
+   "ziel": "AI",
+   "typ": "Fachbegriff",
+   "hinweis": "never 'KI' in English copy"
+  },
+  {
+   "de": "KI-Agentur",
+   "ziel": "AI agency",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "AI agent",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "AI chatbot",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "AI phone assistant",
+   "typ": "Keyword",
+   "hinweis": "'AI answering service' is a close synonym"
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "automation",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "dashboard",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "lead generation",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "company list / business list",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "review signals",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "free first call",
+   "typ": "Fachbegriff",
+   "hinweis": "also 'free intro call'; not 'free initial consultation' in titles (too stiff)"
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "quote",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "net of VAT (MwSt.) / prices net, plus German VAT",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "for companies only",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "available Mon–Sun, 24 hours",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "advice in your language",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta and H2 on Contact, and on the start page; applies to all languages. This means we reply to enquiries, including by AI translation if needed — not that the AI phone assistant speaks every language."
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "start your project / get in touch",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "references",
+   "typ": "Fachbegriff",
+   "hinweis": "'portfolio' is ok in body copy"
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "trades (construction: trades and construction)",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "hospitality / restaurants",
+   "typ": "Fachbegriff",
+   "hinweis": "not 'gastronomy'"
+  },
+  {
+   "de": "KMU",
+   "ziel": "small and mid-sized companies / SMEs",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum (legal notice)",
+   "typ": "Rechtsbegriff",
+   "hinweis": "keep the German word"
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "privacy policy / GDPR (DSGVO)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Ratingen / Düsseldorf / NRW / Ruhrgebiet",
+   "ziel": "Ratingen / Düsseldorf / NRW / the Ruhr",
+   "typ": "Ort",
+   "hinweis": ""
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "utilize / leverage / streamline / unlock / elevate your brand",
+   "stattdessen": "say what actually happens",
+   "grund": "AI/marketing clichés"
+  },
+  {
+   "nicht": "cutting-edge / best-in-class / next-level solutions",
+   "stattdessen": "plain wording",
+   "grund": "puffery"
+  },
+  {
+   "nicht": "don't hesitate to contact us",
+   "stattdessen": "email us / get in touch",
+   "grund": "stale"
+  },
+  {
+   "nicht": "gastronomy",
+   "stattdessen": "hospitality / restaurants",
+   "grund": "false friend"
+  },
+  {
+   "nicht": "inquiry (noun, EU context)",
+   "stattdessen": "enquiry",
+   "grund": "British-leaning EU usage"
+  },
+  {
+   "nicht": "the AI phone assistant speaks English / every language",
+   "stattdessen": "do not promise this; still open",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "WhatsApp bots, Telegram bots, WeChat mini programs",
+   "stattdessen": "do not mention as an offer; still open",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "native-speaker proofreading included",
+   "stattdessen": "do not promise; still open",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "web design agency germany",
+   "neben": [
+    "web design agency Düsseldorf",
+    "website development germany",
+    "web design company germany",
+    "web agency germany",
+    "ai agency germany"
+   ]
+  },
+  "websites": {
+   "haupt": "website design germany",
+   "neben": [
+    "website development germany",
+    "web design company germany",
+    "website development company in germany",
+    "web design germany"
+   ]
+  },
+  "preise": {
+   "haupt": "website design cost in germany",
+   "neben": [
+    "website development cost in germany",
+    "website cost in germany",
+    "how much does a website cost for a small business"
+   ]
+  },
+  "lokal": {
+   "haupt": "web design agency Düsseldorf",
+   "neben": [
+    "website design düsseldorf",
+    "website agency düsseldorf",
+    "web design agency germany",
+    "webdesign agentur düsseldorf"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex contact",
+   "neben": [
+    "request a quote website"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "ai phone assistant for business",
+   "neben": [
+    "ai phone assistant for small business",
+    "ai answering service for small business",
+    "ai phone assistant cost"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "ai agency germany",
+   "neben": [
+    "ai automation agency germany",
+    "ai agency",
+    "ai chatbot business"
+   ]
+  },
+  "chatbots": {
+   "haupt": "ai chatbot business",
+   "neben": [
+    "ai chatbot",
+    "website chatbot",
+    "customer service chatbot"
+   ]
+  },
+  "apps": {
+   "haupt": "app development germany",
+   "neben": [
+    "mobile app development germany",
+    "app development company in germany",
+    "app development cost in germany",
+    "app development agency germany"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "how much does a website cost",
+   "neben": [
+    "website development cost in germany",
+    "website design cost in germany",
+    "website cost in germany",
+    "how much does a website cost for a small business"
+   ]
+  },
+  "referenzen": {
+   "haupt": "website examples",
+   "neben": [
+    "web design portfolio",
+    "website design examples"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "lead generation germany",
+   "neben": [
+    "b2b lead generation germany",
+    "lead generation agency germany",
+    "lead generation companies in germany"
+   ]
+  }
+ }
+}

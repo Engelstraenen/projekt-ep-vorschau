@@ -1,0 +1,3971 @@
+{
+ "stand": "2026-12-04",
+ "basis": "https://projektex.de",
+ "hinweis": "Slugs relativ zu /<sprache>/. Preise nie nennen, Marke nur PROJEKT EX.",
+ "sprachen": {
+  "en": {
+   "sprache": "Englisch",
+   "html_lang": "en",
+   "dir": "ltr",
+   "og_locale": "en_US",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/en/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "Web Design Agency in Düsseldorf & Germany | PROJEKT EX",
+     "meta": "PROJEKT EX, near Düsseldorf, builds websites, apps, AI chatbots and AI phone assistants for companies in Germany. Advice in your language. Free first call.",
+     "h1": "A web design agency in Düsseldorf for companies",
+     "h2": [
+      "Website design that brings in customers",
+      "AI chatbots and AI phone assistants",
+      "App development, from idea to launch",
+      "Advice in your language"
+     ],
+     "keyword_haupt": {
+      "kw": "web design agency germany",
+      "quelle": "AC-DE, AC-US, AC-GB"
+     },
+     "keywords_neben": [
+      {
+       "kw": "web design agency Düsseldorf",
+       "quelle": "SERP (WAGEMUT-Title 'Web Design Agency Düsseldorf'; AC für die Exact-Phrase leer)"
+      },
+      {
+       "kw": "website development germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "web design company germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "web agency germany",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai agency germany",
+       "quelle": "AC-DE, AC-US, AC-GB (Autocomplete mischt 'ai agents')"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/en/website-design",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "website-design",
+     "title": "Website Design for Companies in Germany | PROJEKT EX",
+     "meta": "Custom website design for companies in Germany: company sites, online shops and German-English sites. Domain, hosting and maintenance included.",
+     "h1": "Website design that people remember",
+     "h2": [
+      "Custom design, not a template",
+      "Online shops",
+      "A German site for the German market",
+      "Domain, hosting and maintenance"
+     ],
+     "keyword_haupt": {
+      "kw": "website design germany",
+      "quelle": "AC-DE, AC-US, AC-GB"
+     },
+     "keywords_neben": [
+      {
+       "kw": "website development germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "web design company germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "website development company in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "web design germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/en/prices",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "prices",
+     "title": "Prices: Websites, Apps and AI | PROJEKT EX",
+     "meta": "All PROJEKT EX prices on one page: websites, SEO, apps, AI agents and marketing. For companies only, prices net of VAT (MwSt.). Free first call.",
+     "h1": "All prices at a glance",
+     "h2": [
+      "Website prices",
+      "Apps and systems",
+      "AI agents",
+      "One-off and ongoing services"
+     ],
+     "keyword_haupt": {
+      "kw": "website design cost in germany",
+      "quelle": "AC-DE, AC-US, AC-GB"
+     },
+     "keywords_neben": [
+      {
+       "kw": "website development cost in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "website cost in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "how much does a website cost for a small business",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/en/web-design-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "web-design-duesseldorf",
+     "title": "Web Design Agency Düsseldorf & NRW | PROJEKT EX",
+     "meta": "Web design agency in Düsseldorf and NRW: PROJEKT EX in Ratingen builds websites, online shops and AI solutions for local companies. Free first call.",
+     "h1": "Web design in Düsseldorf and NRW",
+     "h2": [
+      "Your web design agency near Düsseldorf",
+      "For companies in Düsseldorf, Ratingen and the Ruhr",
+      "A website that fits the German market"
+     ],
+     "keyword_haupt": {
+      "kw": "web design agency Düsseldorf",
+      "quelle": "SERP (WAGEMUT-Title; AC Exact-Phrase leer)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "website design düsseldorf",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "website agency düsseldorf",
+       "quelle": "AC-DE → 'website agency germany', 'webdesign agentur düsseldorf'"
+      },
+      {
+       "kw": "web design agency germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "webdesign agentur düsseldorf",
+       "quelle": "AC-DE (deutscher Begriff in englischen Vorschlägen)"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/en/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "Contact: Start Your Project | PROJEKT EX",
+     "meta": "Get in touch with PROJEKT EX: use the form or email kontakt@projektex.de. Available Mon–Sun, 24 hours. Advice in your language. Free first call.",
+     "h1": "Start your project",
+     "h2": [
+      "How it works: call, moodboards, then we build",
+      "Advice in your language",
+      "Available Mon–Sun, 24 hours"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex contact",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "request a quote website",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/en/ai-phone-assistant",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "ai-phone-assistant",
+     "title": "AI Phone Assistant for Companies | PROJEKT EX",
+     "meta": "An AI phone assistant answers calls, takes questions and puts callers through to your company line. Set up and looked after by PROJEKT EX in Ratingen.",
+     "h1": "AI phone assistant: no more missed calls",
+     "h2": [
+      "How the AI phone assistant works",
+      "Call transfer to your own phone",
+      "Which companies it suits"
+     ],
+     "keyword_haupt": {
+      "kw": "ai phone assistant for business",
+      "quelle": "AC-DE, AC-US, AC-GB"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai phone assistant for small business",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "ai answering service for small business",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "ai phone assistant cost",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/en/ai-agency",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "ai-agency",
+     "title": "AI Agency in Germany for Companies | PROJEKT EX",
+     "meta": "PROJEKT EX puts AI to work in your company: chatbots, AI phone assistants, automation and dashboards. Based near Düsseldorf, for firms in NRW and beyond.",
+     "h1": "An AI agency for small and mid-sized companies",
+     "h2": [
+      "What AI can take off your plate",
+      "AI chatbots, phone assistants and automation",
+      "How we introduce AI step by step"
+     ],
+     "keyword_haupt": {
+      "kw": "ai agency germany",
+      "quelle": "AC-DE, AC-US, AC-GB (Autocomplete mischt 'ai agents')"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai automation agency germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "ai agency",
+       "quelle": "Seed"
+      },
+      {
+       "kw": "ai chatbot business",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/en/ai-chatbots",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "ai-chatbots",
+     "title": "AI Chatbot for Your Business | PROJEKT EX",
+     "meta": "An AI chatbot for your website and customer service: it answers questions around the clock and takes over routine work. Set up and looked after by PROJEKT EX.",
+     "h1": "AI chatbots and automation for companies",
+     "h2": [
+      "What an AI chatbot does for customer service",
+      "Automate the work that eats your time",
+      "Questions about chatbots and AI agents"
+     ],
+     "keyword_haupt": {
+      "kw": "ai chatbot business",
+      "quelle": "AC-DE (Seed 'ai chatbot for business' ohne Vorschläge)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai chatbot",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "website chatbot",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "customer service chatbot",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/en/apps",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "apps",
+     "title": "App Development for Companies | PROJEKT EX",
+     "meta": "App development for companies: PROJEKT EX designs and builds smartphone and web apps, from the first prototype to launch. Based near Düsseldorf, Germany.",
+     "h1": "App development that feels right from the start",
+     "h2": [
+      "What your app could look like",
+      "Prove it first, then build it out",
+      "Questions about app development"
+     ],
+     "keyword_haupt": {
+      "kw": "app development germany",
+      "quelle": "AC-DE, AC-US, AC-GB"
+     },
+     "keywords_neben": [
+      {
+       "kw": "mobile app development germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "app development company in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "app development cost in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "app development agency germany",
+       "quelle": "AC-US, AC-GB"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/en/website-cost",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "website-cost",
+     "title": "How Much Does a Website Cost in 2026? | PROJEKT EX",
+     "meta": "How much does a website cost? The main factors: design, number of pages, features, hosting and maintenance. Plus PROJEKT EX pricing, net of VAT.",
+     "h1": "How much does a website cost?",
+     "h2": [
+      "What drives the price of a website",
+      "One-off costs and monthly costs",
+      "What you pay at PROJEKT EX"
+     ],
+     "keyword_haupt": {
+      "kw": "how much does a website cost",
+      "quelle": "AC-DE, AC-US, AC-GB"
+     },
+     "keywords_neben": [
+      {
+       "kw": "website development cost in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "website design cost in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "website cost in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "how much does a website cost for a small business",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/en/references",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "references",
+     "title": "References: Website Examples by Industry | PROJEKT EX",
+     "meta": "See PROJEKT EX website examples by industry: trades, restaurants, hairdressers, real estate and more. This is what your company site could look like.",
+     "h1": "References by industry",
+     "h2": [
+      "Featured work",
+      "Trades and construction",
+      "Hospitality",
+      "Retail"
+     ],
+     "keyword_haupt": {
+      "kw": "website examples",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "web design portfolio",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "website design examples",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/en/lead-generation",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "lead-generation",
+     "title": "Lead Generation for Companies: Business Lists | PROJEKT EX",
+     "meta": "B2B lead generation: ready-made company lists and review signals for your sales team. For companies only, prices net of VAT (MwSt.).",
+     "h1": "Lead generation for companies",
+     "h2": [
+      "What you get",
+      "Company lists",
+      "Review signals"
+     ],
+     "keyword_haupt": {
+      "kw": "lead generation germany",
+      "quelle": "AC-DE, AC-US, AC-GB"
+     },
+     "keywords_neben": [
+      {
+       "kw": "b2b lead generation germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "lead generation agency germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      },
+      {
+       "kw": "lead generation companies in germany",
+       "quelle": "AC-DE, AC-US, AC-GB"
+      }
+     ]
+    }
+   }
+  },
+  "tr": {
+   "sprache": "Türkisch",
+   "html_lang": "tr",
+   "dir": "ltr",
+   "og_locale": "tr_TR",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/tr/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "Almanya'da web tasarım ve yapay zeka ajansı | PROJEKT EX",
+     "meta": "PROJEKT EX, Düsseldorf yakınında web sitesi, uygulama, yapay zeka chatbot ve telefon asistanı geliştirir. Kendi dilinizde danışmanlık. Ücretsiz ön görüşme.",
+     "h1": "İşletmeler için web siteleri ve yapay zeka – Düsseldorf yakınında",
+     "h2": [
+      "Kurumsal web sitesi yaptırma",
+      "Yapay zeka chatbot ve telefon asistanı",
+      "Mobil uygulama geliştirme",
+      "Kendi dilinizde danışmanlık"
+     ],
+     "keyword_haupt": {
+      "kw": "almanya web tasarım",
+      "quelle": "AC-DE, AC-M, SERP"
+     },
+     "keywords_neben": [
+      {
+       "kw": "web sitesi yaptırma",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "kurumsal web sitesi",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "yapay zeka ajansı",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "yapay zeka chatbot",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "düsseldorf web tasarım",
+       "quelle": "Seed, SERP (türk. Agenturen in Düsseldorf)"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/tr/web-sitesi-yaptirma",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "web-sitesi-yaptirma",
+     "title": "Web sitesi yaptırma: kurumsal web tasarım | PROJEKT EX",
+     "meta": "Almanya'daki işletmeler için web sitesi yaptırma: özel tasarım, online mağaza ve Almanca-Türkçe çok dilli siteler. Alan adı, hosting ve bakım da bizden.",
+     "h1": "Web sitesi yaptırma: akılda kalan siteler",
+     "h2": [
+      "Hazır şablon değil, özel tasarım",
+      "Online mağaza (e-ticaret)",
+      "Alman pazarı için Almanca web sitesi",
+      "Alan adı, hosting ve bakım"
+     ],
+     "keyword_haupt": {
+      "kw": "web sitesi yaptırma",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "kurumsal web sitesi",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "web sitesi yaptırmak istiyorum",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "web sitesi yapan firmalar",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "almanya web sitesi",
+       "quelle": "AC-DE (Rauschen)"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/tr/fiyatlar",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "fiyatlar",
+     "title": "Fiyatlar: web sitesi, uygulama, yapay zeka | PROJEKT EX",
+     "meta": "PROJEKT EX'in tüm fiyatları tek sayfada: web sitesi, SEO, uygulama, yapay zeka ajanları ve pazarlama. Yalnızca işletmeler için, fiyatlar net, KDV (MwSt.) hariç.",
+     "h1": "Tüm fiyatlar tek bakışta",
+     "h2": [
+      "Web sitesi fiyatları",
+      "Uygulama ve sistemler",
+      "Yapay zeka ajanları",
+      "Tek seferlik ve aylık hizmetler"
+     ],
+     "keyword_haupt": {
+      "kw": "web sitesi yaptırma fiyatları",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "kurumsal web sitesi fiyatları",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "kurumsal web sitesi paketleri",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "almanya web site fiyatları",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/tr/web-tasarim-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "web-tasarim-duesseldorf",
+     "title": "Düsseldorf web tasarım ve web sitesi | PROJEKT EX",
+     "meta": "Düsseldorf ve NRW'deki işletmeler için web tasarım: Ratingen merkezli PROJEKT EX web sitesi, online mağaza ve yapay zeka çözümleri sunar. Ücretsiz ön görüşme.",
+     "h1": "Düsseldorf ve NRW'de web tasarım",
+     "h2": [
+      "Düsseldorf yakınında web ajansınız",
+      "Düsseldorf, Ratingen ve Ruhr bölgesindeki işletmeler için",
+      "Alman müşterilere uygun web sitesi"
+     ],
+     "keyword_haupt": {
+      "kw": "düsseldorf web tasarım",
+      "quelle": "Seed, SERP"
+     },
+     "keywords_neben": [
+      {
+       "kw": "almanya web tasarım",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "web tasarım ajansı",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "webdesign düsseldorf",
+       "quelle": "AC-DE (deutscher Begriff)"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/tr/iletisim",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "iletisim",
+     "title": "İletişim: proje talebi | PROJEKT EX",
+     "meta": "Projeniz için PROJEKT EX'e yazın: form veya kontakt@projektex.de. Haftanın 7 günü, 24 saat ulaşılabilir. Kendi dilinizde danışmanlık.",
+     "h1": "Projenizi başlatın",
+     "h2": [
+      "Nasıl çalışıyoruz",
+      "Kendi dilinizde danışmanlık",
+      "Haftanın 7 günü, 24 saat ulaşılabilir"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex iletişim",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "web sitesi teklif al",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/tr/yapay-zeka-telefon-asistani",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "yapay-zeka-telefon-asistani",
+     "title": "Yapay zeka telefon asistanı işletmeler için | PROJEKT EX",
+     "meta": "Yapay zeka telefon asistanı aramaları yanıtlar, soruları cevaplar ve gerektiğinde firma telefonunuza aktarır. Kurulum ve bakım: Ratingen'den PROJEKT EX.",
+     "h1": "Yapay zeka telefon asistanı: cevapsız arama kalmasın",
+     "h2": [
+      "Telefon asistanı nasıl çalışır",
+      "Kendi telefonunuza aktarma",
+      "Hangi işletmeler için uygun"
+     ],
+     "keyword_haupt": {
+      "kw": "yapay zeka telefon asistanı",
+      "quelle": "Seed (AC: 'yapay zeka telefon görüşmesi')"
+     },
+     "keywords_neben": [
+      {
+       "kw": "yapay zeka çağrı merkezi asistanı",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "yapay zeka sesli asistan",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "yapay zeka telefon görüşmesi",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "yapay zeka telefon araması",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/tr/yapay-zeka-ajansi",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "yapay-zeka-ajansi",
+     "title": "Yapay zeka ajansı: işletmeler için YZ | PROJEKT EX",
+     "meta": "PROJEKT EX yapay zekayı işletmenize getirir: chatbot, yapay zeka telefon asistanı, otomasyon ve dashboard. Ratingen'den Düsseldorf ve NRW'deki firmalara.",
+     "h1": "KOBİ'ler için yapay zeka ajansı",
+     "h2": [
+      "Yapay zeka işletmenizde neleri üstlenebilir",
+      "Chatbot, telefon asistanı ve otomasyon",
+      "Adım adım yapay zeka entegrasyonu"
+     ],
+     "keyword_haupt": {
+      "kw": "yapay zeka ajansı",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "yapay zeka otomasyon ajansı",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "yapay zeka ajansı nedir",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "işletmeler için yapay zeka",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/tr/yapay-zeka-chatbot",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "yapay-zeka-chatbot",
+     "title": "Yapay zeka chatbot: işletmeler için | PROJEKT EX",
+     "meta": "Web siteniz ve müşteri hizmetleriniz için yapay zeka destekli chatbot: soruları gece gündüz yanıtlar, rutin işleri otomatikleştirir. Kurulum: PROJEKT EX.",
+     "h1": "İşletmeler için yapay zeka chatbot ve otomasyon",
+     "h2": [
+      "Yapay zeka chatbot müşteri hizmetlerinde ne yapar",
+      "Zaman alan işleri otomatikleştirin",
+      "Chatbot ve yapay zeka ajanları hakkında sorular"
+     ],
+     "keyword_haupt": {
+      "kw": "yapay zeka chatbot",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "yapay zeka chatbot yapımı",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "yapay zeka destekli chatbot",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "chatbot yaptırma",
+       "quelle": "Ableitung (AC leer)"
+      },
+      {
+       "kw": "web sitesi chatbot",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/tr/mobil-uygulama",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "mobil-uygulama",
+     "title": "Mobil uygulama geliştirme | PROJEKT EX",
+     "meta": "İşletmeler için mobil uygulama ve web uygulaması geliştirme: tasarım, prototip ve yayın. PROJEKT EX kolay kullanılan uygulamalar tasarlar.",
+     "h1": "Hemen anlaşılan uygulamalar",
+     "h2": [
+      "Uygulamanız böyle görünebilir",
+      "Önce kanıtla, sonra büyüt",
+      "Uygulama geliştirme hakkında sorular"
+     ],
+     "keyword_haupt": {
+      "kw": "mobil uygulama geliştirme",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "mobil uygulama geliştirme yapay zeka",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "uygulama yaptırma",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "web uygulaması geliştirme",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/tr/web-sitesi-fiyatlari",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "web-sitesi-fiyatlari",
+     "title": "Web sitesi fiyatları 2026: neye bağlı? | PROJEKT EX",
+     "meta": "Web sitesi yaptırmak ne kadar? Fiyatı belirleyen faktörler: tasarım, sayfa sayısı, fonksiyonlar, hosting ve bakım. PROJEKT EX fiyatı net, KDV hariç.",
+     "h1": "Web sitesi ne kadar tutar?",
+     "h2": [
+      "Web sitesi fiyatı neye bağlıdır",
+      "Tek seferlik ve aylık maliyetler",
+      "PROJEKT EX'te ne ödersiniz"
+     ],
+     "keyword_haupt": {
+      "kw": "web sitesi fiyatları",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "web sitesi fiyatları 2026",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "web sitesi yaptırmak ne kadar",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "almanya web site fiyatları",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "web sitesi yaptırma ücretleri",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/tr/referanslar",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "referanslar",
+     "title": "Referanslar: sektöre göre web sitesi örnekleri | PROJEKT EX",
+     "meta": "Sektöre göre PROJEKT EX web sitesi örnekleri: zanaat, gastronomi, kuaför, emlak ve daha fazlası. İşletmenizin sitesi de böyle görünebilir.",
+     "h1": "Sektörlere göre referanslar",
+     "h2": [
+      "Öne çıkan referanslar",
+      "Zanaat ve inşaat",
+      "Gastronomi",
+      "Ticaret"
+     ],
+     "keyword_haupt": {
+      "kw": "kurumsal web sitesi örnekleri",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "web sitesi örnekleri",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/tr/lead-generation",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "lead-generation",
+     "title": "Lead generation: B2B firma listeleri | PROJEKT EX",
+     "meta": "İşletmeler için lead generation: satış ekibiniz için hazır firma listeleri ve müşteri yorumu sinyalleri. Yalnızca işletmeler için, fiyatlar KDV hariç.",
+     "h1": "İşletmeler için lead generation",
+     "h2": [
+      "Neler alırsınız",
+      "Firma listeleri",
+      "Yorum sinyalleri"
+     ],
+     "keyword_haupt": {
+      "kw": "lead generation",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "lead generation ne demek",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "müşteri adayı bulma",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "b2b firma listesi",
+       "quelle": "Ableitung"
+      }
+     ]
+    }
+   }
+  },
+  "ru": {
+   "sprache": "Russisch",
+   "html_lang": "ru",
+   "dir": "ltr",
+   "og_locale": "ru_RU",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/ru/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "Создание сайтов и ИИ для бизнеса в Германии | PROJEKT EX",
+     "meta": "PROJEKT EX рядом с Дюссельдорфом: сайты, приложения, ИИ-чат-боты и ИИ-ассистенты для звонков. Консультация на вашем языке. Первая консультация бесплатно.",
+     "h1": "Сайты и ИИ для бизнеса в Германии",
+     "h2": [
+      "Создание сайтов под ключ",
+      "ИИ-чат-боты и голосовой ИИ-ассистент",
+      "Разработка мобильных приложений",
+      "Консультация на вашем языке"
+     ],
+     "keyword_haupt": {
+      "kw": "создание сайтов в германии",
+      "quelle": "SERP (4 Wettbewerber), AC-DE 'создать сайт германия'"
+     },
+     "keywords_neben": [
+      {
+       "kw": "сайт под ключ",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "веб студия в германии",
+       "quelle": "AC-DE (über uk-Abfrage)"
+      },
+      {
+       "kw": "разработка сайтов",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "чат бот для бизнеса",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ии агентство",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/ru/websites",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "websites",
+     "title": "Создание сайтов под ключ в Германии | PROJEKT EX",
+     "meta": "Создание сайтов под ключ для бизнеса в Германии: индивидуальный дизайн, интернет-магазины, сайты на немецком и русском. Домен, хостинг и поддержка.",
+     "h1": "Создание сайтов, которые запоминаются",
+     "h2": [
+      "Индивидуальный дизайн вместо шаблона",
+      "Интернет-магазин под ключ",
+      "Сайт на немецком для клиентов в Германии",
+      "Домен, хостинг и поддержка"
+     ],
+     "keyword_haupt": {
+      "kw": "создание сайтов под ключ",
+      "quelle": "SERP, AC-DE 'сайт под ключ'"
+     },
+     "keywords_neben": [
+      {
+       "kw": "сайт под ключ",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "разработка сайтов",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "веб студия германия",
+       "quelle": "Seed, SERP"
+      },
+      {
+       "kw": "заказать сайт в германии",
+       "quelle": "SERP (Wettbewerber-Title)"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/ru/prices",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "prices",
+     "title": "Цены: сайты, приложения и ИИ | PROJEKT EX",
+     "meta": "Все цены PROJEKT EX на одной странице: сайты, SEO, приложения, ИИ-агенты и маркетинг. Только для компаний, цены нетто, без НДС (MwSt.).",
+     "h1": "Все цены на одной странице",
+     "h2": [
+      "Сайты",
+      "Приложения и системы",
+      "ИИ-агенты",
+      "Разовые и ежемесячные услуги"
+     ],
+     "keyword_haupt": {
+      "kw": "создание сайта цена",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "сайт под ключ цена",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "сколько стоит сайт визитка",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "цены на создание сайтов",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/ru/web-design-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "web-design-duesseldorf",
+     "title": "Создание сайтов в Дюссельдорфе и NRW | PROJEKT EX",
+     "meta": "Сайты для бизнеса в Дюссельдорфе и NRW: PROJEKT EX из Ратингена делает сайты, интернет-магазины и ИИ-решения. Первая консультация бесплатно.",
+     "h1": "Создание сайтов в Дюссельдорфе и NRW",
+     "h2": [
+      "Веб-студия рядом с Дюссельдорфом",
+      "Для компаний в Дюссельдорфе, Ратингене и Рурской области",
+      "Сайт для немецкого рынка"
+     ],
+     "keyword_haupt": {
+      "kw": "создание сайтов дюссельдорф",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "веб дизайн германия",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "веб студия в германии",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "webdesign düsseldorf",
+       "quelle": "AC-DE (deutscher Begriff)"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/ru/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "Контакты: обсудить проект | PROJEKT EX",
+     "meta": "Обсудите проект с PROJEKT EX: форма или kontakt@projektex.de. На связи пн–вс, 24 часа. Консультация на вашем языке. Первая консультация бесплатно.",
+     "h1": "Начните свой проект",
+     "h2": [
+      "Как мы работаем",
+      "Консультация на вашем языке",
+      "На связи пн–вс, 24 часа"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex контакты",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "заказать сайт",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/ru/ai-phone-assistant",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "ai-phone-assistant",
+     "title": "Голосовой ИИ-ассистент для звонков | PROJEKT EX",
+     "meta": "ИИ-ассистент принимает звонки, отвечает на вопросы и переводит на ваш рабочий телефон. Настройка и поддержка — PROJEKT EX из Ратингена.",
+     "h1": "Голосовой ИИ-ассистент: ни одного пропущенного звонка",
+     "h2": [
+      "Как работает ИИ-ассистент для звонков",
+      "Перевод звонка на ваш телефон",
+      "Кому это подходит"
+     ],
+     "keyword_haupt": {
+      "kw": "голосовой ассистент для бизнеса",
+      "quelle": "Seed, AC-M 'голосовой помощник для бизнеса'"
+     },
+     "keywords_neben": [
+      {
+       "kw": "голосовой помощник для бизнеса",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "ии ассистент для звонков",
+       "quelle": "Seed, AC-DE"
+      },
+      {
+       "kw": "голосовой бот",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "голосовые помощники в германии",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/ru/ai-agency",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "ai-agency",
+     "title": "ИИ-агентство для бизнеса в Германии | PROJEKT EX",
+     "meta": "PROJEKT EX внедряет ИИ в ваш бизнес: чат-боты, ИИ-ассистент для звонков, автоматизация и дашборды. Из Ратингена для компаний в Дюссельдорфе и NRW.",
+     "h1": "ИИ-агентство для малого и среднего бизнеса",
+     "h2": [
+      "Что ИИ может взять на себя",
+      "Чат-боты, голосовые ассистенты и автоматизация",
+      "Внедрение ИИ шаг за шагом"
+     ],
+     "keyword_haupt": {
+      "kw": "ии агентство",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "агентство ии автоматизации",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ии ассистент для бизнеса",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "внедрение ии в бизнес",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "ai агентство",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/ru/ai-chatbots",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "ai-chatbots",
+     "title": "Чат-бот для бизнеса и сайта с ИИ | PROJEKT EX",
+     "meta": "ИИ-чат-бот для сайта и поддержки клиентов: отвечает на вопросы круглосуточно и берёт на себя рутину. Настройка и поддержка — PROJEKT EX.",
+     "h1": "ИИ-чат-боты и автоматизация для бизнеса",
+     "h2": [
+      "Что делает ИИ-чат-бот в поддержке клиентов",
+      "Автоматизируйте рутину",
+      "Вопросы о чат-ботах и ИИ-агентах"
+     ],
+     "keyword_haupt": {
+      "kw": "чат бот для бизнеса",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "чат-бот для сайта",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai чат бот для сайта",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ии ассистент для бизнеса",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/ru/apps",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "apps",
+     "title": "Разработка мобильных приложений | PROJEKT EX",
+     "meta": "Разработка мобильных и веб-приложений для бизнеса: дизайн, прототип и запуск. PROJEKT EX создаёт понятные приложения, рядом с Дюссельдорфом.",
+     "h1": "Приложения, понятные с первого касания",
+     "h2": [
+      "Как может выглядеть ваше приложение",
+      "Сначала проверить, потом развивать",
+      "Вопросы о разработке приложений"
+     ],
+     "keyword_haupt": {
+      "kw": "разработка приложений",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "разработка мобильных приложений",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "разработка приложений для мобильных устройств",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "разработка веб приложений",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "заказать приложение",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/ru/website-cost",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "website-cost",
+     "title": "Сколько стоит сайт в Германии в 2026? | PROJEKT EX",
+     "meta": "Сколько стоит сайт? От чего зависит цена: дизайн, число страниц, функции, хостинг и поддержка. Плюс цена PROJEKT EX, нетто, без НДС.",
+     "h1": "Сколько стоит сайт?",
+     "h2": [
+      "От чего зависит цена сайта",
+      "Разовые и ежемесячные расходы",
+      "Сколько стоит сайт в PROJEKT EX"
+     ],
+     "keyword_haupt": {
+      "kw": "сколько стоит сайт",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "создание сайта цена",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "сколько стоит сайт визитка",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "сколько стоит сайт в месяц",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "цена сайта в германии",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/ru/references",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "references",
+     "title": "Портфолио: примеры сайтов по отраслям | PROJEKT EX",
+     "meta": "Примеры сайтов PROJEKT EX по отраслям: ремесло, гастрономия, парикмахерские, недвижимость и другие. Так может выглядеть сайт вашей компании.",
+     "h1": "Портфолио по отраслям",
+     "h2": [
+      "Лучшие работы",
+      "Ремесло и строительство",
+      "Гастрономия",
+      "Торговля"
+     ],
+     "keyword_haupt": {
+      "kw": "примеры сайтов",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "портфолио веб студии",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/ru/lead-generation",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "lead-generation",
+     "title": "Лидогенерация для бизнеса: базы компаний | PROJEKT EX",
+     "meta": "Лидогенерация для B2B: готовые списки компаний и сигналы по отзывам для ваших продаж. Только для компаний, цены нетто, без НДС (MwSt.).",
+     "h1": "Лидогенерация для бизнеса",
+     "h2": [
+      "Что вы получаете",
+      "Списки компаний",
+      "Сигналы по отзывам"
+     ],
+     "keyword_haupt": {
+      "kw": "лидогенерация",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "лидогенерация это",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "b2b лидогенерация",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "база компаний германии",
+       "quelle": "Ableitung"
+      }
+     ]
+    }
+   }
+  },
+  "ar": {
+   "sprache": "Arabisch (Hocharabisch/MSA, RTL)",
+   "html_lang": "ar",
+   "dir": "rtl",
+   "og_locale": "ar_AR",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/ar/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "تصميم مواقع وحلول ذكاء اصطناعي في ألمانيا | PROJEKT EX",
+     "meta": "PROJEKT EX قرب دوسلدورف: تصميم مواقع وتطبيقات وشات بوت ومساعد هاتفي بالذكاء الاصطناعي. استشارة بلغتك. استشارة أولى مجانية.",
+     "h1": "مواقع إلكترونية وذكاء اصطناعي للشركات في ألمانيا",
+     "h2": [
+      "تصميم مواقع إلكترونية احترافية",
+      "شات بوت ومساعد هاتفي بالذكاء الاصطناعي",
+      "تطوير تطبيقات الجوال",
+      "استشارة بلغتك"
+     ],
+     "keyword_haupt": {
+      "kw": "تصميم مواقع في ألمانيا",
+      "quelle": "AC-DE 'شركة تصميم مواقع في المانيا', SERP"
+     },
+     "keywords_neben": [
+      {
+       "kw": "شركة تصميم مواقع",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "تصميم مواقع الكترونية",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "تطوير تطبيقات الجوال",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "شات بوت ذكاء اصطناعي",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/ar/websites",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "websites",
+     "title": "تصميم مواقع إلكترونية للشركات | PROJEKT EX",
+     "meta": "تصميم مواقع إلكترونية للشركات في ألمانيا: تصميم خاص، متاجر إلكترونية ومواقع متعددة اللغات بالألمانية والعربية، مع الدومين والاستضافة والدعم.",
+     "h1": "تصميم مواقع إلكترونية لا تُنسى",
+     "h2": [
+      "تصميم خاص بدل القوالب الجاهزة",
+      "متجر إلكتروني لشركتك",
+      "موقع بالألمانية لعملائك في ألمانيا",
+      "الدومين والاستضافة والدعم"
+     ],
+     "keyword_haupt": {
+      "kw": "تصميم مواقع الكترونية",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "شركة تصميم مواقع في المانيا",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "تصميم موقع شركة",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "برمجة مواقع",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "تصميم مواقع الويب",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/ar/prices",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "prices",
+     "title": "الأسعار: مواقع وتطبيقات وذكاء اصطناعي | PROJEKT EX",
+     "meta": "كل أسعار PROJEKT EX في صفحة واحدة: مواقع إلكترونية، SEO، تطبيقات، وكلاء ذكاء اصطناعي وتسويق. للشركات فقط، الأسعار صافية دون ضريبة القيمة المضافة.",
+     "h1": "كل الأسعار في صفحة واحدة",
+     "h2": [
+      "المواقع الإلكترونية",
+      "التطبيقات والأنظمة",
+      "وكلاء الذكاء الاصطناعي",
+      "خدمات لمرة واحدة وخدمات شهرية"
+     ],
+     "keyword_haupt": {
+      "kw": "سعر تصميم موقع الكتروني",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "تكلفة تصميم موقع الكتروني",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "اسعار تصميم المواقع",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/ar/web-design-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "web-design-duesseldorf",
+     "title": "تصميم مواقع في دوسلدورف وولاية NRW | PROJEKT EX",
+     "meta": "تصميم مواقع للشركات في دوسلدورف وشمال الراين وستفاليا: PROJEKT EX من راتينغن يصمم مواقع ومتاجر إلكترونية وحلول ذكاء اصطناعي. استشارة أولى مجانية.",
+     "h1": "تصميم مواقع إلكترونية في دوسلدورف وNRW",
+     "h2": [
+      "شركة تصميم مواقع قرب دوسلدورف",
+      "للشركات في دوسلدورف وراتينغن ومنطقة الرور",
+      "موقع يناسب السوق الألماني"
+     ],
+     "keyword_haupt": {
+      "kw": "تصميم مواقع دوسلدورف",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "شركة تصميم مواقع في المانيا",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "دوسلدورف المانيا",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "webdesign düsseldorf",
+       "quelle": "AC-DE (deutscher Begriff)"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/ar/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "اتصل بنا: اطلب مشروعك | PROJEKT EX",
+     "meta": "اطلب مشروعك من PROJEKT EX: النموذج أو kontakt@projektex.de. متاحون طوال أيام الأسبوع، 24 ساعة. استشارة بلغتك. استشارة أولى مجانية.",
+     "h1": "ابدأ مشروعك",
+     "h2": [
+      "كيف نعمل",
+      "استشارة بلغتك",
+      "متاحون 7 أيام في الأسبوع، 24 ساعة"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex اتصل بنا",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "طلب عرض سعر موقع",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/ar/ai-phone-assistant",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "ai-phone-assistant",
+     "title": "مساعد هاتفي بالذكاء الاصطناعي للشركات | PROJEKT EX",
+     "meta": "مساعد هاتفي بالذكاء الاصطناعي يرد على المكالمات ويجيب عن الأسئلة ويحوّل المكالمة إلى هاتف شركتك. الإعداد والدعم من PROJEKT EX في راتينغن.",
+     "h1": "مساعد هاتفي ذكي: لا مكالمة فائتة بعد اليوم",
+     "h2": [
+      "كيف يعمل المساعد الهاتفي الذكي",
+      "تحويل المكالمات إلى هاتفك",
+      "لأي الشركات يناسب"
+     ],
+     "keyword_haupt": {
+      "kw": "رد آلي على المكالمات",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "رد آلي للمكالمات",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "مساعد صوتي ذكي",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "الرد على المكالمات تلقائيا",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/ar/ai-agency",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "ai-agency",
+     "title": "وكالة ذكاء اصطناعي للشركات في ألمانيا | PROJEKT EX",
+     "meta": "PROJEKT EX يطبق الذكاء الاصطناعي في شركتك: شات بوت، مساعد هاتفي ذكي، أتمتة ولوحات بيانات. من راتينغن للشركات في دوسلدورف وNRW.",
+     "h1": "وكالة ذكاء اصطناعي للشركات الصغيرة والمتوسطة",
+     "h2": [
+      "ما الذي يمكن أن يتولاه الذكاء الاصطناعي",
+      "شات بوت ومساعد صوتي وأتمتة",
+      "تطبيق الذكاء الاصطناعي خطوة بخطوة"
+     ],
+     "keyword_haupt": {
+      "kw": "وكالة ذكاء اصطناعي",
+      "quelle": "Seed (AC leer) → Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "حلول الذكاء الاصطناعي للشركات",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "شات بوت ذكاء اصطناعي",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "أتمتة الأعمال",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/ar/ai-chatbots",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "ai-chatbots",
+     "title": "شات بوت ذكاء اصطناعي للشركات | PROJEKT EX",
+     "meta": "شات بوت بالذكاء الاصطناعي لموقعك وخدمة العملاء: يجيب عن الأسئلة ليلاً ونهاراً ويتولى المهام المتكررة. الإعداد والدعم من PROJEKT EX.",
+     "h1": "شات بوت وأتمتة بالذكاء الاصطناعي للشركات",
+     "h2": [
+      "ماذا يفعل الشات بوت لخدمة عملائك",
+      "أتمتة المهام التي تستهلك الوقت",
+      "أسئلة حول الشات بوت ووكلاء الذكاء الاصطناعي"
+     ],
+     "keyword_haupt": {
+      "kw": "شات بوت ذكاء اصطناعي",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "شات بوت عربي",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "شات بوت للمواقع",
+       "quelle": "Seed"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/ar/apps",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "apps",
+     "title": "تطوير تطبيقات الجوال للشركات | PROJEKT EX",
+     "meta": "تطوير تطبيقات الجوال وتطبيقات الويب للشركات: التصميم والنموذج الأولي والإطلاق. PROJEKT EX يصمم تطبيقات سهلة الاستخدام، قرب دوسلدورف.",
+     "h1": "تطبيقات تفهمها من أول لمسة",
+     "h2": [
+      "كيف يمكن أن يبدو تطبيقك",
+      "نثبت الفكرة أولاً ثم نطورها",
+      "أسئلة حول تطوير التطبيقات"
+     ],
+     "keyword_haupt": {
+      "kw": "تطوير تطبيقات الجوال",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "برمجة تطبيقات الجوال",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "تطوير تطبيقات الويب",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "برمجة تطبيقات الهواتف الذكية",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/ar/website-cost",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "website-cost",
+     "title": "كم تكلفة تصميم موقع إلكتروني؟ | PROJEKT EX",
+     "meta": "كم تكلفة تصميم موقع إلكتروني؟ ما يحدد السعر: التصميم وعدد الصفحات والوظائف والاستضافة والدعم، مع سعر PROJEKT EX دون ضريبة القيمة المضافة.",
+     "h1": "كم تكلفة تصميم موقع إلكتروني؟",
+     "h2": [
+      "ما الذي يحدد سعر الموقع",
+      "تكاليف لمرة واحدة وتكاليف شهرية",
+      "كم تدفع لدى PROJEKT EX"
+     ],
+     "keyword_haupt": {
+      "kw": "تكلفة تصميم موقع الكتروني",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "سعر تصميم موقع الكتروني",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "سعر تصميم موقع ووردبريس",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/ar/references",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "references",
+     "title": "أعمالنا: نماذج مواقع حسب المجال | PROJEKT EX",
+     "meta": "نماذج مواقع من PROJEKT EX حسب المجال: الحرف، المطاعم، صالونات الحلاقة، العقارات وغيرها. هكذا يمكن أن يبدو موقع شركتك.",
+     "h1": "أعمالنا حسب المجال",
+     "h2": [
+      "أبرز الأعمال",
+      "الحرف والبناء",
+      "المطاعم والمقاهي",
+      "التجارة"
+     ],
+     "keyword_haupt": {
+      "kw": "نماذج مواقع شركات",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "أمثلة مواقع إلكترونية",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/ar/lead-generation",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "lead-generation",
+     "title": "توليد العملاء المحتملين للشركات | PROJEKT EX",
+     "meta": "توليد العملاء المحتملين B2B: قوائم شركات جاهزة وإشارات من تقييمات العملاء لفريق المبيعات. للشركات فقط، الأسعار دون ضريبة القيمة المضافة.",
+     "h1": "توليد العملاء المحتملين للشركات",
+     "h2": [
+      "ماذا تحصل",
+      "قوائم الشركات",
+      "إشارات التقييمات"
+     ],
+     "keyword_haupt": {
+      "kw": "توليد العملاء المحتملين",
+      "quelle": "Seed (AC leer) → Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "lead generation",
+       "quelle": "Ableitung"
+      }
+     ]
+    }
+   }
+  },
+  "uk": {
+   "sprache": "Ukrainisch (uk = Ukrainisch, nicht United Kingdom)",
+   "html_lang": "uk",
+   "dir": "ltr",
+   "og_locale": "uk_UA",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/uk/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "Створення сайтів і ШІ для бізнесу в Німеччині | PROJEKT EX",
+     "meta": "PROJEKT EX поруч із Дюссельдорфом: сайти, додатки, ШІ-чат-боти та ШІ-асистенти для дзвінків. Консультація вашою мовою. Перша консультація безкоштовна.",
+     "h1": "Сайти та ШІ для бізнесу в Німеччині",
+     "h2": [
+      "Розробка сайтів під ключ",
+      "ШІ-чат-боти та голосовий ШІ-асистент",
+      "Розробка мобільних додатків",
+      "Консультація вашою мовою"
+     ],
+     "keyword_haupt": {
+      "kw": "створення сайтів у німеччині",
+      "quelle": "Ableitung (Wettbewerber-Muster aus ru-SERP)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "розробка сайтів під ключ",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "веб студія",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "бізнес в німеччині для українців",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "чат бот для сайту",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai агенція",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/uk/websites",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "websites",
+     "title": "Розробка сайтів під ключ у Німеччині | PROJEKT EX",
+     "meta": "Розробка сайтів під ключ для бізнесу в Німеччині: індивідуальний дизайн, інтернет-магазини, сайти німецькою та українською. Домен, хостинг і підтримка.",
+     "h1": "Сайти, які запам'ятовуються",
+     "h2": [
+      "Індивідуальний дизайн замість шаблону",
+      "Інтернет-магазин під ключ",
+      "Сайт німецькою для клієнтів у Німеччині",
+      "Домен, хостинг і підтримка"
+     ],
+     "keyword_haupt": {
+      "kw": "розробка сайтів під ключ",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "сайт під ключ",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "створення сайтів",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "сайт під ключ замовити",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "веб студія",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/uk/prices",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "prices",
+     "title": "Ціни: сайти, додатки та ШІ | PROJEKT EX",
+     "meta": "Усі ціни PROJEKT EX на одній сторінці: сайти, SEO, додатки, ШІ-агенти та маркетинг. Лише для компаній, ціни нетто, без ПДВ (MwSt.).",
+     "h1": "Усі ціни на одній сторінці",
+     "h2": [
+      "Сайти",
+      "Додатки та системи",
+      "ШІ-агенти",
+      "Разові та щомісячні послуги"
+     ],
+     "keyword_haupt": {
+      "kw": "створення сайту ціна",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "розробка сайту під ключ ціна",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "створення веб сайту ціна",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/uk/web-design-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "web-design-duesseldorf",
+     "title": "Створення сайтів у Дюссельдорфі та NRW | PROJEKT EX",
+     "meta": "Сайти для бізнесу в Дюссельдорфі та NRW: PROJEKT EX із Ратінгена створює сайти, інтернет-магазини та ШІ-рішення. Перша консультація безкоштовна.",
+     "h1": "Створення сайтів у Дюссельдорфі та NRW",
+     "h2": [
+      "Веб-студія поруч із Дюссельдорфом",
+      "Для компаній у Дюссельдорфі, Ратінгені та Рурі",
+      "Сайт для німецького ринку"
+     ],
+     "keyword_haupt": {
+      "kw": "створення сайтів дюссельдорф",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "веб студія німеччина",
+       "quelle": "Seed"
+      },
+      {
+       "kw": "бізнес в німеччині",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "webdesign düsseldorf",
+       "quelle": "AC-DE (deutscher Begriff)"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/uk/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "Контакти: обговорити проєкт | PROJEKT EX",
+     "meta": "Обговоріть проєкт із PROJEKT EX: форма або kontakt@projektex.de. На зв'язку пн–нд, 24 години. Консультація вашою мовою. Перша консультація безкоштовна.",
+     "h1": "Почніть свій проєкт",
+     "h2": [
+      "Як ми працюємо",
+      "Консультація вашою мовою",
+      "На зв'язку пн–нд, 24 години"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex контакти",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "замовити сайт",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/uk/ai-phone-assistant",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "ai-phone-assistant",
+     "title": "Голосовий ШІ-асистент для дзвінків | PROJEKT EX",
+     "meta": "ШІ-асистент приймає дзвінки, відповідає на питання та переводить на ваш робочий телефон. Налаштування та підтримка — PROJEKT EX із Ратінгена.",
+     "h1": "Голосовий ШІ-асистент: жодного пропущеного дзвінка",
+     "h2": [
+      "Як працює ШІ-асистент для дзвінків",
+      "Переадресація на ваш телефон",
+      "Кому це підходить"
+     ],
+     "keyword_haupt": {
+      "kw": "голосовий асистент для бізнесу",
+      "quelle": "Seed"
+     },
+     "keywords_neben": [
+      {
+       "kw": "голосовий бот",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "голосовий ai",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai асистент телефон",
+       "quelle": "Seed"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/uk/ai-agency",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "ai-agency",
+     "title": "ШІ-агенція для бізнесу в Німеччині | PROJEKT EX",
+     "meta": "PROJEKT EX впроваджує ШІ у ваш бізнес: чат-боти, ШІ-асистент для дзвінків, автоматизація та дашборди. З Ратінгена для компаній у Дюссельдорфі та NRW.",
+     "h1": "ШІ-агенція для малого й середнього бізнесу",
+     "h2": [
+      "Що ШІ може взяти на себе",
+      "Чат-боти, голосові асистенти та автоматизація",
+      "Впровадження ШІ крок за кроком"
+     ],
+     "keyword_haupt": {
+      "kw": "ai агенція",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai агентство",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai агенти",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "ші для бізнесу",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "впровадження ші",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/uk/ai-chatbots",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "ai-chatbots",
+     "title": "Чат-бот для бізнесу та сайту зі ШІ | PROJEKT EX",
+     "meta": "ШІ-чат-бот для сайту та підтримки клієнтів: відповідає на питання цілодобово й бере на себе рутину. Налаштування та підтримка — PROJEKT EX.",
+     "h1": "ШІ-чат-боти та автоматизація для бізнесу",
+     "h2": [
+      "Що робить ШІ-чат-бот у підтримці клієнтів",
+      "Автоматизуйте рутину",
+      "Питання про чат-боти та ШІ-агентів"
+     ],
+     "keyword_haupt": {
+      "kw": "чат бот для бізнесу",
+      "quelle": "Seed (AC leer)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "чат бот для сайту",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "голосовий чат бот",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai чат бот",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/uk/apps",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "apps",
+     "title": "Розробка мобільних додатків | PROJEKT EX",
+     "meta": "Розробка мобільних і веб-додатків для бізнесу: дизайн, прототип і запуск. PROJEKT EX створює зрозумілі додатки, поруч із Дюссельдорфом.",
+     "h1": "Додатки, зрозумілі з першого дотику",
+     "h2": [
+      "Як може виглядати ваш додаток",
+      "Спершу перевірити, потім розвивати",
+      "Питання про розробку додатків"
+     ],
+     "keyword_haupt": {
+      "kw": "розробка мобільних додатків",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "розробка додатків",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "розробка веб додатків",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "розробка мобільних додатків під ключ",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/uk/website-cost",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "website-cost",
+     "title": "Скільки коштує сайт у Німеччині у 2026? | PROJEKT EX",
+     "meta": "Скільки коштує сайт? Від чого залежить ціна: дизайн, кількість сторінок, функції, хостинг і підтримка. Плюс ціна PROJEKT EX, нетто, без ПДВ.",
+     "h1": "Скільки коштує сайт?",
+     "h2": [
+      "Від чого залежить ціна сайту",
+      "Разові та щомісячні витрати",
+      "Скільки коштує сайт у PROJEKT EX"
+     ],
+     "keyword_haupt": {
+      "kw": "скільки коштує сайт",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "скільки коштує сайт під ключ",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "скільки коштує сайт візитка",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "створення сайту ціна",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/uk/references",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "references",
+     "title": "Портфоліо: приклади сайтів за галузями | PROJEKT EX",
+     "meta": "Приклади сайтів PROJEKT EX за галузями: ремесло, гастрономія, перукарні, нерухомість та інші. Так може виглядати сайт вашої компанії.",
+     "h1": "Портфоліо за галузями",
+     "h2": [
+      "Найкращі роботи",
+      "Ремесло та будівництво",
+      "Гастрономія",
+      "Торгівля"
+     ],
+     "keyword_haupt": {
+      "kw": "приклади сайтів",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "портфоліо веб студії",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/uk/lead-generation",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "lead-generation",
+     "title": "Лідогенерація для бізнесу: бази компаній | PROJEKT EX",
+     "meta": "Лідогенерація для B2B: готові списки компаній і сигнали з відгуків для ваших продажів. Лише для компаній, ціни нетто, без ПДВ (MwSt.).",
+     "h1": "Лідогенерація для бізнесу",
+     "h2": [
+      "Що ви отримуєте",
+      "Списки компаній",
+      "Сигнали з відгуків"
+     ],
+     "keyword_haupt": {
+      "kw": "лідогенерація",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "лідогенерація це",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "b2b лідогенерація",
+       "quelle": "Ableitung"
+      }
+     ]
+    }
+   }
+  },
+  "zh": {
+   "sprache": "Chinesisch (vereinfacht)",
+   "html_lang": "zh-Hans",
+   "dir": "ltr",
+   "og_locale": "zh_CN",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/zh/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "德国网站建设与AI解决方案 | PROJEKT EX",
+     "meta": "PROJEKT EX位于杜塞尔多夫附近，为在德企业提供网站建设、App开发、AI客服与AI电话机器人。可用您的语言咨询，首次咨询免费。",
+     "h1": "为在德企业打造网站与AI",
+     "h2": [
+      "企业官网建设",
+      "AI客服与AI电话机器人",
+      "App开发",
+      "用您的语言咨询"
+     ],
+     "keyword_haupt": {
+      "kw": "德国网站建设",
+      "quelle": "SERP (66eu.de, bin-design.net)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "网站建设公司",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "企业官网设计",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai客服系统",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai智能体开发",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "德国华人",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/zh/websites",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "websites",
+     "title": "企业官网建设与网站设计 | PROJEKT EX",
+     "meta": "为在德企业定制网站：企业官网、网上商城、中德双语网站，并提供域名、托管和维护服务。PROJEKT EX位于杜塞尔多夫附近，首次咨询免费。",
+     "h1": "让人记住的企业网站",
+     "h2": [
+      "定制设计，而非模板",
+      "网上商城",
+      "面向德国客户的德语网站",
+      "域名、托管与维护"
+     ],
+     "keyword_haupt": {
+      "kw": "网站建设",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "企业官网",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "网站设计公司",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "网站制作服务",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "中德双语网站",
+       "quelle": "SERP"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/zh/prices",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "prices",
+     "title": "价格一览：网站、App与AI | PROJEKT EX",
+     "meta": "PROJEKT EX全部价格一页看清：网站、SEO、App、AI智能体和营销。仅面向企业，均为未税价（另加德国增值税）。",
+     "h1": "全部价格，一目了然",
+     "h2": [
+      "网站",
+      "App与系统",
+      "AI智能体",
+      "一次性服务与月度服务"
+     ],
+     "keyword_haupt": {
+      "kw": "网站制作费用",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "网站制作价格",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "网页制作价格",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "app开发费用",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/zh/web-design-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "web-design-duesseldorf",
+     "title": "杜塞尔多夫网站建设 | PROJEKT EX",
+     "meta": "杜塞尔多夫及北威州企业网站建设：PROJEKT EX总部位于拉廷根，提供网站、网上商城与AI解决方案。首次咨询免费。",
+     "h1": "杜塞尔多夫及北威州网站建设",
+     "h2": [
+      "杜塞尔多夫附近的网站建设公司",
+      "服务杜塞尔多夫、拉廷根及鲁尔区企业",
+      "适合德国市场的网站"
+     ],
+     "keyword_haupt": {
+      "kw": "杜塞尔多夫 网站建设",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "德国网站建设",
+       "quelle": "SERP"
+      },
+      {
+       "kw": "杜塞尔多夫",
+       "quelle": "AC-DE (Community: 领事馆, 华人教会)"
+      },
+      {
+       "kw": "北威州 企业",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/zh/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "联系我们：项目咨询 | PROJEKT EX",
+     "meta": "向PROJEKT EX咨询项目：填写表单或发邮件至 kontakt@projektex.de。周一至周日24小时可联系。可用您的语言咨询，首次咨询免费。",
+     "h1": "开启您的项目",
+     "h2": [
+      "合作流程",
+      "用您的语言咨询",
+      "周一至周日，24小时可联系"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex 联系",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "网站建设 咨询",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/zh/ai-phone-assistant",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "ai-phone-assistant",
+     "title": "AI电话机器人：智能接听来电 | PROJEKT EX",
+     "meta": "AI电话助手全天接听来电、回答客户问题，必要时转接到您的公司电话，不再错过商机。由拉廷根的PROJEKT EX部署和维护。",
+     "h1": "AI电话助手：不再错过来电",
+     "h2": [
+      "AI电话助手如何工作",
+      "转接到您的电话",
+      "适合哪些企业"
+     ],
+     "keyword_haupt": {
+      "kw": "ai电话机器人",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai电话客服",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai语音客服",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai智能电话机器人",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/zh/ai-agency",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "ai-agency",
+     "title": "企业AI智能体与自动化 | PROJEKT EX",
+     "meta": "PROJEKT EX帮助企业落地AI：AI客服、AI电话机器人、流程自动化和数据看板。总部位于拉廷根，服务杜塞尔多夫及北威州企业。",
+     "h1": "面向中小企业的AI解决方案",
+     "h2": [
+      "AI能为您的企业做什么",
+      "AI客服、语音机器人与自动化",
+      "分步骤落地AI"
+     ],
+     "keyword_haupt": {
+      "kw": "ai智能体开发",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai智能体",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "企业ai应用",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "ai代理",
+       "quelle": "AC-DE, AC-M – mehrdeutig (auch 'Proxy'), nur im Text"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/zh/ai-chatbots",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "ai-chatbots",
+     "title": "AI客服机器人与聊天机器人 | PROJEKT EX",
+     "meta": "为网站和客服打造AI聊天机器人：全天候回答客户问题，自动处理重复工作。由PROJEKT EX部署和维护。",
+     "h1": "企业AI聊天机器人与自动化",
+     "h2": [
+      "AI客服机器人能做什么",
+      "自动化耗时的工作",
+      "聊天机器人与AI智能体常见问题"
+     ],
+     "keyword_haupt": {
+      "kw": "ai客服系统",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai客服机器人",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai聊天机器人",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "智能客服系统",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/zh/apps",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "apps",
+     "title": "企业App开发 | PROJEKT EX",
+     "meta": "为企业开发手机App与Web应用：从设计、原型到上线。PROJEKT EX打造易用的App，位于杜塞尔多夫附近。",
+     "h1": "一上手就懂的App",
+     "h2": [
+      "您的App可以是这样",
+      "先验证，再扩展",
+      "App开发常见问题"
+     ],
+     "keyword_haupt": {
+      "kw": "app开发",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "app开发费用",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "app开发公司",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/zh/website-cost",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "website-cost",
+     "title": "做一个网站要多少钱？| PROJEKT EX",
+     "meta": "做网站要多少钱？价格主要取决于设计、页数、功能、托管与维护。本文说明各项费用，并附PROJEKT EX的未税价格。",
+     "h1": "做一个网站需要多少钱？",
+     "h2": [
+      "网站价格由什么决定",
+      "一次性费用与每月费用",
+      "在PROJEKT EX需要多少钱"
+     ],
+     "keyword_haupt": {
+      "kw": "做网站多少钱",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "做一个网站需要多少钱",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "网站设计费用",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "做一个官网多少钱",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/zh/references",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "references",
+     "title": "案例：各行业网站作品 | PROJEKT EX",
+     "meta": "按行业浏览PROJEKT EX网站案例：手工业、餐饮、美发、房地产等。看看您的企业网站可以是什么样子。",
+     "h1": "各行业案例",
+     "h2": [
+      "精选案例",
+      "手工业与建筑",
+      "餐饮",
+      "零售"
+     ],
+     "keyword_haupt": {
+      "kw": "网站设计案例",
+      "quelle": "AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "企业官网设计",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/zh/lead-generation",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "lead-generation",
+     "title": "B2B获客：企业名单 | PROJEKT EX",
+     "meta": "B2B获客：为销售团队提供现成的德国企业名单和客户评价信号，帮助您更快找到潜在客户。仅面向企业，均为未税价。",
+     "h1": "企业获客服务",
+     "h2": [
+      "您将获得",
+      "企业名单",
+      "评价信号"
+     ],
+     "keyword_haupt": {
+      "kw": "获客",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "获客系统",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "b2b获客",
+       "quelle": "Ableitung"
+      }
+     ]
+    }
+   }
+  },
+  "ja": {
+   "sprache": "Japanisch",
+   "html_lang": "ja",
+   "dir": "ltr",
+   "og_locale": "ja_JP",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/ja/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "ドイツでホームページ制作・AI導入 | PROJEKT EX",
+     "meta": "デュッセルドルフ近郊のPROJEKT EXが、ホームページ制作、アプリ開発、AIチャットボット、AI電話応対を提供します。お客様の言語でご相談ください。初回相談は無料です。",
+     "h1": "ドイツの企業に、ウェブサイトとAIを。",
+     "h2": [
+      "ドイツでのホームページ制作",
+      "AIチャットボットとAI電話応対",
+      "アプリ開発",
+      "お客様の言語でご相談"
+     ],
+     "keyword_haupt": {
+      "kw": "ドイツ ホームページ制作",
+      "quelle": "SERP (Himpotan, Newsdigest)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ホームページ制作会社",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ドイツ 日系企業",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai 導入 支援",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai チャットボット 導入",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/ja/websites",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "websites",
+     "title": "ホームページ制作・Webサイト制作 | PROJEKT EX",
+     "meta": "ドイツの企業向けホームページ制作：オリジナルデザイン、ネットショップ、日独多言語サイト。ドメイン、サーバー、保守までお任せください。",
+     "h1": "印象に残るホームページを制作します",
+     "h2": [
+      "テンプレートではなくオリジナルデザイン",
+      "ネットショップ制作",
+      "ドイツ市場向けのドイツ語サイト",
+      "ドメイン・サーバー・保守"
+     ],
+     "keyword_haupt": {
+      "kw": "ホームページ制作",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "webサイト制作",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ホームページ制作会社",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ホームページ制作 ドイツ",
+       "quelle": "Seed, SERP"
+      },
+      {
+       "kw": "多言語サイト制作",
+       "quelle": "Ableitung, SERP"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/ja/prices",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "prices",
+     "title": "料金一覧：ホームページ・アプリ・AI | PROJEKT EX",
+     "meta": "PROJEKT EXの料金一覧：ホームページ、SEO、アプリ、AIエージェント、マーケティング。法人向け、価格は税抜（ドイツ付加価値税別）です。",
+     "h1": "料金一覧",
+     "h2": [
+      "ホームページ",
+      "アプリ・システム",
+      "AIエージェント",
+      "単発サービスと月額サービス"
+     ],
+     "keyword_haupt": {
+      "kw": "ホームページ 作成 料金 表",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ホームページ 作成 料金",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "アプリ開発 費用",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai電話代行 料金",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/ja/web-design-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "web-design-duesseldorf",
+     "title": "デュッセルドルフでホームページ制作 | PROJEKT EX",
+     "meta": "デュッセルドルフとNRW州の企業向けホームページ制作。ラーティンゲンのPROJEKT EXが、ウェブサイト、ネットショップ、AIソリューションを提供します。",
+     "h1": "デュッセルドルフ・NRW州のホームページ制作",
+     "h2": [
+      "デュッセルドルフ近郊のウェブ制作会社",
+      "デュッセルドルフ、ラーティンゲン、ルール地方の企業へ",
+      "ドイツ市場に合ったウェブサイト"
+     ],
+     "keyword_haupt": {
+      "kw": "デュッセルドルフ ホームページ制作",
+      "quelle": "Ableitung, SERP"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ドイツ ホームページ制作",
+       "quelle": "SERP"
+      },
+      {
+       "kw": "デュッセルドルフ 日本人",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "ドイツ 起業 サポート",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/ja/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "お問い合わせ・ご相談 | PROJEKT EX",
+     "meta": "プロジェクトのご相談はフォーム、またはkontakt@projektex.deまで。年中無休・24時間受付。お客様の言語でご相談いただけます。初回相談は無料です。",
+     "h1": "プロジェクトのご相談",
+     "h2": [
+      "ご依頼の流れ",
+      "お客様の言語でご相談",
+      "年中無休・24時間受付"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex お問い合わせ",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ホームページ制作 見積もり",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/ja/ai-phone-assistant",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "ai-phone-assistant",
+     "title": "AI電話応対サービス（企業向け）| PROJEKT EX",
+     "meta": "AI電話応対が着信に応答し、質問に答え、必要に応じて会社の電話へ転送します。設定から運用までPROJEKT EXが対応します。",
+     "h1": "AI電話応対で、取りこぼしゼロへ",
+     "h2": [
+      "AI電話応対の仕組み",
+      "会社の電話への転送",
+      "導入に向いている企業"
+     ],
+     "keyword_haupt": {
+      "kw": "ai電話応対",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai電話応対サービス",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai電話代行",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "電話 ai自動応答",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/ja/ai-agency",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "ai-agency",
+     "title": "AI導入支援・AIエージェント開発 | PROJEKT EX",
+     "meta": "PROJEKT EXが企業のAI導入を支援します：AIチャットボット、AI電話応対、業務自動化、ダッシュボード。デュッセルドルフ・NRW州の企業向け。",
+     "h1": "中小企業のAI導入を支援します",
+     "h2": [
+      "AIに任せられる業務",
+      "チャットボット、AI電話応対、自動化",
+      "段階的なAI導入"
+     ],
+     "keyword_haupt": {
+      "kw": "ai 導入 支援",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "aiエージェント 開発会社",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai 導入 支援 企業",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "業務自動化",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/ja/ai-chatbots",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "ai-chatbots",
+     "title": "AIチャットボット導入・業務自動化 | PROJEKT EX",
+     "meta": "ウェブサイトや顧客対応にAIチャットボットを。質問に24時間回答し、定型業務を自動化します。導入から運用までPROJEKT EXが対応します。",
+     "h1": "企業向けAIチャットボットと業務自動化",
+     "h2": [
+      "AIチャットボットでできること",
+      "時間のかかる業務を自動化",
+      "チャットボット・AIエージェントのよくある質問"
+     ],
+     "keyword_haupt": {
+      "kw": "ai チャットボット 導入",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai チャットボット 導入事例",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "チャットボット 導入効果",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "aiエージェント システム開発",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/ja/apps",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "apps",
+     "title": "アプリ開発・アプリ制作 | PROJEKT EX",
+     "meta": "企業向けのスマホアプリ・Webアプリ開発。デザインから試作、リリースまで、使いやすいアプリをPROJEKT EXが制作します。",
+     "h1": "直感的に使えるアプリを",
+     "h2": [
+      "アプリのイメージ例",
+      "まず検証、それから拡張",
+      "アプリ開発のよくある質問"
+     ],
+     "keyword_haupt": {
+      "kw": "アプリ開発",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "アプリ開発 費用",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "アプリ開発会社",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "webアプリ開発",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/ja/website-cost",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "website-cost",
+     "title": "ホームページ制作の費用相場【2026年】| PROJEKT EX",
+     "meta": "ホームページ制作の費用は？デザイン、ページ数、機能、サーバー、保守で決まる料金の考え方と、PROJEKT EXの料金（税抜）をご紹介します。",
+     "h1": "ホームページ制作の費用はいくら？",
+     "h2": [
+      "料金を左右する要素",
+      "初期費用と月額費用",
+      "PROJEKT EXの料金"
+     ],
+     "keyword_haupt": {
+      "kw": "ホームページ制作 相場",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ホームページ 作成 料金相場",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ホームページ制作 費用",
+       "quelle": "Seed"
+      },
+      {
+       "kw": "webサイト制作 相場",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/ja/references",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "references",
+     "title": "制作実績：業種別のウェブサイト例 | PROJEKT EX",
+     "meta": "PROJEKT EXの制作実績を業種別にご紹介：職人・工務、飲食店、美容室、不動産など。御社のウェブサイトづくりの参考にどうぞ。",
+     "h1": "業種別の制作実績",
+     "h2": [
+      "代表的な実績",
+      "職人・工務",
+      "飲食店",
+      "小売"
+     ],
+     "keyword_haupt": {
+      "kw": "ホームページ制作 実績",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "web制作会社 おしゃれ",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/ja/lead-generation",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "lead-generation",
+     "title": "リード獲得支援：企業リスト | PROJEKT EX",
+     "meta": "B2Bのリード獲得を支援します。営業向けの企業リストと口コミのシグナルをご提供。法人向け、価格は税抜です。",
+     "h1": "企業向けリード獲得支援",
+     "h2": [
+      "ご提供内容",
+      "企業リスト",
+      "口コミのシグナル"
+     ],
+     "keyword_haupt": {
+      "kw": "リード獲得",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "リード獲得 マーケティング",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "b2b リード獲得",
+       "quelle": "Ableitung"
+      }
+     ]
+    }
+   }
+  },
+  "ko": {
+   "sprache": "Koreanisch",
+   "html_lang": "ko",
+   "dir": "ltr",
+   "og_locale": "ko_KR",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/ko/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "독일 홈페이지 제작·AI 도입 | PROJEKT EX",
+     "meta": "뒤셀도르프 인근 PROJEKT EX가 홈페이지 제작, 앱 개발, AI 챗봇, AI 전화 응대를 제공합니다. 고객님의 언어로 상담합니다. 첫 상담은 무료입니다.",
+     "h1": "독일 비즈니스를 위한 웹사이트와 AI",
+     "h2": [
+      "독일 홈페이지 제작",
+      "AI 챗봇과 AI 전화 상담원",
+      "앱 개발",
+      "고객님의 언어로 상담"
+     ],
+     "keyword_haupt": {
+      "kw": "독일 홈페이지 제작",
+      "quelle": "SERP (bauwau, Design Haru, CoolHan)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "홈페이지 제작 업체",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "웹사이트 제작",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "기업 ai 도입 컨설팅",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai 콜센터 솔루션",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/ko/websites",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "websites",
+     "title": "홈페이지 제작·웹사이트 제작 | PROJEKT EX",
+     "meta": "독일에서 사업하는 기업을 위한 맞춤 홈페이지 제작: 오리지널 디자인, 쇼핑몰, 독일어·한국어 다국어 사이트. 도메인, 호스팅, 유지관리까지 맡겨 주세요.",
+     "h1": "기억에 남는 홈페이지를 만듭니다",
+     "h2": [
+      "템플릿이 아닌 맞춤 디자인",
+      "쇼핑몰 제작",
+      "독일 고객을 위한 독일어 홈페이지",
+      "도메인·호스팅·유지관리"
+     ],
+     "keyword_haupt": {
+      "kw": "홈페이지 제작",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "웹사이트 제작",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "홈페이지 제작 업체 추천",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "쇼핑몰 홈페이지 제작",
+       "quelle": "AC-DE (aus 'Kosten'-Vorschlag)"
+      },
+      {
+       "kw": "독일 홈페이지 제작",
+       "quelle": "SERP"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/ko/prices",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "prices",
+     "title": "가격 안내: 홈페이지·앱·AI | PROJEKT EX",
+     "meta": "PROJEKT EX의 모든 가격을 한 페이지에서 확인하세요: 홈페이지, SEO, 앱, AI 에이전트, 마케팅. 기업 전용, 가격은 부가세 별도입니다.",
+     "h1": "가격 한눈에 보기",
+     "h2": [
+      "홈페이지",
+      "앱·시스템",
+      "AI 에이전트",
+      "일회성 서비스와 월간 서비스"
+     ],
+     "keyword_haupt": {
+      "kw": "홈페이지 제작 단가표",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "홈페이지 제작 비용",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "앱 개발 비용",
+       "quelle": "Seed"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/ko/web-design-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "web-design-duesseldorf",
+     "title": "뒤셀도르프 홈페이지 제작 | PROJEKT EX",
+     "meta": "뒤셀도르프와 NRW 주 기업을 위한 홈페이지 제작. 라팅겐의 PROJEKT EX가 웹사이트, 쇼핑몰, AI 솔루션을 제공합니다. 첫 상담 무료.",
+     "h1": "뒤셀도르프·NRW 홈페이지 제작",
+     "h2": [
+      "뒤셀도르프 인근 웹 에이전시",
+      "뒤셀도르프, 라팅겐, 루르 지역 기업을 위해",
+      "독일 시장에 맞는 홈페이지"
+     ],
+     "keyword_haupt": {
+      "kw": "뒤셀도르프 홈페이지 제작",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "독일 홈페이지 제작",
+       "quelle": "SERP"
+      },
+      {
+       "kw": "뒤셀도르프 한인",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "독일 창업 지원",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/ko/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "문의하기: 프로젝트 상담 | PROJEKT EX",
+     "meta": "프로젝트 문의는 양식 또는 kontakt@projektex.de로 보내 주세요. 연중무휴 24시간 연락 가능. 고객님의 언어로 상담하며, 첫 상담은 무료입니다.",
+     "h1": "프로젝트를 시작하세요",
+     "h2": [
+      "진행 과정",
+      "고객님의 언어로 상담",
+      "연중무휴 24시간 연락 가능"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex 문의",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "홈페이지 제작 견적",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/ko/ai-phone-assistant",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "ai-phone-assistant",
+     "title": "AI 전화 상담원·AI 콜센터 | PROJEKT EX",
+     "meta": "AI 전화 상담원이 전화를 받고 질문에 답하며 필요하면 회사 전화로 연결합니다. 설정부터 운영까지 라팅겐의 PROJEKT EX가 맡습니다.",
+     "h1": "AI 전화 상담원으로 놓치는 전화 없이",
+     "h2": [
+      "AI 전화 상담원 작동 방식",
+      "회사 전화로 연결",
+      "이런 기업에 적합합니다"
+     ],
+     "keyword_haupt": {
+      "kw": "ai 전화 상담원",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai 콜센터 솔루션",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai 콜센터 구축",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai 전화 서비스",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/ko/ai-agency",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "ai-agency",
+     "title": "AI 도입 컨설팅·AI 에이전시 | PROJEKT EX",
+     "meta": "PROJEKT EX가 기업의 AI 도입을 돕습니다: AI 챗봇, AI 전화 응대, 업무 자동화, 대시보드. 뒤셀도르프와 NRW 주 기업을 위해.",
+     "h1": "중소기업을 위한 AI 도입",
+     "h2": [
+      "AI가 맡을 수 있는 업무",
+      "챗봇, AI 전화 상담원, 자동화",
+      "단계별 AI 도입"
+     ],
+     "keyword_haupt": {
+      "kw": "기업 ai 도입 컨설팅",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai 자동화 에이전시",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai 도입 회사",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai 도입 방법",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/ko/ai-chatbots",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "ai-chatbots",
+     "title": "AI 챗봇 도입·업무 자동화 | PROJEKT EX",
+     "meta": "홈페이지와 고객 응대를 위한 AI 챗봇: 24시간 질문에 답하고 반복 업무를 자동화합니다. 구축부터 운영까지 PROJEKT EX가 맡습니다.",
+     "h1": "기업용 AI 챗봇과 업무 자동화",
+     "h2": [
+      "AI 챗봇이 고객 응대에서 하는 일",
+      "시간이 드는 업무를 자동화",
+      "챗봇·AI 에이전트 자주 묻는 질문"
+     ],
+     "keyword_haupt": {
+      "kw": "ai 챗봇 도입",
+      "quelle": "Seed, AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai 챗봇 도입 사례",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai 챗봇 도입 효과",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai 상담 챗봇 만들기",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/ko/apps",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "apps",
+     "title": "앱 개발·앱 제작 | PROJEKT EX",
+     "meta": "기업용 모바일 앱과 웹 앱 개발: 디자인, 프로토타입, 출시까지. PROJEKT EX가 쓰기 쉬운 앱을 만듭니다.",
+     "h1": "처음부터 직관적인 앱",
+     "h2": [
+      "이런 앱을 만들 수 있습니다",
+      "먼저 검증하고, 그다음 확장",
+      "앱 개발 자주 묻는 질문"
+     ],
+     "keyword_haupt": {
+      "kw": "앱 개발",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "앱 개발 비용",
+       "quelle": "Seed"
+      },
+      {
+       "kw": "앱 개발 외주",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "웹 앱 개발",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/ko/website-cost",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "website-cost",
+     "title": "홈페이지 제작 비용 평균 [2026] | PROJEKT EX",
+     "meta": "홈페이지 제작 비용은 얼마일까요? 디자인, 페이지 수, 기능, 호스팅, 유지관리에 따라 달라지는 가격 기준과 PROJEKT EX 가격(부가세 별도)을 안내합니다.",
+     "h1": "홈페이지 제작 비용은 얼마인가요?",
+     "h2": [
+      "가격을 결정하는 요소",
+      "초기 비용과 월 비용",
+      "PROJEKT EX 가격"
+     ],
+     "keyword_haupt": {
+      "kw": "홈페이지 제작 비용",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "홈페이지 제작 비용 평균",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "독일 홈페이지 제작 비용",
+       "quelle": "SERP (bauwau-Ratgeber)"
+      },
+      {
+       "kw": "쇼핑몰 홈페이지 제작 비용",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/ko/references",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "references",
+     "title": "포트폴리오: 업종별 홈페이지 사례 | PROJEKT EX",
+     "meta": "업종별 PROJEKT EX 홈페이지 사례: 수공업·시공, 요식업, 미용실, 부동산 등. 귀사의 홈페이지도 이렇게 만들 수 있습니다.",
+     "h1": "업종별 포트폴리오",
+     "h2": [
+      "대표 사례",
+      "수공업·시공",
+      "요식업",
+      "소매"
+     ],
+     "keyword_haupt": {
+      "kw": "웹 에이전시 포트폴리오",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "홈페이지 제작 사례",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/ko/lead-generation",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "lead-generation",
+     "title": "리드 생성: B2B 기업 리스트 | PROJEKT EX",
+     "meta": "B2B 리드 생성: 영업팀을 위한 기업 리스트와 리뷰 시그널을 제공합니다. 기업 전용, 가격은 부가세 별도입니다.",
+     "h1": "기업을 위한 리드 생성",
+     "h2": [
+      "제공 내용",
+      "기업 리스트",
+      "리뷰 시그널"
+     ],
+     "keyword_haupt": {
+      "kw": "리드 생성",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "b2b 리드 생성",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "잠재 고객 발굴",
+       "quelle": "Ableitung"
+      }
+     ]
+    }
+   }
+  },
+  "nl": {
+   "sprache": "Niederländisch",
+   "html_lang": "nl",
+   "dir": "ltr",
+   "og_locale": "nl_NL",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/nl/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "Webdesign bureau & AI-bureau bij Düsseldorf | PROJEKT EX",
+     "meta": "PROJEKT EX uit Ratingen bij Düsseldorf maakt websites, apps, AI-chatbots en AI-telefonisten voor bedrijven. Advies in je eigen taal. Gratis kennismaking.",
+     "h1": "Websites en AI voor bedrijven – vlak bij Düsseldorf",
+     "h2": [
+      "Website laten maken die klanten oplevert",
+      "AI-chatbots en AI-telefonist voor je bedrijf",
+      "App laten maken: van idee tot lancering",
+      "Advies in je eigen taal"
+     ],
+     "keyword_haupt": {
+      "kw": "webdesign bureau",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "website laten maken",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai agency",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai chatbot laten maken",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "duitse website maken",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "webdesign düsseldorf",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/nl/website-laten-maken",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "website-laten-maken",
+     "title": "Website laten maken voor je bedrijf | PROJEKT EX",
+     "meta": "Professionele website laten maken: maatwerk webdesign, webshops en meertalige sites in het Duits en Nederlands. Met domein, hosting en onderhoud.",
+     "h1": "Website laten maken die opvalt",
+     "h2": [
+      "Maatwerk webdesign in plaats van een template",
+      "Webshop laten maken",
+      "Duitstalige website voor de Duitse markt",
+      "Domein, hosting en onderhoud geregeld"
+     ],
+     "keyword_haupt": {
+      "kw": "website laten maken",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "professionele website laten maken",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "website laten maken voor mijn bedrijf",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "duitse website maken",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "webshop laten maken",
+       "quelle": "Ableitung (AC: 'wat kost een website met webshop')"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/nl/prijzen",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "prijzen",
+     "title": "Prijzen: websites, apps en AI | PROJEKT EX",
+     "meta": "Alle prijzen van PROJEKT EX op één pagina: websites, SEO, apps, AI-agents en marketing. Alleen voor bedrijven, prijzen excl. btw. Gratis kennismaking.",
+     "h1": "Alle prijzen in één overzicht",
+     "h2": [
+      "Website laten maken: prijzen",
+      "Apps en systemen",
+      "AI-agents",
+      "Eenmalige en doorlopende diensten"
+     ],
+     "keyword_haupt": {
+      "kw": "website laten maken prijzen",
+      "quelle": "AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "website laten maken tarieven",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "app laten maken kosten",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "wat kost een website per maand",
+       "quelle": "AC-M"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/nl/webdesign-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "webdesign-duesseldorf",
+     "title": "Webdesign Düsseldorf & NRW voor bedrijven | PROJEKT EX",
+     "meta": "Webdesign in Düsseldorf en NRW: PROJEKT EX uit Ratingen bouwt websites, webshops en AI-oplossingen voor bedrijven in de regio. Gratis kennismaking.",
+     "h1": "Webdesign in Düsseldorf en NRW",
+     "h2": [
+      "Je websitebureau vlak bij Düsseldorf",
+      "Voor bedrijven in Düsseldorf, Ratingen en het Ruhrgebied",
+      "Een website die past bij de Duitse markt"
+     ],
+     "keyword_haupt": {
+      "kw": "webdesign düsseldorf",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "düsseldorf webdesign agentur",
+       "quelle": "AC-DE (deutscher Begriff)"
+      },
+      {
+       "kw": "webdesign duitsland",
+       "quelle": "Seed, AC → 'webdesign deutschland'"
+      },
+      {
+       "kw": "website laten maken düsseldorf",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/nl/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "Contact: project aanvragen | PROJEKT EX",
+     "meta": "Vraag je project aan bij PROJEKT EX: formulier of mail naar kontakt@projektex.de. Ma–zo 24 uur bereikbaar. Advies in je eigen taal. Gratis kennismaking.",
+     "h1": "Start je project",
+     "h2": [
+      "Zo werkt het: gesprek, moodboards, bouw",
+      "Advies in je eigen taal",
+      "Ma–zo 24 uur bereikbaar"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex contact",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "offerte website aanvragen",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/nl/ai-telefonist",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "ai-telefonist",
+     "title": "AI-telefonist voor bedrijven | PROJEKT EX",
+     "meta": "Een AI-telefonist neemt gesprekken aan, beantwoordt vragen en verbindt door naar je bedrijfstelefoon. Ingericht en beheerd door PROJEKT EX uit Ratingen.",
+     "h1": "AI-telefonist: geen gemiste oproepen meer",
+     "h2": [
+      "Zo werkt de AI-telefonist",
+      "Doorverbinden naar je eigen telefoon",
+      "Voor welke bedrijven het loont"
+     ],
+     "keyword_haupt": {
+      "kw": "ai telefonist",
+      "quelle": "AC-DE, AC-M (Wettbewerber Lynes, Telavox)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai telefoniste",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai telefooncentrale",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "ai telefoongesprekken",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "ai telefonie",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/nl/ai-agency",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "ai-agency",
+     "title": "AI agency voor bedrijven in Duitsland | PROJEKT EX",
+     "meta": "PROJEKT EX zet AI in je bedrijf in: chatbots, AI-telefonist, automatisering en dashboards. Vanuit Ratingen voor bedrijven in Düsseldorf, NRW en Nederland.",
+     "h1": "AI agency voor het mkb",
+     "h2": [
+      "Wat AI in je bedrijf kan overnemen",
+      "AI-chatbots, AI-telefonist en automatisering",
+      "Zo voeren we AI stap voor stap in"
+     ],
+     "keyword_haupt": {
+      "kw": "ai agency",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "ai bureau",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "ai agency nederland",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai in bedrijfsleven",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai implementatie",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/nl/ai-chatbot",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "ai-chatbot",
+     "title": "AI-chatbot laten maken voor je bedrijf | PROJEKT EX",
+     "meta": "AI-chatbot laten maken voor je website en klantenservice: beantwoordt vragen dag en nacht en neemt routinewerk over. Ingericht en beheerd door PROJEKT EX.",
+     "h1": "AI-chatbots en automatisering voor bedrijven",
+     "h2": [
+      "Wat een AI-chatbot voor je klantenservice doet",
+      "Automatiseren wat tijd kost",
+      "Veelgestelde vragen over chatbots en AI-agents"
+     ],
+     "keyword_haupt": {
+      "kw": "ai chatbot laten maken",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "chatbot laten maken",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai chatbot voor klantenservice",
+       "quelle": "AC-M"
+      },
+      {
+       "kw": "chatbot nederlands",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai chatbot voor bedrijven",
+       "quelle": "Seed"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/nl/app-laten-maken",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "app-laten-maken",
+     "title": "App laten maken voor je bedrijf | PROJEKT EX",
+     "meta": "App laten maken: PROJEKT EX ontwerpt en bouwt apps voor smartphone en web, van eerste prototype tot lancering. Voor bedrijven in Duitsland en Nederland.",
+     "h1": "App laten maken die meteen goed voelt",
+     "h2": [
+      "Zo kan jouw app eruitzien",
+      "Eerst bewijzen, dan uitbouwen",
+      "Veelgestelde vragen over app-ontwikkeling"
+     ],
+     "keyword_haupt": {
+      "kw": "app laten maken",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "app laten maken kosten",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "web app laten maken",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "een app laten maken",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "ai app laten maken",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/nl/wat-kost-een-website",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "wat-kost-een-website",
+     "title": "Wat kost een website in 2026? | PROJEKT EX",
+     "meta": "Wat kost een website? De belangrijkste kostenfactoren: design, aantal pagina's, functies, hosting en onderhoud. Plus de prijs bij PROJEKT EX, excl. btw.",
+     "h1": "Wat kost een website?",
+     "h2": [
+      "Waar de prijs van een website van afhangt",
+      "Eenmalige kosten en kosten per maand",
+      "Wat je bij PROJEKT EX betaalt"
+     ],
+     "keyword_haupt": {
+      "kw": "wat kost een website",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "website laten maken kosten",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "wat kost een website per maand",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "gemiddelde kosten website laten maken",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "wat kost een website per jaar",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/nl/referenties",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "referenties",
+     "title": "Referenties: websitevoorbeelden per branche | PROJEKT EX",
+     "meta": "Bekijk websitevoorbeelden van PROJEKT EX per branche: bouw en ambacht, horeca, kappers, makelaars en meer. Zo kan de website van jouw bedrijf eruitzien.",
+     "h1": "Referenties per branche",
+     "h2": [
+      "Topreferenties",
+      "Bouw en ambacht",
+      "Horeca",
+      "Handel"
+     ],
+     "keyword_haupt": {
+      "kw": "website voorbeelden",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "webdesign voorbeelden",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "portfolio webdesign bureau",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/nl/leadgeneratie",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "leadgeneratie",
+     "title": "Leadgeneratie voor bedrijven: bedrijfslijsten | PROJEKT EX",
+     "meta": "Leadgeneratie voor bedrijven: kant-en-klare bedrijfslijsten en review-signalen voor je verkoop. Alleen voor bedrijven, prijzen excl. btw.",
+     "h1": "Leadgeneratie voor bedrijven",
+     "h2": [
+      "Wat je krijgt",
+      "Bedrijfslijsten",
+      "Review-signalen"
+     ],
+     "keyword_haupt": {
+      "kw": "leadgeneratie",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "leadgeneratie b2b",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "leadgeneratie bureau",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "leadgeneratie uitbesteden",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "leadgeneratie bedrijf",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    }
+   }
+  },
+  "fr": {
+   "sprache": "Französisch",
+   "html_lang": "fr",
+   "dir": "ltr",
+   "og_locale": "fr_FR",
+   "seiten": {
+    "start": {
+     "url": "https://projektex.de/fr/",
+     "de_quelle": "https://projektex.de/",
+     "prio": "A",
+     "slug": "",
+     "title": "Agence web et agence IA près de Düsseldorf | PROJEKT EX",
+     "meta": "PROJEKT EX, près de Düsseldorf, crée sites internet, applis, chatbots IA et assistants téléphoniques IA. Conseil dans votre langue. Premier échange gratuit.",
+     "h1": "Sites internet et IA pour les entreprises, près de Düsseldorf",
+     "h2": [
+      "Création de site internet sur mesure",
+      "Chatbots IA et assistant téléphonique IA",
+      "Développement d'applications mobiles",
+      "Conseil dans votre langue"
+     ],
+     "keyword_haupt": {
+      "kw": "agence web",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "création site internet professionnel",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "agence ia",
+       "quelle": "AC-DE (Rauschen: 'iad')"
+      },
+      {
+       "kw": "agent ia pour entreprise",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "assistant ia pour entreprise",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "agence web allemagne",
+       "quelle": "Seed, kein AC → Ableitung"
+      }
+     ]
+    },
+    "websites": {
+     "url": "https://projektex.de/fr/creation-site-internet",
+     "de_quelle": "https://projektex.de/leistungen/websites",
+     "prio": "A",
+     "slug": "creation-site-internet",
+     "title": "Création de site internet professionnel | PROJEKT EX",
+     "meta": "Création de site internet sur mesure : site vitrine, boutique en ligne, site multilingue en allemand et en français. Avec domaine, hébergement et maintenance.",
+     "h1": "Création de site internet sur mesure",
+     "h2": [
+      "Un site vitrine pour votre entreprise",
+      "Boutique en ligne",
+      "Un site en allemand pour le marché allemand",
+      "Domaine, hébergement et maintenance"
+     ],
+     "keyword_haupt": {
+      "kw": "création site internet",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "création site internet professionnel",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "création site vitrine",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "agence web professionnelle",
+       "quelle": "AC-DE → 'agence web pro'"
+      },
+      {
+       "kw": "combien coute un site internet pour une entreprise",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "preise": {
+     "url": "https://projektex.de/fr/tarifs",
+     "de_quelle": "https://projektex.de/preise",
+     "prio": "A",
+     "slug": "tarifs",
+     "title": "Tarifs : sites internet, applis et IA | PROJEKT EX",
+     "meta": "Tous les tarifs de PROJEKT EX sur une page : sites internet, SEO, applications, agents IA et marketing. Offre réservée aux entreprises, prix HT.",
+     "h1": "Tous nos tarifs en un coup d'œil",
+     "h2": [
+      "Sites internet",
+      "Applications et systèmes",
+      "Agents IA",
+      "Prestations ponctuelles et récurrentes"
+     ],
+     "keyword_haupt": {
+      "kw": "création site internet prix",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "prix site internet vitrine",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "prix site internet par mois",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "tarif agence web",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "lokal": {
+     "url": "https://projektex.de/fr/agence-web-duesseldorf",
+     "de_quelle": "https://projektex.de/webdesign-duesseldorf",
+     "prio": "A",
+     "slug": "agence-web-duesseldorf",
+     "title": "Agence web à Düsseldorf et en NRW | PROJEKT EX",
+     "meta": "Agence web près de Düsseldorf : PROJEKT EX, basé à Ratingen, crée sites internet, boutiques en ligne et solutions IA pour les entreprises de NRW.",
+     "h1": "Agence web à Düsseldorf et en Rhénanie-du-Nord-Westphalie",
+     "h2": [
+      "Votre agence web près de Düsseldorf",
+      "Pour les entreprises de Düsseldorf, Ratingen et de la Ruhr",
+      "Un site adapté au marché allemand"
+     ],
+     "keyword_haupt": {
+      "kw": "agence web düsseldorf",
+      "quelle": "Seed, AC leer → Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "création site internet allemagne",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "site internet en allemand",
+       "quelle": "Ableitung"
+      },
+      {
+       "kw": "webdesign düsseldorf",
+       "quelle": "AC-DE (deutscher Begriff)"
+      }
+     ]
+    },
+    "kontakt": {
+     "url": "https://projektex.de/fr/contact",
+     "de_quelle": "https://projektex.de/kontakt",
+     "prio": "A",
+     "slug": "contact",
+     "title": "Contact : demander un projet | PROJEKT EX",
+     "meta": "Demandez votre projet à PROJEKT EX : formulaire ou e-mail à kontakt@projektex.de. Joignables 7j/7, 24h/24. Conseil dans votre langue.",
+     "h1": "Lancez votre projet",
+     "h2": [
+      "Comment ça se passe",
+      "Conseil dans votre langue",
+      "Joignables 7j/7, 24h/24"
+     ],
+     "keyword_haupt": {
+      "kw": "projektex contact",
+      "quelle": "Navigation, kein Ranking-Ziel"
+     },
+     "keywords_neben": [
+      {
+       "kw": "demande de devis site internet",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "ki-telefonassistent": {
+     "url": "https://projektex.de/fr/assistant-telephonique-ia",
+     "de_quelle": "https://projektex.de/leistungen/ki-telefonassistent",
+     "prio": "B",
+     "slug": "assistant-telephonique-ia",
+     "title": "Assistant téléphonique IA pour entreprises | PROJEKT EX",
+     "meta": "Un assistant téléphonique IA répond aux appels, renseigne vos clients et transfère vers votre ligne. Installé et suivi par PROJEKT EX, près de Düsseldorf.",
+     "h1": "Assistant téléphonique IA : plus aucun appel manqué",
+     "h2": [
+      "Comment fonctionne l'accueil téléphonique IA",
+      "Transfert vers votre téléphone",
+      "Pour quelles entreprises"
+     ],
+     "keyword_haupt": {
+      "kw": "assistant téléphonique ia",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "secrétaire téléphonique ia",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "accueil téléphonique ia",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "standard téléphonique ia",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "standard téléphonique virtuel ia",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "ki-agentur": {
+     "url": "https://projektex.de/fr/agence-ia",
+     "de_quelle": "https://projektex.de/ki-agentur",
+     "prio": "B",
+     "slug": "agence-ia",
+     "title": "Agence IA pour les entreprises | PROJEKT EX",
+     "meta": "PROJEKT EX met l'IA au service de votre entreprise : chatbots, assistant téléphonique IA, automatisation et tableaux de bord. Près de Düsseldorf, en NRW.",
+     "h1": "Agence IA pour les PME",
+     "h2": [
+      "Ce que l'IA peut faire dans votre entreprise",
+      "Chatbots, agents IA et automatisation",
+      "Mise en place pas à pas"
+     ],
+     "keyword_haupt": {
+      "kw": "agence ia",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "agent ia pour entreprise",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "agence intelligence artificielle",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "assistant ia pour entreprise",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "agent ia gestion entreprise",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "chatbots": {
+     "url": "https://projektex.de/fr/chatbot-ia",
+     "de_quelle": "https://projektex.de/leistungen/automatisierung-chatbots",
+     "prio": "B",
+     "slug": "chatbot-ia",
+     "title": "Chatbot IA pour entreprise | PROJEKT EX",
+     "meta": "Chatbot IA pour votre site et votre service client : il répond jour et nuit et automatise les tâches répétitives. Installé et suivi par PROJEKT EX.",
+     "h1": "Chatbots IA et automatisation pour entreprises",
+     "h2": [
+      "Ce que fait un chatbot IA pour votre service client",
+      "Automatiser ce qui vous fait perdre du temps",
+      "Questions sur les chatbots et agents IA"
+     ],
+     "keyword_haupt": {
+      "kw": "chatbot ia entreprise",
+      "quelle": "Seed (AC schwach)"
+     },
+     "keywords_neben": [
+      {
+       "kw": "chatbot site internet",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "bot site internet",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "assistant ia pour entreprise",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "agent ia pour entreprise",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "apps": {
+     "url": "https://projektex.de/fr/developpement-application",
+     "de_quelle": "https://projektex.de/leistungen/apps",
+     "prio": "B",
+     "slug": "developpement-application",
+     "title": "Développement d'application mobile | PROJEKT EX",
+     "meta": "Développement d'applications mobiles et web pour entreprises : design, prototype et lancement. PROJEKT EX conçoit des applis simples à utiliser.",
+     "h1": "Des applications qu'on comprend tout de suite",
+     "h2": [
+      "À quoi pourrait ressembler votre appli",
+      "D'abord prouver, ensuite développer",
+      "Questions sur le développement d'applications"
+     ],
+     "keyword_haupt": {
+      "kw": "développement application mobile",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "création application mobile",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "développeur application mobile",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "conception application mobile",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "créer application mobile avec ia",
+       "quelle": "AC-DE"
+      }
+     ]
+    },
+    "website-kosten": {
+     "url": "https://projektex.de/fr/prix-site-internet",
+     "de_quelle": "https://projektex.de/website-kosten",
+     "prio": "B",
+     "slug": "prix-site-internet",
+     "title": "Combien coûte un site internet en 2026 ? | PROJEKT EX",
+     "meta": "Combien coûte un site internet ? Les facteurs de prix : design, nombre de pages, fonctions, hébergement et maintenance. Avec le tarif PROJEKT EX, HT.",
+     "h1": "Combien coûte un site internet ?",
+     "h2": [
+      "De quoi dépend le prix d'un site",
+      "Coûts uniques et coûts mensuels",
+      "Ce que vous payez chez PROJEKT EX"
+     ],
+     "keyword_haupt": {
+      "kw": "combien coûte un site internet",
+      "quelle": "AC-DE, AC-M"
+     },
+     "keywords_neben": [
+      {
+       "kw": "combien coûte un site internet professionnel",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "combien coute un site internet pour une entreprise",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "prix site internet par mois",
+       "quelle": "AC-DE, AC-M"
+      },
+      {
+       "kw": "prix site internet vitrine",
+       "quelle": "AC-DE, AC-M"
+      }
+     ]
+    },
+    "referenzen": {
+     "url": "https://projektex.de/fr/references",
+     "de_quelle": "https://projektex.de/referenzen/",
+     "prio": "B",
+     "slug": "references",
+     "title": "Références : exemples de sites par secteur | PROJEKT EX",
+     "meta": "Découvrez des exemples de sites PROJEKT EX par secteur : artisanat, restauration, coiffure, immobilier et plus. Voici à quoi peut ressembler le vôtre.",
+     "h1": "Références par secteur",
+     "h2": [
+      "Nos meilleures références",
+      "Artisanat",
+      "Restauration",
+      "Commerce"
+     ],
+     "keyword_haupt": {
+      "kw": "exemple site internet entreprise",
+      "quelle": "Ableitung"
+     },
+     "keywords_neben": [
+      {
+       "kw": "site internet artisan",
+       "quelle": "AC-DE ('prix site internet artisan')"
+      },
+      {
+       "kw": "exemple site vitrine",
+       "quelle": "Ableitung"
+      }
+     ]
+    },
+    "leadgenerierung": {
+     "url": "https://projektex.de/fr/generation-de-leads",
+     "de_quelle": "https://projektex.de/leistungen/leadgenerierung",
+     "prio": "C",
+     "slug": "generation-de-leads",
+     "title": "Génération de leads B2B pour entreprises | PROJEKT EX",
+     "meta": "Génération de leads B2B : listes d'entreprises prêtes à l'emploi et signaux d'avis clients pour votre prospection. Réservé aux entreprises, prix HT.",
+     "h1": "Génération de leads pour entreprises",
+     "h2": [
+      "Ce que vous recevez",
+      "Listes d'entreprises",
+      "Signaux d'avis"
+     ],
+     "keyword_haupt": {
+      "kw": "génération de leads b2b",
+      "quelle": "AC-DE"
+     },
+     "keywords_neben": [
+      {
+       "kw": "génération de leads",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "génération de leads qualifiés",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "agence génération de leads b2b",
+       "quelle": "AC-DE"
+      },
+      {
+       "kw": "génération de leads agence",
+       "quelle": "AC-DE"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

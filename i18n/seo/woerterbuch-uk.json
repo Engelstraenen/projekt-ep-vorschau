@@ -1,0 +1,380 @@
+{
+ "sprache": "uk",
+ "name": "Ukrainisch (uk = Ukrainisch, nicht United Kingdom)",
+ "anrede": "'ви/Ви' (höflich). Kein 'ти'.",
+ "formate": "Datum 4 грудня 2026 р. bzw. 04.12.2026; Zahlen 1 250,50; Währung 1 250 € ; 'нетто, без ПДВ (MwSt.)'; Wochentage 'пн–нд'; Apostroph ʼ bzw. ' (з'явиться).",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "nie transliterieren"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "створення сайтів / замовити сайт",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Website (schlüsselfertig)",
+   "ziel": "сайт під ключ",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "веб-студія",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Website",
+   "ziel": "сайт",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "інтернет-магазин",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "лендинг",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Visitenkarten-Website",
+   "ziel": "сайт-візитка",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "домен, хостинг",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Betreuung",
+   "ziel": "підтримка",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App",
+   "ziel": "додаток",
+   "typ": "Keyword",
+   "hinweis": "'застосунок' ist normativ korrekt, gesucht wird 'додаток' → im Text beide, in Title/H1 'додаток'"
+  },
+  {
+   "de": "KI",
+   "ziel": "ШІ (штучний інтелект)",
+   "typ": "Fachbegriff",
+   "hinweis": "'AI' in Latein wird auch gesucht ('ai агенція')"
+  },
+  {
+   "de": "KI-Agentur",
+   "ziel": "ШІ-агенція / AI-агенція",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "ШІ-агент",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "ШІ-чат-бот / чат-бот",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "голосовий ШІ-асистент / ШІ-асистент для дзвінків",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "автоматизація",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "дашборд",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "лідогенерація",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "список компаній / база компаній",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "сигнали з відгуків",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "перша консультація безкоштовна",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "комерційна пропозиція",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "нетто, без ПДВ (MwSt.)",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "лише для компаній",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "на зв'язку пн–нд, 24 години",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "обговорити проєкт",
+   "typ": "Fachbegriff",
+   "hinweis": "'проєкт' mit є (moderne Norm)"
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "портфоліо",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "ремесло (Bau: будівництво та ремонт)",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "гастрономія / ресторани й кафе",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KMU",
+   "ziel": "малий і середній бізнес",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum (вихідні дані)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "політика конфіденційності / DSGVO (GDPR)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Ratingen / Düsseldorf / Ruhrgebiet",
+   "ziel": "Ратінген / Дюссельдорф / Рур",
+   "typ": "Ort",
+   "hinweis": ""
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "консультація вашою мовою",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der ШІ-асистент jede Sprache spricht."
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "Russismen: 'приложение', 'сайт под ключ', 'проект' (mit е)",
+   "stattdessen": "додаток, сайт під ключ, проєкт",
+   "grund": "nie aus dem Russischen übernehmen"
+  },
+  {
+   "nicht": "'UK' als Englisch behandeln",
+   "stattdessen": "uk = Ukrainisch",
+   "grund": "Sprachcode"
+  },
+  {
+   "nicht": "ти",
+   "stattdessen": "ви",
+   "grund": "B2B"
+  },
+  {
+   "nicht": "інноваційні рішення / вийти на новий рівень",
+   "stattdessen": "konkreter Nutzen",
+   "grund": "Floskel"
+  },
+  {
+   "nicht": "штучний інтелект (in kurzen Titeln)",
+   "stattdessen": "ШІ",
+   "grund": "zu lang"
+  },
+  {
+   "nicht": "ціни в гривнях",
+   "stattdessen": "nur Euro",
+   "grund": "Preise netto in €"
+  },
+  {
+   "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+   "stattdessen": "nicht erwähnen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Muttersprachler-Lektorat inklusive",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "створення сайтів у німеччині",
+   "neben": [
+    "розробка сайтів під ключ",
+    "веб студія",
+    "бізнес в німеччині для українців",
+    "чат бот для сайту",
+    "ai агенція"
+   ]
+  },
+  "websites": {
+   "haupt": "розробка сайтів під ключ",
+   "neben": [
+    "сайт під ключ",
+    "створення сайтів",
+    "сайт під ключ замовити",
+    "веб студія"
+   ]
+  },
+  "preise": {
+   "haupt": "створення сайту ціна",
+   "neben": [
+    "розробка сайту під ключ ціна",
+    "створення веб сайту ціна"
+   ]
+  },
+  "lokal": {
+   "haupt": "створення сайтів дюссельдорф",
+   "neben": [
+    "веб студія німеччина",
+    "бізнес в німеччині",
+    "webdesign düsseldorf"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex контакти",
+   "neben": [
+    "замовити сайт"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "голосовий асистент для бізнесу",
+   "neben": [
+    "голосовий бот",
+    "голосовий ai",
+    "ai асистент телефон"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "ai агенція",
+   "neben": [
+    "ai агентство",
+    "ai агенти",
+    "ші для бізнесу",
+    "впровадження ші"
+   ]
+  },
+  "chatbots": {
+   "haupt": "чат бот для бізнесу",
+   "neben": [
+    "чат бот для сайту",
+    "голосовий чат бот",
+    "ai чат бот"
+   ]
+  },
+  "apps": {
+   "haupt": "розробка мобільних додатків",
+   "neben": [
+    "розробка додатків",
+    "розробка веб додатків",
+    "розробка мобільних додатків під ключ"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "скільки коштує сайт",
+   "neben": [
+    "скільки коштує сайт під ключ",
+    "скільки коштує сайт візитка",
+    "створення сайту ціна"
+   ]
+  },
+  "referenzen": {
+   "haupt": "приклади сайтів",
+   "neben": [
+    "портфоліо веб студії"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "лідогенерація",
+   "neben": [
+    "лідогенерація це",
+    "b2b лідогенерація"
+   ]
+  }
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "sprache": "tr",
+ "marke": {
+  "name": "PROJEKT EX",
+  "regel": "Nie übersetzen, nie transliterieren, immer in Großbuchstaben mit Leerzeichen: PROJEKT EX.",
+  "verboten": [
+   "Projekt EX",
+   "Projekt Ex",
+   "PROJECT EX",
+   "Project EX",
+   "PROJEKTEX",
+   "PROJET EX",
+   "プロジェクトEX",
+   "项目EX",
+   "프로젝트 EX",
+   "ПРОЕКТ EX",
+   "Проект EX",
+   "مشروع EX"
+  ]
+ },
+ "anrede": "siz (resmî-samimi; çoğul emir kipi: başlatın, yazın).",
+ "tonregeln": [
+  "Kurz: ein Gedanke pro Satz, Kundentexte so kurz wie im Deutschen oder kürzer.",
+  "Konkret: Leistungen, Zahlen und Ergebnisse nennen statt Versprechen.",
+  "Keine Übertreibung, keine Superlative, keine KI-Floskeln (siehe verbotene_floskeln).",
+  "Preise exakt wie auf der deutschen Seite, netto, nur das Zahlenformat der Sprache.",
+  "Kısa, net ve somut. Abartılı reklam dili ve gereksiz İngilizce kelimelerden kaçının."
+ ],
+ "begriffe": {
+  "Website": "web sitesi",
+  "Landingpage": "açılış sayfası",
+  "Scrollytelling": "scrollytelling",
+  "Leadgenerierung": "lead generation (müşteri adayı bulma)",
+  "Performance-Marketing": "performans pazarlaması",
+  "SEO": "SEO",
+  "KI-Agent": "yapay zekâ ajanı",
+  "KI-Telefonassistent": "yapay zekâ telefon asistanı",
+  "Werbeclips": "reklam filmleri",
+  "Ads-Management": "reklam yönetimi",
+  "Newsletter-Marketing": "bülten pazarlaması",
+  "Logo Design": "logo tasarımı",
+  "Print Design": "baskı tasarımı",
+  "Merch-Produktion": "merch üretimi",
+  "Visualisierung": "görselleştirme",
+  "Bewertungs-Löschservice": "yorum kaldırma hizmeti",
+  "Dashboard": "gösterge paneli",
+  "Warenwirtschaft": "stok yönetimi",
+  "Kostenloses Erstgespräch": "ücretsiz ön görüşme",
+  "Moodboard": "moodboard",
+  "Projekt-Tracking": "proje takibi",
+  "Kennenlernpreis": "tanışma fiyatı",
+  "Eröffnungsangebot": "açılış teklifi",
+  "netto": "net",
+  "zzgl. MwSt.": "KDV hariç",
+  "pro Monat": "aylık",
+  "Mindestlaufzeit": "asgari süre",
+  "Einrichtungsgebühr": "kurulum ücreti",
+  "Potenzialfinder": "potansiyel bulucu",
+  "Ad Creatives": "reklam kreatifleri",
+  "Funnel": "dönüşüm hunisi",
+  "PROJEKT EX": "PROJEKT EX",
+  "Website erstellen lassen": "web sitesi yaptırma",
+  "Webdesign-Agentur": "web tasarım ajansı",
+  "Unternehmenswebsite": "kurumsal web sitesi",
+  "Online-Shop": "online mağaza / e-ticaret sitesi",
+  "Domain, Hosting": "alan adı, hosting",
+  "Betreuung / Wartung": "bakım / teknik destek",
+  "App entwickeln lassen": "mobil uygulama geliştirme / uygulama yaptırma",
+  "KI": "yapay zeka",
+  "KI-Agentur": "yapay zeka ajansı",
+  "KI-Chatbot": "yapay zeka chatbot",
+  "Automatisierung": "otomasyon",
+  "Firmenliste": "firma listesi",
+  "Bewertungs-Signale": "yorum sinyalleri",
+  "Angebot (Preisangebot)": "teklif",
+  "netto zzgl. MwSt.": "net, KDV (MwSt.) hariç",
+  "Für Unternehmen": "yalnızca işletmeler için",
+  "Mo–So, 24 Stunden erreichbar": "haftanın 7 günü, 24 saat ulaşılabilir",
+  "Projekt anfragen": "proje talebi gönderin",
+  "Referenzen": "referanslar",
+  "Handwerk": "zanaat / el işçiliği (bei Bau: inşaat)",
+  "Gastronomie": "gastronomi / restoran",
+  "KMU": "KOBİ",
+  "Impressum": "Impressum (künye)",
+  "Datenschutz / DSGVO": "gizlilik politikası / GDPR (DSGVO)",
+  "Ruhrgebiet": "Ruhr bölgesi",
+  "Beratung in Ihrer Sprache": "kendi dilinizde danışmanlık"
+ },
+ "feste_formulierungen": {
+  "Leistungen": "Hizmetler",
+  "Prozess": "Süreç",
+  "Branchen": "Sektörler",
+  "Preise": "Fiyatlar",
+  "Kontakt": "İletişim",
+  "Projekt starten": "Projeyi başlatın",
+  "Anfrage senden": "Talebi gönder",
+  "Kostenloses Erstgespräch anfragen": "Ücretsiz ön görüşme isteyin",
+  "{n} € zzgl. MwSt.": "{n} € + KDV",
+  "{n} € / Monat zzgl. MwSt.": "aylık {n} € + KDV",
+  "ab {n} € zzgl. MwSt.": "{n} €'dan başlayan fiyatlarla + KDV"
+ },
+ "preisformat": "1.290 € (nokta binlik ayırıcı) + KDV",
+ "verbotene_floskeln": [
+  "günümüzün dijital dünyasında",
+  "dijital çağda",
+  "sorunsuz",
+  "kusursuz",
+  "potansiyelini ortaya çıkar",
+  "devrim niteliğinde",
+  "bir üst seviyeye",
+  "oyunun kurallarını değiştir",
+  "eşsiz",
+  "benzersiz"
+ ],
+ "verbotene_floskeln_de_vorlage": [
+  "In der heutigen digitalen Welt",
+  "nahtlos",
+  "entfesseln",
+  "revolutionär",
+  "auf das nächste Level",
+  "Game-Changer",
+  "bahnbrechend",
+  "eintauchen",
+  "unvergleichlich"
+ ],
+ "pruefbegriffe": {
+  "Leadgenerierung": "lead generation",
+  "Newsletter-Marketing": "bülten pazarlaması",
+  "Ads-Management": "reklam yönetimi",
+  "Werbeclips": "reklam filmleri",
+  "Kennenlernpreis": "tanışma fiyatı",
+  "Eröffnungsangebot": "açılış teklifi",
+  "zzgl. MwSt.": "KDV hariç",
+  "Mindestlaufzeit": "asgari süre",
+  "Einrichtungsgebühr": "kurulum ücreti",
+  "Bewertungs-Löschservice": "yorum kaldırma hizmeti",
+  "Potenzialfinder": "potansiyel bulucu"
+ },
+ "seo_keywords": [
+  "almanya web tasarım",
+  "web sitesi yaptırma",
+  "kurumsal web sitesi",
+  "yapay zeka ajansı",
+  "yapay zeka chatbot",
+  "düsseldorf web tasarım",
+  "web sitesi yaptırmak istiyorum",
+  "web sitesi yapan firmalar",
+  "almanya web sitesi",
+  "web sitesi yaptırma fiyatları",
+  "kurumsal web sitesi fiyatları",
+  "kurumsal web sitesi paketleri",
+  "almanya web site fiyatları",
+  "web tasarım ajansı",
+  "webdesign düsseldorf",
+  "projektex iletişim",
+  "web sitesi teklif al",
+  "yapay zeka telefon asistanı",
+  "yapay zeka çağrı merkezi asistanı",
+  "yapay zeka sesli asistan",
+  "yapay zeka telefon görüşmesi",
+  "yapay zeka telefon araması",
+  "yapay zeka otomasyon ajansı",
+  "yapay zeka ajansı nedir",
+  "işletmeler için yapay zeka",
+  "yapay zeka chatbot yapımı",
+  "yapay zeka destekli chatbot",
+  "chatbot yaptırma",
+  "web sitesi chatbot",
+  "mobil uygulama geliştirme",
+  "mobil uygulama geliştirme yapay zeka",
+  "uygulama yaptırma",
+  "web uygulaması geliştirme",
+  "web sitesi fiyatları",
+  "web sitesi fiyatları 2026",
+  "web sitesi yaptırmak ne kadar",
+  "web sitesi yaptırma ücretleri",
+  "kurumsal web sitesi örnekleri",
+  "web sitesi örnekleri",
+  "lead generation",
+  "lead generation ne demek",
+  "müşteri adayı bulma",
+  "b2b firma listesi"
+ ],
+ "_seo_keywords_hinweis": "Aus seo-texte.json und woerterbuch-<code>.json (SEO & SICHTBARKEIT). Title, Meta, H1, H2 kommen 1:1 aus seo-texte.json.",
+ "seo_woerterbuch": {
+  "quelle": "/workspace/seo/mehrsprachig/woerterbuch-tr.json (SEO & SICHTBARKEIT, 04.12.2026)",
+  "anrede": "'siz' (höflich, Standard im Geschäftsleben). Kein 'sen'.",
+  "formate": "Datum 4 Aralık 2026 bzw. 04.12.2026; Zahlen 1.250,50; Währung 1.250 € bzw. € 1.250 (beides üblich, einheitlich '1.250 €'); MwSt. = 'KDV (MwSt.)'; Wochentage 'Pazartesi–Pazar' bzw. 'haftanın 7 günü'.",
+  "nie_uebersetzen": [
+   "PROJEKT EX",
+   "Engelstränen UG",
+   "projektex.de",
+   "kontakt@projektex.de",
+   "NOCTRA",
+   "WERKAKTE",
+   "NOVA",
+   "Ofen & Olive",
+   "FLUTLICHT 27",
+   "Golfclub Hohe Weide",
+   "PHYSIO KERN",
+   "SHK KRONE",
+   "FELD & PARTNER",
+   "Google",
+   "WhatsApp",
+   "SEO",
+   "NRW"
+  ],
+  "nicht_verwenden": [
+   {
+    "nicht": "internet sitesi (Titel)",
+    "stattdessen": "web sitesi",
+    "grund": "seltener gesucht"
+   },
+   {
+    "nicht": "sen / senin",
+    "stattdessen": "siz / sizin",
+    "grund": "zu salopp im B2B"
+   },
+   {
+    "nicht": "dijital dönüşüm yolculuğunuz / çığır açan",
+    "stattdessen": "konkreten Nutzen nennen",
+    "grund": "KI-/Werbe-Floskel"
+   },
+   {
+    "nicht": "suni zeka",
+    "stattdessen": "yapay zeka",
+    "grund": "veraltet"
+   },
+   {
+    "nicht": "wörtlich 'Erstgespräch' = 'ilk konuşma'",
+    "stattdessen": "ön görüşme",
+    "grund": "unidiomatisch"
+   },
+   {
+    "nicht": "TL-Preise",
+    "stattdessen": "nur Euro",
+    "grund": "Preise bleiben netto in €"
+   },
+   {
+    "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+    "stattdessen": "nicht erwähnen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Muttersprachler-Lektorat inklusive",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   }
+  ],
+  "glossar": [
+   {
+    "de": "PROJEKT EX",
+    "ziel": "PROJEKT EX",
+    "typ": "Marke",
+    "hinweis": "nie übersetzen, keine türkische Endung ohne Apostroph: PROJEKT EX'in"
+   },
+   {
+    "de": "Website erstellen lassen",
+    "ziel": "web sitesi yaptırma",
+    "typ": "Keyword",
+    "hinweis": "Suchform 'yaptırma/yaptırmak'"
+   },
+   {
+    "de": "Webdesign-Agentur",
+    "ziel": "web tasarım ajansı",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Website",
+    "ziel": "web sitesi",
+    "typ": "Fachbegriff",
+    "hinweis": "nicht 'internet sitesi' im Titel"
+   },
+   {
+    "de": "Unternehmenswebsite",
+    "ziel": "kurumsal web sitesi",
+    "typ": "Keyword",
+    "hinweis": "sehr gängig"
+   },
+   {
+    "de": "Online-Shop",
+    "ziel": "online mağaza / e-ticaret sitesi",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Landingpage",
+    "ziel": "açılış sayfası (landing page)",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Domain, Hosting",
+    "ziel": "alan adı, hosting",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Betreuung / Wartung",
+    "ziel": "bakım / teknik destek",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "App entwickeln lassen",
+    "ziel": "mobil uygulama geliştirme / uygulama yaptırma",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI",
+    "ziel": "yapay zeka",
+    "typ": "Fachbegriff",
+    "hinweis": "Abkürzung 'YZ' nur sparsam; 'AI' versteht man, sucht aber 'yapay zeka'"
+   },
+   {
+    "de": "KI-Agentur",
+    "ziel": "yapay zeka ajansı",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Agent",
+    "ziel": "yapay zeka ajanı",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Chatbot",
+    "ziel": "yapay zeka chatbot",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Telefonassistent",
+    "ziel": "yapay zeka telefon asistanı",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Automatisierung",
+    "ziel": "otomasyon",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Dashboard",
+    "ziel": "dashboard (yönetim paneli)",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Leadgenerierung",
+    "ziel": "lead generation (müşteri adayı bulma)",
+    "typ": "Keyword",
+    "hinweis": "Anglizismus wird gesucht"
+   },
+   {
+    "de": "Firmenliste",
+    "ziel": "firma listesi",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Bewertungs-Signale",
+    "ziel": "yorum sinyalleri",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Kostenloses Erstgespräch",
+    "ziel": "ücretsiz ön görüşme",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Angebot (Preisangebot)",
+    "ziel": "teklif",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "netto zzgl. MwSt.",
+    "ziel": "net, KDV (MwSt.) hariç",
+    "typ": "Pflichtformel",
+    "hinweis": "deutsche MwSt., nicht türkische KDV-Sätze nennen"
+   },
+   {
+    "de": "Für Unternehmen",
+    "ziel": "yalnızca işletmeler için",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Mo–So, 24 Stunden erreichbar",
+    "ziel": "haftanın 7 günü, 24 saat ulaşılabilir",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Projekt anfragen",
+    "ziel": "proje talebi gönderin",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Referenzen",
+    "ziel": "referanslar",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Handwerk",
+    "ziel": "zanaat / el işçiliği (bei Bau: inşaat)",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Gastronomie",
+    "ziel": "gastronomi / restoran",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KMU",
+    "ziel": "KOBİ",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Impressum",
+    "ziel": "Impressum (künye)",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Datenschutz / DSGVO",
+    "ziel": "gizlilik politikası / GDPR (DSGVO)",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Ruhrgebiet",
+    "ziel": "Ruhr bölgesi",
+    "typ": "Ort",
+    "hinweis": ""
+   },
+   {
+    "de": "Beratung in Ihrer Sprache",
+    "ziel": "kendi dilinizde danışmanlık",
+    "typ": "Pflichtformel",
+    "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der telefon asistanı jede Sprache spricht."
+   }
+  ],
+  "prompt": "Übersetze aus dem Deutschen ins Türkisch für Unternehmer (B2B). Schreibe so, wie ein muttersprachlicher Texter einer Agentur schreibt, nicht wörtlich. Halte dich strikt an das beigefügte Glossar und an die Liste 'Nicht verwenden'. Anrede: 'siz' (höflich, Standard im Geschäftsleben). Marken- und Produktnamen nie übersetzen. Preise, Zahlen und E-Mail-Adressen unverändert übernehmen. Keine Werbefloskeln, keine Übertreibungen, kurze Sätze."
+ }
+}
