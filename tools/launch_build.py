@@ -21,7 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = 'https://projektex.de'
 
 # Nicht öffentlich: Repo-, Werkzeug- und Doku-Dateien, interne Vorschauen
-EXCLUDE_PREFIX = ('.github/', 'docs/', 'tools/', 'tests/', 'node_modules/', 'steak-seite/', 'hq-showcase/',
+EXCLUDE_PREFIX = ('.github/', 'docs/', 'tools/', 'tests/', 'i18n/',  # i18n/: Quellen, Glossare, Prüfskripte der Sprachversionen (WS-29), nicht öffentlich
+                  'node_modules/', 'steak-seite/', 'hq-showcase/',
                   # interne Vorschauen/Werkzeuge (nicht von öffentlichen Seiten verlinkt, Vollcheck 17.11.2026)
                   'agentur/', 'vorschau/rechtspruefung/', 'vorschau/projektex-bestellprozess/', 'vorschau/cursory/',
                   'vorschau/jonas-tempo/', 'vorschau/stimmen-frau/', 'vorschau/agenturfilm-social/', 'vorschau/orbit/')
