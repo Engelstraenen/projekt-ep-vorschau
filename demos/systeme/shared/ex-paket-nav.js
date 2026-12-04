@@ -432,12 +432,13 @@
             clearTimeout(t);
             wrap.querySelectorAll(".ex-dd.on").forEach((d) => d !== dd && d.classList.remove("on"));
             wrap.querySelectorAll(".ex-tw.open").forEach((d) => d !== tw && d.classList.remove("open"));
+            if (!dd.classList.contains("on")) dd._openedAt = Date.now();
             dd.classList.add("on");
             tw.classList.add("open");
             place();
           };
           const close = () => { t = setTimeout(() => { dd.classList.remove("on"); tw.classList.remove("open"); }, 140); };
-          caret.addEventListener("click", (e) => { e.stopPropagation(); dd.classList.contains("on") ? (dd.classList.remove("on"), tw.classList.remove("open")) : open(); });
+          caret.addEventListener("click", (e) => { e.stopPropagation(); /* gerade per Hover geöffnet: Klick lässt das Menü offen statt es sofort wieder zu schließen */ dd.classList.contains("on") && Date.now() - (dd._openedAt || 0) > 600 ? (dd.classList.remove("on"), tw.classList.remove("open")) : open(); });
           if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
             tw.addEventListener("mouseenter", open);
             tw.addEventListener("mouseleave", close);
