@@ -1,0 +1,39 @@
+# PROJEKT EX
+
+> Webdesign-Agentur aus Ratingen für Websites, SEO, KI-Assistenten, Automatisierung und Design. Das Angebot richtet sich ausschließlich an Unternehmen.
+
+PROJEKT EX ist eine Marke der Engelstränen UG (haftungsbeschränkt) i. G. mit Sitz in der Gothaerstr. 31, 40880 Ratingen. Kundinnen und Kunden schreiben an kontakt@projektex.de oder rufen +49 1520 4388945 an; am Telefon antwortet ein KI-Assistent. Erreichbarkeit: Mo–So, 24 Stunden. Das Erstgespräch ist kostenlos.
+
+Diese Datei beschreibt nur öffentliche Angaben der Website https://projektex.de/. Demos und Mustermarken auf der Website sind fiktiv und keine Kundenreferenzen.
+
+## Leistungen
+
+- [Websites](https://projektex.de/leistungen/websites): Firmenwebsites, Online-Shops und interaktive Websites, inklusive Domain, Hosting und Betreuung.
+- [SEO & Sichtbarkeit](https://projektex.de/leistungen/seo): Suchmaschinenoptimierung, inklusive lokaler Suche und Sichtbarkeit in Chat-Assistenten.
+- [Systeme & Dashboards](https://projektex.de/leistungen/systeme): Warenwirtschaft, Personalwirtschaft und interaktive Dashboards.
+- [Automatisierung & Chatbots](https://projektex.de/leistungen/automatisierung-chatbots): Prozessautomatisierung sowie Chat-Assistenten für Website und Team.
+- [KI-Telefonassistent](https://projektex.de/leistungen/ki-telefonassistent): Anrufe annehmen, Fragen beantworten, an das Firmentelefon weiterleiten.
+- [App Design](https://projektex.de/leistungen/apps): App Design und Entwicklung für Handy und Browser.
+- [Bewertungs-Löschservice](https://projektex.de/leistungen/bewertungs-loeschservice): Prüfung einzelner Bewertungen und Meldung bei Regelverstößen. Sachliche Kritik bleibt erlaubt.
+- [Werbeclips](https://projektex.de/leistungen/werbeclips): Werbefilme, Motion Design und Social Ads.
+- [Ads-Management](https://projektex.de/leistungen/ads-management): Betreuung von Anzeigen auf Instagram, Facebook, TikTok und Google. Das Mediabudget zahlen Auftraggeber direkt an die Plattformen.
+- [Newsletter-Marketing](https://projektex.de/leistungen/newsletter-marketing): Aufbau, Texte, Versand und Automationen.
+- [Logo Design](https://projektex.de/leistungen/logo-design): Logo und Corporate Design.
+- [Print Design](https://projektex.de/leistungen/print-design): Flyer, Etiketten und Fahrzeugfolien.
+- [Merch-Produktion](https://projektex.de/leistungen/merch): Merch-Produktion.
+- [Räume & Visualisierung](https://projektex.de/leistungen/visualisierung): Visualisierung für Interior, Garten und Immobilien.
+- [Game Design](https://projektex.de/leistungen/games): Spiele entwickeln lassen.
+- [Individuelle Aufträge](https://projektex.de/leistungen/individuelle-auftraege): Digitale Lösungen nach Maß.
+
+## Orientierung
+
+- [Ablauf](https://projektex.de/prozess): Nach der Anfrage ein kurzes Gespräch, danach Moodboards, anschließend Umsetzung.
+- [FAQ](https://projektex.de/faq): Häufige Fragen zu Ablauf und Leistungen.
+- [Preise](https://projektex.de/preise): Öffentliche Preisübersicht. Verbindliche Beträge stehen im jeweiligen Angebot.
+
+## Kontakt und Anbieter
+
+- [Kontakt](https://projektex.de/kontakt): kundenbezogene Anfragen an kontakt@projektex.de, Telefon +49 1520 4388945
+- [Impressum](https://projektex.de/impressum)
+- [Datenschutz](https://projektex.de/datenschutz)
+- [Rechtliches](https://projektex.de/rechtliches)
