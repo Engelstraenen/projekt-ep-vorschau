@@ -45,3 +45,10 @@
   .mega-langs a { display: inline-block; padding: 6px 11px; border-radius: 999px; border: 1px solid #D2D2D7; font-size: 13.5px; letter-spacing: 0; }
   .mega-langs a[aria-current] { border-color: #0071E3; color: #0071E3; font-weight: 600; }
 }
+
+/* RTL: Elemente, die per negativem left versteckt sind, würden in RTL eine seitliche Scrollfläche erzeugen */
+[dir="rtl"] .skip { left: auto; right: -999px; }
+[dir="rtl"] .skip:focus { right: 8px; }
+[dir="rtl"] form.contact .hp { left: auto; right: -10000px; }
+/* FAQ-Stile der Seite (details mit Trennlinie) nicht auf den Sprachumschalter anwenden */
+.lang-switch { border: 0 !important; margin: 0 !important; padding: 0 !important; background: none !important; }

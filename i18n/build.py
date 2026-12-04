@@ -75,7 +75,7 @@ def render_html(T, code, seite):
             a, bl, c = (esc(x) for x in h['home_h1']); out['home_h1'] = f'<h1>{a}<span class="blue">{bl}</span>{c}</h1>'
         a, ln, c = (esc(x) for x in h['home_lead'])
         kw = T.get('ui', {}).get('lead_kw')
-        if kw: a = esc(kw) + ' ' + a
+        if kw: a = esc(kw) + ('' if code in ('zh', 'ja') else ' ') + a
         out['home_lead'] = f'<p class="lead">{a}<a href="/webdesign-ratingen">{ln}</a>{c}</p>'
     if seite == 'preise':
         out['preise_h1'] = f'<h1>{esc(h1 or h.get("preise_h1", ""))}</h1>'
