@@ -268,6 +268,7 @@
     { id: "weitere", label: "Weitere", menuOnly: true, sub: [
       { t: "Laden", d: "Bestellungen und Retouren des Shops", legacy: "dashboard", href: dashHref },
       { t: "Social Media", d: "Kanäle, Beiträge, Werbung", legacy: "social", href: root3d + "?style=A#social" },
+      { t: "Marktplatz-Hub", d: "Produkte einmal anlegen, auf Amazon, eBay & Co. verkaufen", mp: true, href: root3d + "?style=A&raum=marktplatz" },
       { t: "Bots & Assistenten", d: "Was die KI-Assistenten erledigen", legacy: "bots", href: onBotsPage ? "./" : "../bots/" }
     ] }
   ];
@@ -354,6 +355,14 @@
           e.preventDefault();
           if (window.paketstadt.halle(spec.cid, spec.key)) { setActive(wrapRef, gid); return; }
         }
+        plainGo(e, a, gid);
+        return;
+      }
+      if (spec.mp) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+        closeMenus();
+        const P = window.paketstadt, s = P && P.state && P.state();
+        if (inPaket3d && window.__mpOpen && s && !s.stage && s.view === "stadt" && !s.fenster) { e.preventDefault(); window.__mpOpen(); return; }
         plainGo(e, a, gid);
         return;
       }
