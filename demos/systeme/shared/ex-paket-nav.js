@@ -249,8 +249,9 @@
     ] },
     { id: "logistik", label: "Einkauf & Logistik", cid: "logistik", sub: [
       { t: "Einkauf", d: "Bestellungen und Lieferanten", key: "einkauf" },
-      { t: "Fuhrpark", d: "Fahrzeuge und Fahrer", key: "fuhrpark" },
-      { t: "Touren", d: "Lieferungen auf der Route", key: "touren" }
+      { t: "Lager", d: "Bestände, Wareneingang, Kommissionierung", key: "lagerstation" },
+      { t: "Fuhrpark", d: "Fahrzeuge, Kosten je km, Abschreibung", key: "fuhrpark" },
+      { t: "Touren", d: "Live-Karte mit Stopps und Ankunftszeit", key: "touren" }
     ] },
     { id: "produktion", label: "Produktion", cid: "fertigung", sub: [
       { t: "PPS / MES", d: "Maschinen und Aufträge laufen", key: "pps" },
