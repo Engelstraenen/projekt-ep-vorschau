@@ -1,0 +1,487 @@
+{
+ "sprache": "nl",
+ "marke": {
+  "name": "PROJEKT EX",
+  "regel": "Nie übersetzen, nie transliterieren, immer in Großbuchstaben mit Leerzeichen: PROJEKT EX.",
+  "verboten": [
+   "Projekt EX",
+   "Projekt Ex",
+   "PROJECT EX",
+   "Project EX",
+   "PROJEKTEX",
+   "PROJET EX",
+   "プロジェクトEX",
+   "项目EX",
+   "프로젝트 EX",
+   "ПРОЕКТ EX",
+   "Проект EX",
+   "مشروع EX"
+  ]
+ },
+ "anrede": "je/jij (informeel, zoals de Duitse site met ihr/du); formulieren in de gebiedende wijs zonder 'u'.",
+ "tonregeln": [
+  "Kurz: ein Gedanke pro Satz, Kundentexte so kurz wie im Deutschen oder kürzer.",
+  "Konkret: Leistungen, Zahlen und Ergebnisse nennen statt Versprechen.",
+  "Keine Übertreibung, keine Superlative, keine KI-Floskeln (siehe verbotene_floskeln).",
+  "Preise exakt wie auf der deutschen Seite, netto, nur das Zahlenformat der Sprache.",
+  "Kort en zakelijk-vriendelijk, zoals Nederlandse bureaus schrijven. Geen superlatieven, geen Engelse buzzwords waar een gewoon Nederlands woord bestaat."
+ ],
+ "begriffe": {
+  "Website": "website",
+  "Landingpage": "landingspagina",
+  "Scrollytelling": "scrollytelling",
+  "Leadgenerierung": "leadgeneratie",
+  "Performance-Marketing": "performance marketing",
+  "SEO": "SEO",
+  "KI-Agent": "AI-agent",
+  "KI-Telefonassistent": "AI-telefoonassistent",
+  "Werbeclips": "reclameclips",
+  "Ads-Management": "advertentiebeheer",
+  "Newsletter-Marketing": "nieuwsbriefmarketing",
+  "Logo Design": "logo-ontwerp",
+  "Print Design": "printontwerp",
+  "Merch-Produktion": "merchproductie",
+  "Visualisierung": "visualisatie",
+  "Bewertungs-Löschservice": "reviewverwijderservice",
+  "Dashboard": "dashboard",
+  "Warenwirtschaft": "voorraadbeheer",
+  "Kostenloses Erstgespräch": "gratis kennismakingsgesprek",
+  "Moodboard": "moodboard",
+  "Projekt-Tracking": "projecttracking",
+  "Kennenlernpreis": "kennismakingsprijs",
+  "Eröffnungsangebot": "openingsaanbod",
+  "netto": "netto",
+  "zzgl. MwSt.": "excl. btw",
+  "pro Monat": "per maand",
+  "Mindestlaufzeit": "minimale looptijd",
+  "Einrichtungsgebühr": "opstartkosten",
+  "Potenzialfinder": "potentieelfinder",
+  "Ad Creatives": "ad creatives",
+  "Funnel": "funnel",
+  "PROJEKT EX": "PROJEKT EX",
+  "Website erstellen lassen": "website laten maken",
+  "Webdesign-Agentur": "webdesign bureau / websitebureau",
+  "Online-Shop": "webshop",
+  "Domain, Hosting": "domein, hosting",
+  "Betreuung / Wartung": "onderhoud",
+  "App entwickeln lassen": "app laten maken",
+  "App-Entwicklung": "app-ontwikkeling",
+  "KI": "AI",
+  "KI-Agentur": "AI agency / AI-bureau",
+  "KI-Chatbot": "AI-chatbot",
+  "Automatisierung": "automatisering",
+  "Firmenliste": "bedrijfslijst",
+  "Bewertungs-Signale": "review-signalen",
+  "Angebot (Preisangebot)": "offerte",
+  "netto zzgl. MwSt.": "excl. btw",
+  "Für Unternehmen": "voor bedrijven",
+  "Mo–So, 24 Stunden erreichbar": "ma–zo 24 uur bereikbaar",
+  "Projekt anfragen": "project aanvragen",
+  "Referenzen": "referenties",
+  "Branche": "branche",
+  "Handwerk": "bouw en ambacht",
+  "Gastronomie": "horeca",
+  "Mittelstand / KMU": "mkb",
+  "Impressum": "Impressum (colofon)",
+  "Datenschutz / DSGVO": "privacyverklaring / AVG",
+  "Ratingen, Düsseldorf, NRW": "Ratingen, Düsseldorf, NRW (Noordrijn-Westfalen)",
+  "Beratung in Ihrer Sprache": "advies in je eigen taal"
+ },
+ "feste_formulierungen": {
+  "Leistungen": "Diensten",
+  "Prozess": "Werkwijze",
+  "Branchen": "Branches",
+  "Preise": "Prijzen",
+  "Kontakt": "Contact",
+  "Projekt starten": "Project starten",
+  "Anfrage senden": "Aanvraag versturen",
+  "Kostenloses Erstgespräch anfragen": "Gratis kennismakingsgesprek aanvragen",
+  "{n} € zzgl. MwSt.": "€ {n} excl. btw",
+  "{n} € / Monat zzgl. MwSt.": "€ {n} / maand excl. btw",
+  "ab {n} € zzgl. MwSt.": "vanaf € {n} excl. btw"
+ },
+ "preisformat": "€ 1.290 (euroteken vooraan, punt als duizendtalscheiding)",
+ "verbotene_floskeln": [
+  "in de huidige digitale wereld",
+  "in het digitale tijdperk",
+  "naadloos",
+  "ontketenen",
+  "ontketen",
+  "revolutionair",
+  "naar een hoger niveau",
+  "next level",
+  "game changer",
+  "baanbrekend",
+  "duik in",
+  "ongeëvenaard"
+ ],
+ "verbotene_floskeln_de_vorlage": [
+  "In der heutigen digitalen Welt",
+  "nahtlos",
+  "entfesseln",
+  "revolutionär",
+  "auf das nächste Level",
+  "Game-Changer",
+  "bahnbrechend",
+  "eintauchen",
+  "unvergleichlich"
+ ],
+ "pruefbegriffe": {
+  "Leadgenerierung": "leadgeneratie",
+  "Newsletter-Marketing": "nieuwsbriefmarketing",
+  "Ads-Management": "advertentiebeheer",
+  "Werbeclips": "reclameclips",
+  "Kennenlernpreis": "kennismakingsprijs",
+  "Eröffnungsangebot": "openingsaanbod",
+  "zzgl. MwSt.": "excl. btw",
+  "Mindestlaufzeit": "minimale looptijd",
+  "Einrichtungsgebühr": "opstartkosten",
+  "Bewertungs-Löschservice": "reviewverwijderservice",
+  "Potenzialfinder": "potentieelfinder"
+ },
+ "seo_keywords": [
+  "webdesign bureau",
+  "website laten maken",
+  "ai agency",
+  "ai chatbot laten maken",
+  "duitse website maken",
+  "webdesign düsseldorf",
+  "professionele website laten maken",
+  "website laten maken voor mijn bedrijf",
+  "webshop laten maken",
+  "website laten maken prijzen",
+  "website laten maken tarieven",
+  "app laten maken kosten",
+  "wat kost een website per maand",
+  "düsseldorf webdesign agentur",
+  "webdesign duitsland",
+  "website laten maken düsseldorf",
+  "projektex contact",
+  "offerte website aanvragen",
+  "ai telefonist",
+  "ai telefoniste",
+  "ai telefooncentrale",
+  "ai telefoongesprekken",
+  "ai telefonie",
+  "ai bureau",
+  "ai agency nederland",
+  "ai in bedrijfsleven",
+  "ai implementatie",
+  "chatbot laten maken",
+  "ai chatbot voor klantenservice",
+  "chatbot nederlands",
+  "ai chatbot voor bedrijven",
+  "app laten maken",
+  "web app laten maken",
+  "een app laten maken",
+  "ai app laten maken",
+  "wat kost een website",
+  "website laten maken kosten",
+  "gemiddelde kosten website laten maken",
+  "wat kost een website per jaar",
+  "website voorbeelden",
+  "webdesign voorbeelden",
+  "portfolio webdesign bureau",
+  "leadgeneratie",
+  "leadgeneratie b2b",
+  "leadgeneratie bureau",
+  "leadgeneratie uitbesteden",
+  "leadgeneratie bedrijf"
+ ],
+ "_seo_keywords_hinweis": "Aus seo-texte.json und woerterbuch-<code>.json (SEO & SICHTBARKEIT). Title, Meta, H1, H2 kommen 1:1 aus seo-texte.json.",
+ "seo_woerterbuch": {
+  "quelle": "/workspace/seo/mehrsprachig/woerterbuch-nl.json (SEO & SICHTBARKEIT, 04.12.2026)",
+  "anrede": "'je/jij' (unter NL-Agenturen Standard, passt zum deutschen 'ihr'). Kein 'u', außer im Impressum-/Rechtskontext. Flämische Nutzer verstehen 'je' problemlos.",
+  "formate": "Datum 4 december 2026 bzw. 04-12-2026; Zahlen 1.250,50; Währung € 1.250 (Euro-Zeichen vor der Zahl mit Leerzeichen); Uhrzeit 24-uurs; 'excl. btw' statt 'zzgl. MwSt.'; Wochentage 'ma–zo'.",
+  "nie_uebersetzen": [
+   "PROJEKT EX",
+   "Engelstränen UG",
+   "projektex.de",
+   "kontakt@projektex.de",
+   "NOCTRA",
+   "WERKAKTE",
+   "NOVA",
+   "Ofen & Olive",
+   "FLUTLICHT 27",
+   "Golfclub Hohe Weide",
+   "PHYSIO KERN",
+   "SHK KRONE",
+   "FELD & PARTNER",
+   "Google",
+   "WhatsApp",
+   "SEO",
+   "NRW"
+  ],
+  "nicht_verwenden": [
+   {
+    "nicht": "agentschap",
+    "stattdessen": "bureau",
+    "grund": "Agentschap = Behörde"
+   },
+   {
+    "nicht": "naadloos / ontgrendel / til je bedrijf naar een hoger niveau",
+    "stattdessen": "konkret sagen, was passiert",
+    "grund": "KI-typische Floskeln"
+   },
+   {
+    "nicht": "Wij zijn gepassioneerd over ...",
+    "stattdessen": "direkt mit dem Nutzen anfangen",
+    "grund": "Werbe-Floskel"
+   },
+   {
+    "nicht": "u / uw (in Werbetexten)",
+    "stattdessen": "je / jouw",
+    "grund": "zu förmlich, passt nicht zur Marke"
+   },
+   {
+    "nicht": "kunstmatige intelligentie (in Überschriften)",
+    "stattdessen": "AI",
+    "grund": "zu lang, wird so nicht gesucht"
+   },
+   {
+    "nicht": "online winkel",
+    "stattdessen": "webshop",
+    "grund": "wörtlich übersetzt"
+   },
+   {
+    "nicht": "Duits-stijl samengestelde woorden (z. B. 'websitebouwbureauoplossing')",
+    "stattdessen": "kurze Wortgruppen",
+    "grund": "Germanismus"
+   },
+   {
+    "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+    "stattdessen": "nicht erwähnen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Muttersprachler-Lektorat inklusive",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   }
+  ],
+  "glossar": [
+   {
+    "de": "PROJEKT EX",
+    "ziel": "PROJEKT EX",
+    "typ": "Marke",
+    "hinweis": "nie übersetzen, immer Großbuchstaben"
+   },
+   {
+    "de": "Website erstellen lassen",
+    "ziel": "website laten maken",
+    "typ": "Keyword",
+    "hinweis": "nicht 'website laten creëren'"
+   },
+   {
+    "de": "Webdesign-Agentur",
+    "ziel": "webdesign bureau / websitebureau",
+    "typ": "Keyword",
+    "hinweis": "'agentschap' ist Behörde – nie verwenden"
+   },
+   {
+    "de": "Website",
+    "ziel": "website",
+    "typ": "Fachbegriff",
+    "hinweis": "de website"
+   },
+   {
+    "de": "Online-Shop",
+    "ziel": "webshop",
+    "typ": "Fachbegriff",
+    "hinweis": "nicht 'online winkel'"
+   },
+   {
+    "de": "Landingpage",
+    "ziel": "landingspagina",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Domain, Hosting",
+    "ziel": "domein, hosting",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Betreuung / Wartung",
+    "ziel": "onderhoud",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "App entwickeln lassen",
+    "ziel": "app laten maken",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "App-Entwicklung",
+    "ziel": "app-ontwikkeling",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KI",
+    "ziel": "AI",
+    "typ": "Fachbegriff",
+    "hinweis": "in NL ist 'AI' üblicher als 'KI'"
+   },
+   {
+    "de": "KI-Agentur",
+    "ziel": "AI agency / AI-bureau",
+    "typ": "Keyword",
+    "hinweis": "Suchende tippen 'ai agency'"
+   },
+   {
+    "de": "KI-Agent",
+    "ziel": "AI-agent",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Chatbot",
+    "ziel": "AI-chatbot",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Telefonassistent",
+    "ziel": "AI-telefonist",
+    "typ": "Keyword",
+    "hinweis": "'telefoonassistent' wird kaum gesucht"
+   },
+   {
+    "de": "Automatisierung",
+    "ziel": "automatisering",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Dashboard",
+    "ziel": "dashboard",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Leadgenerierung",
+    "ziel": "leadgeneratie",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Firmenliste",
+    "ziel": "bedrijfslijst",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Bewertungs-Signale",
+    "ziel": "review-signalen",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Kostenloses Erstgespräch",
+    "ziel": "gratis kennismaking(sgesprek)",
+    "typ": "Fachbegriff",
+    "hinweis": "nicht 'gratis eerste gesprek'"
+   },
+   {
+    "de": "Moodboard",
+    "ziel": "moodboard",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Angebot (Preisangebot)",
+    "ziel": "offerte",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "netto zzgl. MwSt.",
+    "ziel": "excl. btw",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Für Unternehmen",
+    "ziel": "voor bedrijven",
+    "typ": "Pflichtformel",
+    "hinweis": "Angebot nur B2B"
+   },
+   {
+    "de": "Mo–So, 24 Stunden erreichbar",
+    "ziel": "ma–zo 24 uur bereikbaar",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Projekt anfragen",
+    "ziel": "project aanvragen",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Referenzen",
+    "ziel": "referenties",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Branche",
+    "ziel": "branche",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Handwerk",
+    "ziel": "bouw en ambacht",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Gastronomie",
+    "ziel": "horeca",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Mittelstand / KMU",
+    "ziel": "mkb",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Impressum",
+    "ziel": "Impressum (colofon)",
+    "typ": "Rechtsbegriff",
+    "hinweis": "deutsches Wort stehen lassen, ggf. '(colofon)'"
+   },
+   {
+    "de": "Datenschutz / DSGVO",
+    "ziel": "privacyverklaring / AVG",
+    "typ": "Rechtsbegriff",
+    "hinweis": "DSGVO heißt in NL AVG"
+   },
+   {
+    "de": "Ratingen, Düsseldorf, NRW",
+    "ziel": "Ratingen, Düsseldorf, NRW (Noordrijn-Westfalen)",
+    "typ": "Ort",
+    "hinweis": "Ortsnamen deutsch lassen"
+   },
+   {
+    "de": "Beratung in Ihrer Sprache",
+    "ziel": "advies in je eigen taal",
+    "typ": "Pflichtformel",
+    "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der AI-telefonist jede Sprache spricht."
+   }
+  ],
+  "prompt": "Übersetze aus dem Deutschen ins Niederländisch für Unternehmer (B2B). Schreibe so, wie ein muttersprachlicher Texter einer Agentur schreibt, nicht wörtlich. Halte dich strikt an das beigefügte Glossar und an die Liste 'Nicht verwenden'. Anrede: 'je/jij' (unter NL-Agenturen Standard, passt zum deutschen 'ihr'). Marken- und Produktnamen nie übersetzen. Preise, Zahlen und E-Mail-Adressen unverändert übernehmen. Keine Werbefloskeln, keine Übertreibungen, kurze Sätze."
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "sprache": "ar",
+ "marke": {
+  "name": "PROJEKT EX",
+  "regel": "Nie übersetzen, nie transliterieren, immer in Großbuchstaben mit Leerzeichen: PROJEKT EX.",
+  "verboten": [
+   "Projekt EX",
+   "Projekt Ex",
+   "PROJECT EX",
+   "Project EX",
+   "PROJEKTEX",
+   "PROJET EX",
+   "プロジェクトEX",
+   "项目EX",
+   "프로젝트 EX",
+   "ПРОЕКТ EX",
+   "Проект EX",
+   "مشروع EX"
+  ]
+ },
+ "anrede": "العربية الفصحى المعاصرة، مخاطبة بصيغة الجمع المهذّبة (تواصلوا، احصلوا) لتشمل الجميع.",
+ "tonregeln": [
+  "Kurz: ein Gedanke pro Satz, Kundentexte so kurz wie im Deutschen oder kürzer.",
+  "Konkret: Leistungen, Zahlen und Ergebnisse nennen statt Versprechen.",
+  "Keine Übertreibung, keine Superlative, keine KI-Floskeln (siehe verbotene_floskeln).",
+  "Preise exakt wie auf der deutschen Seite, netto, nur das Zahlenformat der Sprache.",
+  "جمل قصيرة وواضحة بالفصحى المعاصرة، دون مبالغة أو عبارات تسويقية رنانة. الأرقام والأسعار بأرقام غربية."
+ ],
+ "begriffe": {
+  "Website": "موقع إلكتروني",
+  "Landingpage": "صفحة هبوط",
+  "Scrollytelling": "السرد بالتمرير",
+  "Leadgenerierung": "توليد العملاء المحتملين",
+  "Performance-Marketing": "التسويق القائم على الأداء",
+  "SEO": "SEO",
+  "KI-Agent": "وكيل ذكاء اصطناعي",
+  "KI-Telefonassistent": "مساعد هاتفي بالذكاء الاصطناعي",
+  "Werbeclips": "مقاطع إعلانية",
+  "Ads-Management": "إدارة الإعلانات",
+  "Newsletter-Marketing": "التسويق بالنشرات البريدية",
+  "Logo Design": "تصميم الشعار",
+  "Print Design": "تصميم المطبوعات",
+  "Merch-Produktion": "إنتاج المنتجات الترويجية",
+  "Visualisierung": "التصوّر المرئي",
+  "Bewertungs-Löschservice": "خدمة حذف التقييمات",
+  "Dashboard": "لوحة معلومات",
+  "Warenwirtschaft": "إدارة المخزون",
+  "Kostenloses Erstgespräch": "استشارة أولى مجانية",
+  "Moodboard": "لوحة إلهام",
+  "Projekt-Tracking": "تتبّع المشروع",
+  "Kennenlernpreis": "سعر التعارف",
+  "Eröffnungsangebot": "عرض الافتتاح",
+  "netto": "صافٍ",
+  "zzgl. MwSt.": "دون ضريبة القيمة المضافة (MwSt.)",
+  "pro Monat": "شهريًا",
+  "Mindestlaufzeit": "الحد الأدنى لمدة العقد",
+  "Einrichtungsgebühr": "رسوم الإعداد",
+  "Potenzialfinder": "مكتشف الإمكانات",
+  "Ad Creatives": "تصاميم إعلانية",
+  "Funnel": "مسار التحويل",
+  "PROJEKT EX": "PROJEKT EX",
+  "Website erstellen lassen": "تصميم موقع إلكتروني",
+  "Webdesign-Agentur": "شركة تصميم مواقع",
+  "Online-Shop": "متجر إلكتروني",
+  "Domain, Hosting": "الدومين (اسم النطاق)، الاستضافة",
+  "Betreuung": "الدعم والصيانة",
+  "App-Entwicklung": "تطوير تطبيقات / برمجة تطبيقات",
+  "KI": "الذكاء الاصطناعي",
+  "KI-Agentur": "وكالة ذكاء اصطناعي",
+  "KI-Chatbot": "شات بوت ذكاء اصطناعي",
+  "Automatisierung": "أتمتة",
+  "Firmenliste": "قائمة شركات",
+  "Bewertungs-Signale": "إشارات التقييمات",
+  "Angebot (Preisangebot)": "عرض سعر",
+  "netto zzgl. MwSt.": "صافية دون ضريبة القيمة المضافة (MwSt.)",
+  "Für Unternehmen": "للشركات فقط",
+  "Mo–So, 24 Stunden erreichbar": "متاحون طوال أيام الأسبوع على مدار 24 ساعة",
+  "Projekt anfragen": "اطلب مشروعك",
+  "Referenzen": "أعمالنا",
+  "Handwerk": "الحرف (Bau: البناء والتشطيب)",
+  "Gastronomie": "المطاعم والمقاهي",
+  "KMU": "الشركات الصغيرة والمتوسطة",
+  "Impressum": "Impressum (بيانات الناشر)",
+  "Datenschutz / DSGVO": "سياسة الخصوصية / اللائحة العامة لحماية البيانات (DSGVO)",
+  "Ratingen / Düsseldorf / Ruhrgebiet / NRW": "راتينغن / دوسلدورف / منطقة الرور / ولاية شمال الراين وستفاليا (NRW)",
+  "Beratung in Ihrer Sprache": "استشارة بلغتك"
+ },
+ "feste_formulierungen": {
+  "Leistungen": "الخدمات",
+  "Prozess": "طريقة العمل",
+  "Branchen": "القطاعات",
+  "Preise": "الأسعار",
+  "Kontakt": "تواصل معنا",
+  "Projekt starten": "ابدأوا مشروعكم",
+  "Anfrage senden": "إرسال الطلب",
+  "Kostenloses Erstgespräch anfragen": "اطلبوا استشارة أولى مجانية",
+  "{n} € zzgl. MwSt.": "{n} € غير شامل الضريبة",
+  "{n} € / Monat zzgl. MwSt.": "{n} € شهريًا غير شامل الضريبة",
+  "ab {n} € zzgl. MwSt.": "ابتداءً من {n} € غير شامل الضريبة"
+ },
+ "preisformat": "1,290 € (أرقام غربية، فاصلة للآلاف) + غير شامل الضريبة",
+ "verbotene_floskeln": [
+  "في عالمنا الرقمي اليوم",
+  "في العالم الرقمي اليوم",
+  "في العصر الرقمي",
+  "بسلاسة تامة",
+  "سلس",
+  "أطلق العنان",
+  "أطلقوا العنان",
+  "ثوري",
+  "المستوى التالي",
+  "نقلة نوعية",
+  "لا مثيل له"
+ ],
+ "verbotene_floskeln_de_vorlage": [
+  "In der heutigen digitalen Welt",
+  "nahtlos",
+  "entfesseln",
+  "revolutionär",
+  "auf das nächste Level",
+  "Game-Changer",
+  "bahnbrechend",
+  "eintauchen",
+  "unvergleichlich"
+ ],
+ "pruefbegriffe": {
+  "Leadgenerierung": "توليد العملاء المحتملين",
+  "Newsletter-Marketing": "التسويق بالنشرات البريدية",
+  "Ads-Management": "إدارة الإعلانات",
+  "Werbeclips": "مقاطع إعلانية",
+  "Kennenlernpreis": "سعر التعارف",
+  "Eröffnungsangebot": "عرض الافتتاح",
+  "zzgl. MwSt.": "دون ضريبة القيمة المضافة",
+  "Mindestlaufzeit": "الحد الأدنى لمدة العقد",
+  "Einrichtungsgebühr": "رسوم الإعداد",
+  "Bewertungs-Löschservice": "خدمة حذف التقييمات",
+  "Potenzialfinder": "مكتشف الإمكانات"
+ },
+ "seo_keywords": [
+  "تصميم مواقع في ألمانيا",
+  "شركة تصميم مواقع",
+  "تصميم مواقع الكترونية",
+  "تطوير تطبيقات الجوال",
+  "شات بوت ذكاء اصطناعي",
+  "شركة تصميم مواقع في المانيا",
+  "تصميم موقع شركة",
+  "برمجة مواقع",
+  "تصميم مواقع الويب",
+  "سعر تصميم موقع الكتروني",
+  "تكلفة تصميم موقع الكتروني",
+  "اسعار تصميم المواقع",
+  "تصميم مواقع دوسلدورف",
+  "دوسلدورف المانيا",
+  "webdesign düsseldorf",
+  "projektex اتصل بنا",
+  "طلب عرض سعر موقع",
+  "رد آلي على المكالمات",
+  "رد آلي للمكالمات",
+  "مساعد صوتي ذكي",
+  "الرد على المكالمات تلقائيا",
+  "وكالة ذكاء اصطناعي",
+  "حلول الذكاء الاصطناعي للشركات",
+  "أتمتة الأعمال",
+  "شات بوت عربي",
+  "شات بوت للمواقع",
+  "برمجة تطبيقات الجوال",
+  "تطوير تطبيقات الويب",
+  "برمجة تطبيقات الهواتف الذكية",
+  "سعر تصميم موقع ووردبريس",
+  "نماذج مواقع شركات",
+  "أمثلة مواقع إلكترونية",
+  "توليد العملاء المحتملين",
+  "lead generation"
+ ],
+ "_seo_keywords_hinweis": "Aus seo-texte.json und woerterbuch-<code>.json (SEO & SICHTBARKEIT). Title, Meta, H1, H2 kommen 1:1 aus seo-texte.json.",
+ "seo_woerterbuch": {
+  "quelle": "/workspace/seo/mehrsprachig/woerterbuch-ar.json (SEO & SICHTBARKEIT, 04.12.2026)",
+  "anrede": "Hocharabisch (فصحى), höflich-neutral; direkte Ansprache in der 2. Person ist üblich ('شركتك'), ohne Dialekt.",
+  "formate": "Datum 4 ديسمبر 2026 (in DE üblicher als كانون الأول); westliche Ziffern 0–9 verwenden (in DE/Maghreb verbreitet, Google indexiert beides); Währung 1.250 € ; 'دون ضريبة القيمة المضافة (MwSt.)'; RTL: lateinische Wörter (PROJEKT EX, E-Mail) in <bdi> oder dir=ltr-Span einbetten, damit Satzzeichen nicht springen.",
+  "nie_uebersetzen": [
+   "PROJEKT EX",
+   "Engelstränen UG",
+   "projektex.de",
+   "kontakt@projektex.de",
+   "NOCTRA",
+   "WERKAKTE",
+   "NOVA",
+   "Ofen & Olive",
+   "FLUTLICHT 27",
+   "Golfclub Hohe Weide",
+   "PHYSIO KERN",
+   "SHK KRONE",
+   "FELD & PARTNER",
+   "Google",
+   "WhatsApp",
+   "SEO",
+   "NRW"
+  ],
+  "nicht_verwenden": [
+   {
+    "nicht": "Dialekt (z. B. شو، هلق، إزاي)",
+    "stattdessen": "فصحى",
+    "grund": "neutral für alle Herkunftsländer"
+   },
+   {
+    "nicht": "روبوت دردشة (im Titel)",
+    "stattdessen": "شات بوت",
+    "grund": "seltener gesucht"
+   },
+   {
+    "nicht": "ثورة رقمية / حلول مبتكرة لا مثيل لها",
+    "stattdessen": "konkreter Nutzen",
+    "grund": "Floskel"
+   },
+   {
+    "nicht": "Ostarabische Ziffern ١٢٣ gemischt mit 0–9",
+    "stattdessen": "einheitlich 0–9",
+    "grund": "Konsistenz"
+   },
+   {
+    "nicht": "Lateinische Klammern/Satzzeichen ohne RTL-Prüfung",
+    "stattdessen": "<bdi>/dir-Kapselung",
+    "grund": "Darstellungsfehler"
+   },
+   {
+    "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+    "stattdessen": "nicht erwähnen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Muttersprachler-Lektorat inklusive",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   }
+  ],
+  "glossar": [
+   {
+    "de": "PROJEKT EX",
+    "ziel": "PROJEKT EX",
+    "typ": "Marke",
+    "hinweis": "lateinisch lassen, in <bdi> einbetten"
+   },
+   {
+    "de": "Website erstellen lassen",
+    "ziel": "تصميم موقع إلكتروني",
+    "typ": "Keyword",
+    "hinweis": "Suchende schreiben oft ohne Hamza: 'الكتروني'"
+   },
+   {
+    "de": "Webdesign-Agentur",
+    "ziel": "شركة تصميم مواقع",
+    "typ": "Keyword",
+    "hinweis": "nicht 'وكالة تصميم ويب'"
+   },
+   {
+    "de": "Website",
+    "ziel": "موقع إلكتروني",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Online-Shop",
+    "ziel": "متجر إلكتروني",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Landingpage",
+    "ziel": "صفحة هبوط",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Domain, Hosting",
+    "ziel": "الدومين (اسم النطاق)، الاستضافة",
+    "typ": "Fachbegriff",
+    "hinweis": "'دومين' ist umgangssprachlich verbreitet"
+   },
+   {
+    "de": "Betreuung",
+    "ziel": "الدعم والصيانة",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "App-Entwicklung",
+    "ziel": "تطوير تطبيقات / برمجة تطبيقات",
+    "typ": "Keyword",
+    "hinweis": "'برمجة' ebenfalls stark gesucht"
+   },
+   {
+    "de": "KI",
+    "ziel": "الذكاء الاصطناعي",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Agentur",
+    "ziel": "وكالة ذكاء اصطناعي",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Agent",
+    "ziel": "وكيل ذكاء اصطناعي",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Chatbot",
+    "ziel": "شات بوت ذكاء اصطناعي",
+    "typ": "Keyword",
+    "hinweis": "'روبوت محادثة' korrekt, aber seltener gesucht"
+   },
+   {
+    "de": "KI-Telefonassistent",
+    "ziel": "مساعد هاتفي بالذكاء الاصطناعي / رد آلي على المكالمات",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Automatisierung",
+    "ziel": "أتمتة",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Dashboard",
+    "ziel": "لوحة بيانات",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Leadgenerierung",
+    "ziel": "توليد العملاء المحتملين",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Firmenliste",
+    "ziel": "قائمة شركات",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Bewertungs-Signale",
+    "ziel": "إشارات التقييمات",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Kostenloses Erstgespräch",
+    "ziel": "استشارة أولى مجانية",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Angebot (Preisangebot)",
+    "ziel": "عرض سعر",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "netto zzgl. MwSt.",
+    "ziel": "صافية دون ضريبة القيمة المضافة (MwSt.)",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Für Unternehmen",
+    "ziel": "للشركات فقط",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Mo–So, 24 Stunden erreichbar",
+    "ziel": "متاحون طوال أيام الأسبوع على مدار 24 ساعة",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Projekt anfragen",
+    "ziel": "اطلب مشروعك",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Referenzen",
+    "ziel": "أعمالنا",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Handwerk",
+    "ziel": "الحرف (Bau: البناء والتشطيب)",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Gastronomie",
+    "ziel": "المطاعم والمقاهي",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KMU",
+    "ziel": "الشركات الصغيرة والمتوسطة",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Impressum",
+    "ziel": "Impressum (بيانات الناشر)",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Datenschutz / DSGVO",
+    "ziel": "سياسة الخصوصية / اللائحة العامة لحماية البيانات (DSGVO)",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Ratingen / Düsseldorf / Ruhrgebiet / NRW",
+    "ziel": "راتينغن / دوسلدورف / منطقة الرور / ولاية شمال الراين وستفاليا (NRW)",
+    "typ": "Ort",
+    "hinweis": ""
+   },
+   {
+    "de": "Beratung in Ihrer Sprache",
+    "ziel": "استشارة بلغتك",
+    "typ": "Pflichtformel",
+    "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der مساعد هاتفي jede Sprache spricht."
+   }
+  ],
+  "prompt": "Übersetze aus dem Deutschen ins Arabisch für Unternehmer (B2B). Schreibe so, wie ein muttersprachlicher Texter einer Agentur schreibt, nicht wörtlich. Halte dich strikt an das beigefügte Glossar und an die Liste 'Nicht verwenden'. Anrede: Hocharabisch (فصحى), höflich-neutral; direkte Ansprache in der 2. Marken- und Produktnamen nie übersetzen. Preise, Zahlen und E-Mail-Adressen unverändert übernehmen. Keine Werbefloskeln, keine Übertreibungen, kurze Sätze."
+ }
+}

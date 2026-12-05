@@ -1,0 +1,362 @@
+{
+ "sprache": "zh",
+ "name": "Chinesisch (vereinfacht)",
+ "anrede": "'您' (höflich). Kurze, sachliche Sätze; keine Übertreibungen ('最好', '第一') – auch werberechtlich riskant.",
+ "formate": "Datum 2026年12月4日; Zahlen 1,250.50; Währung €1,250 bzw. 1,250欧元; '未税价（另加德国增值税）'; Wochentage '周一至周日'; chinesische Satzzeichen ，。：（） in Fließtext, aber E-Mail-Adresse ohne Vollbreitenzeichen.",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "nie übersetzen, keine chinesische Umschrift"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "网站建设 / 网站制作",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Unternehmenswebsite",
+   "ziel": "企业官网",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "网站建设公司",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Website",
+   "ziel": "网站",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "网上商城",
+   "typ": "Fachbegriff",
+   "hinweis": "'电商网站' ebenfalls ok"
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "落地页",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "域名、托管",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Betreuung",
+   "ziel": "维护",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App-Entwicklung",
+   "ziel": "App开发",
+   "typ": "Keyword",
+   "hinweis": "'App' lateinisch lassen"
+  },
+  {
+   "de": "KI",
+   "ziel": "AI",
+   "typ": "Fachbegriff",
+   "hinweis": "'人工智能' nur im Fließtext"
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "AI智能体",
+   "typ": "Keyword",
+   "hinweis": "nicht 'AI代理' im Titel (mehrdeutig)"
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "AI聊天机器人 / AI客服",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "AI电话机器人 / AI电话助手",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "自动化",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "数据看板",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "获客",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "企业名单",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "评价信号",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "首次咨询免费",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "报价",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "未税价（另加德国增值税）",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "仅面向企业",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "周一至周日24小时可联系",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "项目咨询",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "案例",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "手工业",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "餐饮",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KMU",
+   "ziel": "中小企业",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum（网站信息披露）",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "隐私政策 / 欧盟《通用数据保护条例》(DSGVO)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Ratingen / Düsseldorf / NRW / Ruhrgebiet",
+   "ziel": "拉廷根 / 杜塞尔多夫 / 北威州 / 鲁尔区",
+   "typ": "Ort",
+   "hinweis": ""
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "用您的语言咨询",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der AI电话助手 jede Sprache spricht."
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "traditionelle Zeichen (網站, 設計)",
+   "stattdessen": "vereinfacht (网站, 设计)",
+   "grund": "Zielschrift zh-Hans"
+  },
+  {
+   "nicht": "最好 / 第一 / 领先",
+   "stattdessen": "sachliche Aussage",
+   "grund": "Übertreibung, Werberecht"
+  },
+  {
+   "nicht": "您的一站式数字化转型伙伴",
+   "stattdessen": "konkret: 网站、App、AI客服",
+   "grund": "Floskel"
+  },
+  {
+   "nicht": "AI代理 (Titel)",
+   "stattdessen": "AI智能体",
+   "grund": "mehrdeutig (Proxy)"
+  },
+  {
+   "nicht": "Preise in RMB",
+   "stattdessen": "nur Euro",
+   "grund": "Preise netto in €"
+  },
+  {
+   "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+   "stattdessen": "nicht erwähnen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Muttersprachler-Lektorat inklusive",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "德国网站建设",
+   "neben": [
+    "网站建设公司",
+    "企业官网设计",
+    "ai客服系统",
+    "ai智能体开发",
+    "德国华人"
+   ]
+  },
+  "websites": {
+   "haupt": "网站建设",
+   "neben": [
+    "企业官网",
+    "网站设计公司",
+    "网站制作服务",
+    "中德双语网站"
+   ]
+  },
+  "preise": {
+   "haupt": "网站制作费用",
+   "neben": [
+    "网站制作价格",
+    "网页制作价格",
+    "app开发费用"
+   ]
+  },
+  "lokal": {
+   "haupt": "杜塞尔多夫 网站建设",
+   "neben": [
+    "德国网站建设",
+    "杜塞尔多夫",
+    "北威州 企业"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex 联系",
+   "neben": [
+    "网站建设 咨询"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "ai电话机器人",
+   "neben": [
+    "ai电话客服",
+    "ai语音客服",
+    "ai智能电话机器人"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "ai智能体开发",
+   "neben": [
+    "ai智能体",
+    "企业ai应用",
+    "ai代理"
+   ]
+  },
+  "chatbots": {
+   "haupt": "ai客服系统",
+   "neben": [
+    "ai客服机器人",
+    "ai聊天机器人",
+    "智能客服系统"
+   ]
+  },
+  "apps": {
+   "haupt": "app开发",
+   "neben": [
+    "app开发费用",
+    "app开发公司"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "做网站多少钱",
+   "neben": [
+    "做一个网站需要多少钱",
+    "网站设计费用",
+    "做一个官网多少钱"
+   ]
+  },
+  "referenzen": {
+   "haupt": "网站设计案例",
+   "neben": [
+    "企业官网设计"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "获客",
+   "neben": [
+    "获客系统",
+    "b2b获客"
+   ]
+  }
+ }
+}

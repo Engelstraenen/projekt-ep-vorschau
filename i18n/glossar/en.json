@@ -1,0 +1,417 @@
+{
+ "sprache": "en",
+ "marke": {
+  "name": "PROJEKT EX",
+  "verboten": [
+   "Projekt Ex",
+   "Project EX",
+   "Project Ex",
+   "ProjektEx",
+   "PROJECT EX"
+  ]
+ },
+ "anrede": "'you' (standard in English B2B, including at Düsseldorf agencies). No 'thou', no over-formal 'one'. Spelling: international English with British-leaning forms where EU agencies use them (enquiry, not inquiry).",
+ "tonregeln": "Short, plain sentences, as an agency copywriter in the UK/EU writes. No puffery, no buzzwords. Prices only in €, net.",
+ "begriffe": {
+  "PROJEKT EX": "PROJEKT EX",
+  "Website erstellen lassen": "website design / have a website built",
+  "Webdesign-Agentur": "web design agency",
+  "Website": "website",
+  "Unternehmenswebsite": "company website / company site",
+  "Online-Shop": "online shop",
+  "Landingpage": "landing page",
+  "Domain, Hosting": "domain, hosting",
+  "Betreuung / Wartung": "maintenance",
+  "App entwickeln lassen": "app development",
+  "KI": "AI",
+  "KI-Agentur": "AI agency",
+  "KI-Agent": "AI agent",
+  "KI-Chatbot": "AI chatbot",
+  "KI-Telefonassistent": "AI phone assistant",
+  "Automatisierung": "automation",
+  "Dashboard": "dashboard",
+  "Leadgenerierung": "lead generation",
+  "Firmenliste": "company list / business list",
+  "Bewertungs-Signale": "review signals",
+  "Kostenloses Erstgespräch": "free first call",
+  "Angebot (Preisangebot)": "quote",
+  "netto zzgl. MwSt.": "net of VAT (MwSt.) / prices net, plus German VAT",
+  "Für Unternehmen": "for companies only",
+  "Mo–So, 24 Stunden erreichbar": "available Mon–Sun, 24 hours",
+  "Beratung in Ihrer Sprache": "advice in your language",
+  "Projekt anfragen": "start your project / get in touch",
+  "Referenzen": "references",
+  "Handwerk": "trades (construction: trades and construction)",
+  "Gastronomie": "hospitality / restaurants",
+  "KMU": "small and mid-sized companies / SMEs",
+  "Impressum": "Impressum (legal notice)",
+  "Datenschutz / DSGVO": "privacy policy / GDPR (DSGVO)",
+  "Ratingen / Düsseldorf / NRW / Ruhrgebiet": "Ratingen / Düsseldorf / NRW / the Ruhr"
+ },
+ "feste_formulierungen": {
+  "Leistungen": "Services",
+  "Prozess": "Process",
+  "Branchen": "Industries",
+  "Preise": "Prices",
+  "Kontakt": "Contact",
+  "Projekt starten": "Start a project",
+  "Anfrage senden": "Send an enquiry",
+  "{n} € zzgl. MwSt.": "€{n} net of VAT",
+  "{n} € / Monat zzgl. MwSt.": "€{n} / month net of VAT",
+  "ab {n} € zzgl. MwSt.": "from €{n} net of VAT"
+ },
+ "preisformat": "€1,290 (symbol before the amount, comma as thousands separator)",
+ "verbotene_floskeln": [
+  "in today's digital world",
+  "in the digital age",
+  "seamless",
+  "seamlessly",
+  "unlock",
+  "elevate your",
+  "leverage",
+  "utilize",
+  "streamline",
+  "cutting-edge",
+  "best-in-class",
+  "next-level",
+  "game changer",
+  "game-changer",
+  "delve",
+  "dive into",
+  "unparalleled",
+  "don't hesitate to contact us",
+  "gastronomy",
+  "inquiry"
+ ],
+ "verbotene_floskeln_de_vorlage": [],
+ "pruefbegriffe": {
+  "Leadgenerierung": "lead generation",
+  "Newsletter-Marketing": "newsletter marketing",
+  "Ads-Management": "ads management",
+  "Werbeclips": "ad clips",
+  "Kennenlernpreis": "introductory price",
+  "Eröffnungsangebot": "opening offer",
+  "zzgl. MwSt.": "VAT",
+  "Mindestlaufzeit": "minimum term",
+  "Einrichtungsgebühr": "setup fee",
+  "Bewertungs-Löschservice": "review removal service",
+  "Potenzialfinder": "potential finder"
+ },
+ "seo_woerterbuch": {
+  "quelle": "/workspace/seo/mehrsprachig/woerterbuch-en.json (SEO & SICHTBARKEIT, 04.12.2026)",
+  "anrede": "'you' (standard in English B2B, including at Düsseldorf agencies). No 'thou', no over-formal 'one'. Spelling: international English with British-leaning forms where EU agencies use them (enquiry, not inquiry).",
+  "formate": "Date 4 December 2026 or 4 Dec 2026; numbers 1,250.50; currency €1,250 or EUR 1,250 (use € consistently, symbol before the amount); 'net of VAT (MwSt.)' / 'prices net, plus German VAT'; days 'Mon–Sun'; 24-hour clock.",
+  "nie_uebersetzen": [
+   "PROJEKT EX",
+   "Engelstränen UG",
+   "projektex.de",
+   "kontakt@projektex.de",
+   "NOCTRA",
+   "WERKAKTE",
+   "NOVA",
+   "Ofen & Olive",
+   "FLUTLICHT 27",
+   "Golfclub Hohe Weide",
+   "PHYSIO KERN",
+   "SHK KRONE",
+   "FELD & PARTNER",
+   "Google",
+   "WhatsApp",
+   "SEO",
+   "NRW"
+  ],
+  "nicht_verwenden": [
+   {
+    "nicht": "utilize / leverage / streamline / unlock / elevate your brand",
+    "stattdessen": "say what actually happens",
+    "grund": "AI/marketing clichés"
+   },
+   {
+    "nicht": "cutting-edge / best-in-class / next-level solutions",
+    "stattdessen": "plain wording",
+    "grund": "puffery"
+   },
+   {
+    "nicht": "don't hesitate to contact us",
+    "stattdessen": "email us / get in touch",
+    "grund": "stale"
+   },
+   {
+    "nicht": "gastronomy",
+    "stattdessen": "hospitality / restaurants",
+    "grund": "false friend"
+   },
+   {
+    "nicht": "inquiry (noun, EU context)",
+    "stattdessen": "enquiry",
+    "grund": "British-leaning EU usage"
+   },
+   {
+    "nicht": "the AI phone assistant speaks English / every language",
+    "stattdessen": "do not promise this; still open",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "WhatsApp bots, Telegram bots, WeChat mini programs",
+    "stattdessen": "do not mention as an offer; still open",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "native-speaker proofreading included",
+    "stattdessen": "do not promise; still open",
+    "grund": "offenes Produktmerkmal"
+   }
+  ],
+  "glossar": [
+   {
+    "de": "PROJEKT EX",
+    "ziel": "PROJEKT EX",
+    "typ": "Marke",
+    "hinweis": "never translate or abbreviate"
+   },
+   {
+    "de": "Website erstellen lassen",
+    "ziel": "website design / have a website built",
+    "typ": "Keyword",
+    "hinweis": "'website design germany' is the search form"
+   },
+   {
+    "de": "Webdesign-Agentur",
+    "ziel": "web design agency",
+    "typ": "Keyword",
+    "hinweis": "also 'web design company', 'web agency'"
+   },
+   {
+    "de": "Website",
+    "ziel": "website",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Unternehmenswebsite",
+    "ziel": "company website / company site",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Online-Shop",
+    "ziel": "online shop",
+    "typ": "Fachbegriff",
+    "hinweis": "British 'shop', not 'store' in titles"
+   },
+   {
+    "de": "Landingpage",
+    "ziel": "landing page",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Domain, Hosting",
+    "ziel": "domain, hosting",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Betreuung / Wartung",
+    "ziel": "maintenance",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "App entwickeln lassen",
+    "ziel": "app development",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI",
+    "ziel": "AI",
+    "typ": "Fachbegriff",
+    "hinweis": "never 'KI' in English copy"
+   },
+   {
+    "de": "KI-Agentur",
+    "ziel": "AI agency",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Agent",
+    "ziel": "AI agent",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Chatbot",
+    "ziel": "AI chatbot",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Telefonassistent",
+    "ziel": "AI phone assistant",
+    "typ": "Keyword",
+    "hinweis": "'AI answering service' is a close synonym"
+   },
+   {
+    "de": "Automatisierung",
+    "ziel": "automation",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Dashboard",
+    "ziel": "dashboard",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Leadgenerierung",
+    "ziel": "lead generation",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Firmenliste",
+    "ziel": "company list / business list",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Bewertungs-Signale",
+    "ziel": "review signals",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Kostenloses Erstgespräch",
+    "ziel": "free first call",
+    "typ": "Fachbegriff",
+    "hinweis": "also 'free intro call'; not 'free initial consultation' in titles (too stiff)"
+   },
+   {
+    "de": "Angebot (Preisangebot)",
+    "ziel": "quote",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "netto zzgl. MwSt.",
+    "ziel": "net of VAT (MwSt.) / prices net, plus German VAT",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Für Unternehmen",
+    "ziel": "for companies only",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Mo–So, 24 Stunden erreichbar",
+    "ziel": "available Mon–Sun, 24 hours",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Beratung in Ihrer Sprache",
+    "ziel": "advice in your language",
+    "typ": "Pflichtformel",
+    "hinweis": "in Meta and H2 on Contact, and on the start page; applies to all languages. This means we reply to enquiries, including by AI translation if needed — not that the AI phone assistant speaks every language."
+   },
+   {
+    "de": "Projekt anfragen",
+    "ziel": "start your project / get in touch",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Referenzen",
+    "ziel": "references",
+    "typ": "Fachbegriff",
+    "hinweis": "'portfolio' is ok in body copy"
+   },
+   {
+    "de": "Handwerk",
+    "ziel": "trades (construction: trades and construction)",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Gastronomie",
+    "ziel": "hospitality / restaurants",
+    "typ": "Fachbegriff",
+    "hinweis": "not 'gastronomy'"
+   },
+   {
+    "de": "KMU",
+    "ziel": "small and mid-sized companies / SMEs",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Impressum",
+    "ziel": "Impressum (legal notice)",
+    "typ": "Rechtsbegriff",
+    "hinweis": "keep the German word"
+   },
+   {
+    "de": "Datenschutz / DSGVO",
+    "ziel": "privacy policy / GDPR (DSGVO)",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Ratingen / Düsseldorf / NRW / Ruhrgebiet",
+    "ziel": "Ratingen / Düsseldorf / NRW / the Ruhr",
+    "typ": "Ort",
+    "hinweis": ""
+   }
+  ],
+  "prompt": "Übersetze aus dem Deutschen ins Englisch für Unternehmer (B2B). Schreibe so, wie ein muttersprachlicher Texter einer Agentur schreibt, nicht wörtlich. Halte dich strikt an das beigefügte Glossar und an die Liste 'Nicht verwenden'. Anrede: 'you' (standard in English B2B, including at Düsseldorf agencies). Marken- und Produktnamen nie übersetzen. Preise, Zahlen und E-Mail-Adressen unverändert übernehmen. Keine Werbefloskeln, keine Übertreibungen, kurze Sätze."
+ },
+ "seo_keywords": [
+  "web design agency germany",
+  "web design agency Düsseldorf",
+  "website development germany",
+  "web design company germany",
+  "web agency germany",
+  "ai agency germany",
+  "website design germany",
+  "website development company in germany",
+  "web design germany",
+  "website design cost in germany",
+  "website development cost in germany",
+  "website cost in germany",
+  "how much does a website cost for a small business",
+  "website design düsseldorf",
+  "website agency düsseldorf",
+  "webdesign agentur düsseldorf",
+  "projektex contact",
+  "request a quote website",
+  "ai phone assistant for business",
+  "ai phone assistant for small business",
+  "ai answering service for small business",
+  "ai phone assistant cost",
+  "ai automation agency germany",
+  "ai agency",
+  "ai chatbot business",
+  "ai chatbot",
+  "website chatbot",
+  "customer service chatbot",
+  "app development germany",
+  "mobile app development germany",
+  "app development company in germany",
+  "app development cost in germany",
+  "app development agency germany",
+  "how much does a website cost",
+  "website examples",
+  "web design portfolio",
+  "website design examples",
+  "lead generation germany",
+  "b2b lead generation germany",
+  "lead generation agency germany",
+  "lead generation companies in germany"
+ ],
+ "_seo_keywords_hinweis": "Aus seo-texte.json und woerterbuch-<code>.json (SEO & SICHTBARKEIT). Title, Meta, H1, H2 kommen 1:1 aus seo-texte.json."
+}

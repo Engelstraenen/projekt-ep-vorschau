@@ -1,0 +1,54 @@
+/* Sprachversionen (WS-29): Sprachumschalter, Schriften je Schrift-System, RTL für Arabisch */
+.lang-switch { position: relative; display: inline-block; font-size: 13.5px; }
+.lang-switch summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 10px;
+  border-radius: 999px; border: 1px solid color-mix(in srgb, currentColor 22%, transparent); opacity: .85; letter-spacing: .02em; font-weight: 500; }
+.lang-switch summary::-webkit-details-marker { display: none; }
+.lang-switch summary::before { content: ''; width: 14px; height: 14px; border-radius: 50%; border: 1.4px solid currentColor;
+  background: linear-gradient(currentColor, currentColor) center / 1.4px 100% no-repeat, linear-gradient(currentColor, currentColor) center / 100% 1.4px no-repeat; opacity: .8; }
+.lang-switch[open] summary, .lang-switch summary:hover { opacity: 1; }
+.lang-switch ul { list-style: none; position: absolute; inset-inline-end: 0; top: calc(100% + 8px); min-width: 180px; margin: 0; padding: 6px; z-index: 80;
+  background: #fff; color: #1D1D1F; border-radius: 14px; box-shadow: 0 12px 40px rgba(0,0,0,.16); border: 1px solid #E5E5EA; }
+.lang-switch li a { display: block; padding: 8px 12px; border-radius: 9px; font-size: 14px; letter-spacing: 0; }
+.lang-switch li a:hover { background: #F2F2F7; }
+.lang-switch li a[aria-current] { color: #0071E3; font-weight: 600; }
+
+@media (max-width: 860px) { .lang-switch summary { padding: 0 8px; } }
+.epf-langs { margin-top: 18px; }
+.epf-langs ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; padding: 0; font-size: 13px; }
+.epf-langs a { color: #A1A1A6; } .epf-langs a:hover, .epf-langs a[aria-current] { color: #F5F5F7; }
+.epf-legal-note { margin-top: 12px; font-size: 12.5px; color: #8E8E93; max-width: 70ch; }
+.epf-legal-note a { text-decoration: underline; }
+
+/* Schriften: Systemschriften je Schrift-System, keine externen Fonts (CSP font-src 'self') */
+:lang(ja) body, :lang(ja) button, :lang(ja) input, :lang(ja) textarea { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP", sans-serif; }
+:lang(zh-Hans) body, :lang(zh-Hans) button, :lang(zh-Hans) input, :lang(zh-Hans) textarea { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+:lang(ko) body, :lang(ko) button, :lang(ko) input, :lang(ko) textarea { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif; }
+:lang(ar) body, :lang(ar) button, :lang(ar) input, :lang(ar) textarea { font-family: "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif; }
+/* CJK: keine engen Laufweiten, sauberer Zeilenumbruch */
+:lang(ja), :lang(zh-Hans), :lang(ko) { line-break: strict; }
+:lang(ja) *, :lang(zh-Hans) *, :lang(ko) * { letter-spacing: 0 !important; }
+:lang(ko) body { word-break: keep-all; }
+:lang(ja) h1, :lang(ja) h2, :lang(zh-Hans) h1, :lang(zh-Hans) h2 { word-break: auto-phrase; }
+/* Arabisch: Laufweite zerstört die Buchstabenverbindungen -> immer 0 */
+:lang(ar) * { letter-spacing: 0 !important; }
+:lang(ar) body { line-height: 1.7; }
+/* RTL: Richtungspfeile spiegeln, Telefonnummern/Preise/Mail bleiben LTR */
+[dir="rtl"] .epf-big i svg, [dir="rtl"] .btn svg, [dir="rtl"] a.more svg { transform: scaleX(-1); }
+[dir="rtl"] a[href^="tel:"], [dir="rtl"] a[href^="mailto:"], [dir="rtl"] .num, [dir="rtl"] bdi { unicode-bidi: isolate; direction: ltr; }
+[dir="rtl"] .brand { direction: ltr; }
+.lang-switch summary::after { content: none !important; display: none !important; }
+.mega-langs { display: none; }
+@media (max-width: 600px) {
+  header.top .lang-switch { display: none; }
+  .mega-langs { display: block; padding: 4px 0 14px; }
+  .mega-langs ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+  .mega-langs a { display: inline-block; padding: 6px 11px; border-radius: 999px; border: 1px solid #D2D2D7; font-size: 13.5px; letter-spacing: 0; }
+  .mega-langs a[aria-current] { border-color: #0071E3; color: #0071E3; font-weight: 600; }
+}
+
+/* RTL: Elemente, die per negativem left versteckt sind, würden in RTL eine seitliche Scrollfläche erzeugen */
+[dir="rtl"] .skip { left: auto; right: -999px; }
+[dir="rtl"] .skip:focus { right: 8px; }
+[dir="rtl"] form.contact .hp { left: auto; right: -10000px; }
+/* FAQ-Stile der Seite (details mit Trennlinie) nicht auf den Sprachumschalter anwenden */
+.lang-switch { border: 0 !important; margin: 0 !important; padding: 0 !important; background: none !important; }

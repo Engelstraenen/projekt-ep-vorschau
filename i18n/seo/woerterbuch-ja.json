@@ -1,0 +1,367 @@
+{
+ "sprache": "ja",
+ "name": "Japanisch",
+ "anrede": "丁寧語（です・ます調）, für Kundenhandlungen 尊敬語/謙譲語 in festen Formeln (ご相談ください, お問い合わせ, 承ります). Kein übertriebenes 最敬語, kein Umgangston. 'Sie' = 御社/お客様 (nicht あなた).",
+ "formate": "Datum 2026年12月4日; Zahlen 1,250; Währung 1,250ユーロ bzw. €1,250; '税抜（ドイツ付加価値税別）'; Wochentage '年中無休' bzw. '月〜日'; Vollbreiten-Satzzeichen 、。（）, Zahlen/Latein halbbreit.",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "keine Katakana-Umschrift"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "ホームページ制作",
+   "typ": "Keyword",
+   "hinweis": "in JP sagt man ホームページ statt ウェブサイト"
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "ホームページ制作会社 / ウェブ制作会社",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Website",
+   "ziel": "ホームページ / ウェブサイト",
+   "typ": "Fachbegriff",
+   "hinweis": "Titel: ホームページ"
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "ネットショップ / ECサイト",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "ランディングページ（LP）",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "ドメイン、サーバー",
+   "typ": "Fachbegriff",
+   "hinweis": "'ホスティング' unüblich"
+  },
+  {
+   "de": "Betreuung",
+   "ziel": "保守・運用",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App-Entwicklung",
+   "ziel": "アプリ開発",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI",
+   "ziel": "AI",
+   "typ": "Fachbegriff",
+   "hinweis": "'人工知能' nur im Fließtext"
+  },
+  {
+   "de": "KI-Agentur / KI-Beratung",
+   "ziel": "AI導入支援",
+   "typ": "Keyword",
+   "hinweis": "'AIエージェンシー' wird nicht gesucht"
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "AIエージェント",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "AIチャットボット",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "AI電話応対",
+   "typ": "Keyword",
+   "hinweis": "alternativ AI電話代行"
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "業務自動化",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "ダッシュボード",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "リード獲得",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "企業リスト",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "口コミのシグナル",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "初回相談無料",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "お見積もり",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "税抜（ドイツ付加価値税別）",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "法人向け",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "年中無休・24時間受付",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "ご相談・お問い合わせ",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "制作実績",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "職人・工務",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "飲食店",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KMU",
+   "ziel": "中小企業",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum（運営者情報）",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "プライバシーポリシー / GDPR（DSGVO）",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Ratingen / Düsseldorf / NRW / Ruhrgebiet",
+   "ziel": "ラーティンゲン / デュッセルドルフ / NRW州 / ルール地方",
+   "typ": "Ort",
+   "hinweis": ""
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "お客様の言語でご相談",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass die AI電話応対 jede Sprache spricht."
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "あなた / あなたの会社",
+   "stattdessen": "御社 / お客様",
+   "grund": "unhöflich im B2B"
+  },
+  {
+   "nicht": "ウェブサイト作成サービス (Titel)",
+   "stattdessen": "ホームページ制作",
+   "grund": "seltener gesucht"
+  },
+  {
+   "nicht": "AIエージェンシー",
+   "stattdessen": "AI導入支援",
+   "grund": "nicht gesucht"
+  },
+  {
+   "nicht": "革新的なソリューションでビジネスを次のレベルへ",
+   "stattdessen": "具体的なメリット",
+   "grund": "Übersetzungsfloskel"
+  },
+  {
+   "nicht": "だ・である調",
+   "stattdessen": "です・ます調",
+   "grund": "zu hart für Kundentexte"
+  },
+  {
+   "nicht": "Preise in Yen",
+   "stattdessen": "nur Euro",
+   "grund": "Preise netto in €"
+  },
+  {
+   "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+   "stattdessen": "nicht erwähnen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Muttersprachler-Lektorat inklusive",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "ドイツ ホームページ制作",
+   "neben": [
+    "ホームページ制作会社",
+    "ドイツ 日系企業",
+    "ai 導入 支援",
+    "ai チャットボット 導入"
+   ]
+  },
+  "websites": {
+   "haupt": "ホームページ制作",
+   "neben": [
+    "webサイト制作",
+    "ホームページ制作会社",
+    "ホームページ制作 ドイツ",
+    "多言語サイト制作"
+   ]
+  },
+  "preise": {
+   "haupt": "ホームページ 作成 料金 表",
+   "neben": [
+    "ホームページ 作成 料金",
+    "アプリ開発 費用",
+    "ai電話代行 料金"
+   ]
+  },
+  "lokal": {
+   "haupt": "デュッセルドルフ ホームページ制作",
+   "neben": [
+    "ドイツ ホームページ制作",
+    "デュッセルドルフ 日本人",
+    "ドイツ 起業 サポート"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex お問い合わせ",
+   "neben": [
+    "ホームページ制作 見積もり"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "ai電話応対",
+   "neben": [
+    "ai電話応対サービス",
+    "ai電話代行",
+    "電話 ai自動応答"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "ai 導入 支援",
+   "neben": [
+    "aiエージェント 開発会社",
+    "ai 導入 支援 企業",
+    "業務自動化"
+   ]
+  },
+  "chatbots": {
+   "haupt": "ai チャットボット 導入",
+   "neben": [
+    "ai チャットボット 導入事例",
+    "チャットボット 導入効果",
+    "aiエージェント システム開発"
+   ]
+  },
+  "apps": {
+   "haupt": "アプリ開発",
+   "neben": [
+    "アプリ開発 費用",
+    "アプリ開発会社",
+    "webアプリ開発"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "ホームページ制作 相場",
+   "neben": [
+    "ホームページ 作成 料金相場",
+    "ホームページ制作 費用",
+    "webサイト制作 相場"
+   ]
+  },
+  "referenzen": {
+   "haupt": "ホームページ制作 実績",
+   "neben": [
+    "web制作会社 おしゃれ"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "リード獲得",
+   "neben": [
+    "リード獲得 マーケティング",
+    "b2b リード獲得"
+   ]
+  }
+ }
+}

@@ -1,0 +1,399 @@
+{
+ "sprache": "nl",
+ "name": "Niederländisch",
+ "anrede": "'je/jij' (unter NL-Agenturen Standard, passt zum deutschen 'ihr'). Kein 'u', außer im Impressum-/Rechtskontext. Flämische Nutzer verstehen 'je' problemlos.",
+ "formate": "Datum 4 december 2026 bzw. 04-12-2026; Zahlen 1.250,50; Währung € 1.250 (Euro-Zeichen vor der Zahl mit Leerzeichen); Uhrzeit 24-uurs; 'excl. btw' statt 'zzgl. MwSt.'; Wochentage 'ma–zo'.",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "nie übersetzen, immer Großbuchstaben"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "website laten maken",
+   "typ": "Keyword",
+   "hinweis": "nicht 'website laten creëren'"
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "webdesign bureau / websitebureau",
+   "typ": "Keyword",
+   "hinweis": "'agentschap' ist Behörde – nie verwenden"
+  },
+  {
+   "de": "Website",
+   "ziel": "website",
+   "typ": "Fachbegriff",
+   "hinweis": "de website"
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "webshop",
+   "typ": "Fachbegriff",
+   "hinweis": "nicht 'online winkel'"
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "landingspagina",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "domein, hosting",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Betreuung / Wartung",
+   "ziel": "onderhoud",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App entwickeln lassen",
+   "ziel": "app laten maken",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "App-Entwicklung",
+   "ziel": "app-ontwikkeling",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI",
+   "ziel": "AI",
+   "typ": "Fachbegriff",
+   "hinweis": "in NL ist 'AI' üblicher als 'KI'"
+  },
+  {
+   "de": "KI-Agentur",
+   "ziel": "AI agency / AI-bureau",
+   "typ": "Keyword",
+   "hinweis": "Suchende tippen 'ai agency'"
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "AI-agent",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "AI-chatbot",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "AI-telefonist",
+   "typ": "Keyword",
+   "hinweis": "'telefoonassistent' wird kaum gesucht"
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "automatisering",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "dashboard",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "leadgeneratie",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "bedrijfslijst",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "review-signalen",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "gratis kennismaking(sgesprek)",
+   "typ": "Fachbegriff",
+   "hinweis": "nicht 'gratis eerste gesprek'"
+  },
+  {
+   "de": "Moodboard",
+   "ziel": "moodboard",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "offerte",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "excl. btw",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "voor bedrijven",
+   "typ": "Pflichtformel",
+   "hinweis": "Angebot nur B2B"
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "ma–zo 24 uur bereikbaar",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "project aanvragen",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "referenties",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Branche",
+   "ziel": "branche",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "bouw en ambacht",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "horeca",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Mittelstand / KMU",
+   "ziel": "mkb",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum (colofon)",
+   "typ": "Rechtsbegriff",
+   "hinweis": "deutsches Wort stehen lassen, ggf. '(colofon)'"
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "privacyverklaring / AVG",
+   "typ": "Rechtsbegriff",
+   "hinweis": "DSGVO heißt in NL AVG"
+  },
+  {
+   "de": "Ratingen, Düsseldorf, NRW",
+   "ziel": "Ratingen, Düsseldorf, NRW (Noordrijn-Westfalen)",
+   "typ": "Ort",
+   "hinweis": "Ortsnamen deutsch lassen"
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "advies in je eigen taal",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der AI-telefonist jede Sprache spricht."
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "agentschap",
+   "stattdessen": "bureau",
+   "grund": "Agentschap = Behörde"
+  },
+  {
+   "nicht": "naadloos / ontgrendel / til je bedrijf naar een hoger niveau",
+   "stattdessen": "konkret sagen, was passiert",
+   "grund": "KI-typische Floskeln"
+  },
+  {
+   "nicht": "Wij zijn gepassioneerd over ...",
+   "stattdessen": "direkt mit dem Nutzen anfangen",
+   "grund": "Werbe-Floskel"
+  },
+  {
+   "nicht": "u / uw (in Werbetexten)",
+   "stattdessen": "je / jouw",
+   "grund": "zu förmlich, passt nicht zur Marke"
+  },
+  {
+   "nicht": "kunstmatige intelligentie (in Überschriften)",
+   "stattdessen": "AI",
+   "grund": "zu lang, wird so nicht gesucht"
+  },
+  {
+   "nicht": "online winkel",
+   "stattdessen": "webshop",
+   "grund": "wörtlich übersetzt"
+  },
+  {
+   "nicht": "Duits-stijl samengestelde woorden (z. B. 'websitebouwbureauoplossing')",
+   "stattdessen": "kurze Wortgruppen",
+   "grund": "Germanismus"
+  },
+  {
+   "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+   "stattdessen": "nicht erwähnen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Muttersprachler-Lektorat inklusive",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "webdesign bureau",
+   "neben": [
+    "website laten maken",
+    "ai agency",
+    "ai chatbot laten maken",
+    "duitse website maken",
+    "webdesign düsseldorf"
+   ]
+  },
+  "websites": {
+   "haupt": "website laten maken",
+   "neben": [
+    "professionele website laten maken",
+    "website laten maken voor mijn bedrijf",
+    "duitse website maken",
+    "webshop laten maken"
+   ]
+  },
+  "preise": {
+   "haupt": "website laten maken prijzen",
+   "neben": [
+    "website laten maken tarieven",
+    "app laten maken kosten",
+    "wat kost een website per maand"
+   ]
+  },
+  "lokal": {
+   "haupt": "webdesign düsseldorf",
+   "neben": [
+    "düsseldorf webdesign agentur",
+    "webdesign duitsland",
+    "website laten maken düsseldorf"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex contact",
+   "neben": [
+    "offerte website aanvragen"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "ai telefonist",
+   "neben": [
+    "ai telefoniste",
+    "ai telefooncentrale",
+    "ai telefoongesprekken",
+    "ai telefonie"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "ai agency",
+   "neben": [
+    "ai bureau",
+    "ai agency nederland",
+    "ai in bedrijfsleven",
+    "ai implementatie"
+   ]
+  },
+  "chatbots": {
+   "haupt": "ai chatbot laten maken",
+   "neben": [
+    "chatbot laten maken",
+    "ai chatbot voor klantenservice",
+    "chatbot nederlands",
+    "ai chatbot voor bedrijven"
+   ]
+  },
+  "apps": {
+   "haupt": "app laten maken",
+   "neben": [
+    "app laten maken kosten",
+    "web app laten maken",
+    "een app laten maken",
+    "ai app laten maken"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "wat kost een website",
+   "neben": [
+    "website laten maken kosten",
+    "wat kost een website per maand",
+    "gemiddelde kosten website laten maken",
+    "wat kost een website per jaar"
+   ]
+  },
+  "referenzen": {
+   "haupt": "website voorbeelden",
+   "neben": [
+    "webdesign voorbeelden",
+    "portfolio webdesign bureau"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "leadgeneratie",
+   "neben": [
+    "leadgeneratie b2b",
+    "leadgeneratie bureau",
+    "leadgeneratie uitbesteden",
+    "leadgeneratie bedrijf"
+   ]
+  }
+ }
+}

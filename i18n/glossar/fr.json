@@ -1,0 +1,474 @@
+{
+ "sprache": "fr",
+ "marke": {
+  "name": "PROJEKT EX",
+  "regel": "Nie übersetzen, nie transliterieren, immer in Großbuchstaben mit Leerzeichen: PROJEKT EX.",
+  "verboten": [
+   "Projekt EX",
+   "Projekt Ex",
+   "PROJECT EX",
+   "Project EX",
+   "PROJEKTEX",
+   "PROJET EX",
+   "プロジェクトEX",
+   "项目EX",
+   "프로젝트 EX",
+   "ПРОЕКТ EX",
+   "Проект EX",
+   "مشروع EX"
+  ]
+ },
+ "anrede": "vous (vouvoiement, B2B).",
+ "tonregeln": [
+  "Kurz: ein Gedanke pro Satz, Kundentexte so kurz wie im Deutschen oder kürzer.",
+  "Konkret: Leistungen, Zahlen und Ergebnisse nennen statt Versprechen.",
+  "Keine Übertreibung, keine Superlative, keine KI-Floskeln (siehe verbotene_floskeln).",
+  "Preise exakt wie auf der deutschen Seite, netto, nur das Zahlenformat der Sprache.",
+  "Phrases courtes, verbes concrets. Pas d’anglicismes inutiles, pas d’emphase publicitaire. Typographie française : espace insécable avant : ; ? !"
+ ],
+ "begriffe": {
+  "Website": "site web",
+  "Landingpage": "landing page",
+  "Scrollytelling": "scrollytelling",
+  "Leadgenerierung": "génération de leads",
+  "Performance-Marketing": "marketing à la performance",
+  "SEO": "SEO",
+  "KI-Agent": "agent IA",
+  "KI-Telefonassistent": "assistant téléphonique IA",
+  "Werbeclips": "clips publicitaires",
+  "Ads-Management": "gestion des publicités",
+  "Newsletter-Marketing": "marketing par newsletter",
+  "Logo Design": "création de logo",
+  "Print Design": "design print",
+  "Merch-Produktion": "production de merch",
+  "Visualisierung": "visualisation",
+  "Bewertungs-Löschservice": "service de suppression d’avis",
+  "Dashboard": "tableau de bord",
+  "Warenwirtschaft": "gestion des stocks",
+  "Kostenloses Erstgespräch": "premier échange gratuit",
+  "Moodboard": "moodboard",
+  "Projekt-Tracking": "suivi de projet",
+  "Kennenlernpreis": "prix découverte",
+  "Eröffnungsangebot": "offre de lancement",
+  "netto": "HT",
+  "zzgl. MwSt.": "HT",
+  "pro Monat": "par mois",
+  "Mindestlaufzeit": "durée minimale",
+  "Einrichtungsgebühr": "frais de mise en place",
+  "Potenzialfinder": "détecteur de potentiel",
+  "Ad Creatives": "créations publicitaires",
+  "Funnel": "tunnel de conversion",
+  "PROJEKT EX": "PROJEKT EX",
+  "Website erstellen lassen": "création de site internet / faire créer son site",
+  "Webdesign-Agentur": "agence web",
+  "Online-Shop": "boutique en ligne / site e-commerce",
+  "Unternehmenswebsite": "site vitrine",
+  "Domain, Hosting": "nom de domaine, hébergement",
+  "Betreuung / Wartung": "maintenance",
+  "App entwickeln lassen": "développement d'application",
+  "KI": "IA",
+  "KI-Agentur": "agence IA",
+  "KI-Chatbot": "chatbot IA",
+  "Automatisierung": "automatisation",
+  "Firmenliste": "liste d'entreprises",
+  "Bewertungs-Signale": "signaux d'avis",
+  "Angebot (Preisangebot)": "devis",
+  "netto zzgl. MwSt.": "HT (hors TVA)",
+  "Für Unternehmen": "réservé aux entreprises",
+  "Mo–So, 24 Stunden erreichbar": "joignables 7j/7, 24h/24",
+  "Projekt anfragen": "demander un projet / demander un devis",
+  "Referenzen": "références",
+  "Handwerk": "artisanat",
+  "Gastronomie": "restauration",
+  "KMU": "PME",
+  "Impressum": "Impressum (mentions légales)",
+  "Datenschutz / DSGVO": "politique de confidentialité / RGPD",
+  "NRW": "NRW (Rhénanie-du-Nord-Westphalie)",
+  "Beratung in Ihrer Sprache": "conseil dans votre langue"
+ },
+ "feste_formulierungen": {
+  "Leistungen": "Services",
+  "Prozess": "Méthode",
+  "Branchen": "Secteurs",
+  "Preise": "Tarifs",
+  "Kontakt": "Contact",
+  "Projekt starten": "Lancer un projet",
+  "Anfrage senden": "Envoyer la demande",
+  "Kostenloses Erstgespräch anfragen": "Demander un premier échange gratuit",
+  "{n} € zzgl. MwSt.": "{n} € HT",
+  "{n} € / Monat zzgl. MwSt.": "{n} € HT / mois",
+  "ab {n} € zzgl. MwSt.": "à partir de {n} € HT"
+ },
+ "preisformat": "1 290 € (espace insécable fine, € après le montant), toujours suivi de HT",
+ "verbotene_floskeln": [
+  "dans le monde numérique d’aujourd’hui",
+  "à l’ère du numérique",
+  "à l'ère du numérique",
+  "sans faille",
+  "de manière fluide",
+  "en toute fluidité",
+  "libérez",
+  "libérer tout le potentiel",
+  "révolutionnaire",
+  "passer au niveau supérieur",
+  "plongez",
+  "game changer",
+  "sans couture",
+  "incontournable"
+ ],
+ "verbotene_floskeln_de_vorlage": [
+  "In der heutigen digitalen Welt",
+  "nahtlos",
+  "entfesseln",
+  "revolutionär",
+  "auf das nächste Level",
+  "Game-Changer",
+  "bahnbrechend",
+  "eintauchen",
+  "unvergleichlich"
+ ],
+ "pruefbegriffe": {
+  "Leadgenerierung": "génération de leads",
+  "Newsletter-Marketing": "marketing par newsletter",
+  "Ads-Management": "gestion des publicités",
+  "Werbeclips": "clips publicitaires",
+  "Kennenlernpreis": "prix découverte",
+  "Eröffnungsangebot": "offre de lancement",
+  "zzgl. MwSt.": "HT",
+  "Mindestlaufzeit": "durée minimale",
+  "Einrichtungsgebühr": "frais de mise en place",
+  "Bewertungs-Löschservice": "service de suppression d’avis",
+  "Potenzialfinder": "détecteur de potentiel"
+ },
+ "seo_keywords": [
+  "agence web",
+  "création site internet professionnel",
+  "agence ia",
+  "agent ia pour entreprise",
+  "assistant ia pour entreprise",
+  "agence web allemagne",
+  "création site internet",
+  "création site vitrine",
+  "agence web professionnelle",
+  "combien coute un site internet pour une entreprise",
+  "création site internet prix",
+  "prix site internet vitrine",
+  "prix site internet par mois",
+  "tarif agence web",
+  "agence web düsseldorf",
+  "création site internet allemagne",
+  "site internet en allemand",
+  "webdesign düsseldorf",
+  "projektex contact",
+  "demande de devis site internet",
+  "assistant téléphonique ia",
+  "secrétaire téléphonique ia",
+  "accueil téléphonique ia",
+  "standard téléphonique ia",
+  "standard téléphonique virtuel ia",
+  "agence intelligence artificielle",
+  "agent ia gestion entreprise",
+  "chatbot ia entreprise",
+  "chatbot site internet",
+  "bot site internet",
+  "développement application mobile",
+  "création application mobile",
+  "développeur application mobile",
+  "conception application mobile",
+  "créer application mobile avec ia",
+  "combien coûte un site internet",
+  "combien coûte un site internet professionnel",
+  "exemple site internet entreprise",
+  "site internet artisan",
+  "exemple site vitrine",
+  "génération de leads b2b",
+  "génération de leads",
+  "génération de leads qualifiés",
+  "agence génération de leads b2b",
+  "génération de leads agence"
+ ],
+ "_seo_keywords_hinweis": "Aus seo-texte.json und woerterbuch-<code>.json (SEO & SICHTBARKEIT). Title, Meta, H1, H2 kommen 1:1 aus seo-texte.json.",
+ "seo_woerterbuch": {
+  "quelle": "/workspace/seo/mehrsprachig/woerterbuch-fr.json (SEO & SICHTBARKEIT, 04.12.2026)",
+  "anrede": "'vous' (Standard im B2B, auch bei Agenturen). Kein 'tu'.",
+  "formate": "Datum 4 décembre 2026 bzw. 04/12/2026; Zahlen 1 250,50 (schmales Leerzeichen als Tausendertrenner); Währung 1 250 € (Zeichen nach der Zahl); 'HT' bzw. 'hors TVA' statt 'zzgl. MwSt.'; Leerzeichen vor : ; ? ! (geschützt); Uhrzeit 24 h; '7j/7, 24h/24'.",
+  "nie_uebersetzen": [
+   "PROJEKT EX",
+   "Engelstränen UG",
+   "projektex.de",
+   "kontakt@projektex.de",
+   "NOCTRA",
+   "WERKAKTE",
+   "NOVA",
+   "Ofen & Olive",
+   "FLUTLICHT 27",
+   "Golfclub Hohe Weide",
+   "PHYSIO KERN",
+   "SHK KRONE",
+   "FELD & PARTNER",
+   "Google",
+   "WhatsApp",
+   "SEO",
+   "NRW"
+  ],
+  "nicht_verwenden": [
+   {
+    "nicht": "site web (im Titel)",
+    "stattdessen": "site internet",
+    "grund": "wird seltener gesucht"
+   },
+   {
+    "nicht": "solutions innovantes / révolutionner / à l'ère du numérique",
+    "stattdessen": "konkreter Nutzen",
+    "grund": "KI-typische Floskeln"
+   },
+   {
+    "nicht": "n'hésitez pas à nous contacter",
+    "stattdessen": "écrivez-nous",
+    "grund": "abgenutzt"
+   },
+   {
+    "nicht": "tu / ton",
+    "stattdessen": "vous / votre",
+    "grund": "B2B"
+   },
+   {
+    "nicht": "intelligence artificielle (in kurzen Titeln)",
+    "stattdessen": "IA",
+    "grund": "zu lang"
+   },
+   {
+    "nicht": "gastronomie",
+    "stattdessen": "restauration",
+    "grund": "falscher Begriff für Gastgewerbe"
+   },
+   {
+    "nicht": "Anglizismen wie 'customer service'",
+    "stattdessen": "service client",
+    "grund": "Franzosen bevorzugen FR-Begriffe"
+   },
+   {
+    "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+    "stattdessen": "nicht erwähnen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Muttersprachler-Lektorat inklusive",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   }
+  ],
+  "glossar": [
+   {
+    "de": "PROJEKT EX",
+    "ziel": "PROJEKT EX",
+    "typ": "Marke",
+    "hinweis": "nie übersetzen"
+   },
+   {
+    "de": "Website erstellen lassen",
+    "ziel": "création de site internet / faire créer son site",
+    "typ": "Keyword",
+    "hinweis": "'site internet' häufiger als 'site web'"
+   },
+   {
+    "de": "Webdesign-Agentur",
+    "ziel": "agence web",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Website",
+    "ziel": "site internet",
+    "typ": "Fachbegriff",
+    "hinweis": "im Titel 'site internet', im Text auch 'site'"
+   },
+   {
+    "de": "Online-Shop",
+    "ziel": "boutique en ligne / site e-commerce",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Unternehmenswebsite",
+    "ziel": "site vitrine",
+    "typ": "Fachbegriff",
+    "hinweis": "fester FR-Begriff für Firmenpräsenz"
+   },
+   {
+    "de": "Landingpage",
+    "ziel": "page d'atterrissage / landing page",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Domain, Hosting",
+    "ziel": "nom de domaine, hébergement",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Betreuung / Wartung",
+    "ziel": "maintenance",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "App entwickeln lassen",
+    "ziel": "développement d'application",
+    "typ": "Keyword",
+    "hinweis": "'appli' umgangssprachlich ok im Text"
+   },
+   {
+    "de": "KI",
+    "ziel": "IA",
+    "typ": "Fachbegriff",
+    "hinweis": "nie 'KI' oder 'AI'"
+   },
+   {
+    "de": "KI-Agentur",
+    "ziel": "agence IA",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Agent",
+    "ziel": "agent IA",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Chatbot",
+    "ziel": "chatbot IA",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Telefonassistent",
+    "ziel": "assistant téléphonique IA / accueil téléphonique IA",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Automatisierung",
+    "ziel": "automatisation",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Dashboard",
+    "ziel": "tableau de bord",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Leadgenerierung",
+    "ziel": "génération de leads",
+    "typ": "Keyword",
+    "hinweis": "nicht 'génération de prospects' im Titel"
+   },
+   {
+    "de": "Firmenliste",
+    "ziel": "liste d'entreprises",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Bewertungs-Signale",
+    "ziel": "signaux d'avis",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Kostenloses Erstgespräch",
+    "ziel": "premier échange gratuit",
+    "typ": "Fachbegriff",
+    "hinweis": "alternativ 'premier rendez-vous offert'"
+   },
+   {
+    "de": "Angebot (Preisangebot)",
+    "ziel": "devis",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "netto zzgl. MwSt.",
+    "ziel": "HT (hors TVA)",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Für Unternehmen",
+    "ziel": "réservé aux entreprises",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Mo–So, 24 Stunden erreichbar",
+    "ziel": "joignables 7j/7, 24h/24",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Projekt anfragen",
+    "ziel": "demander un projet / demander un devis",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Referenzen",
+    "ziel": "références",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Handwerk",
+    "ziel": "artisanat",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Gastronomie",
+    "ziel": "restauration",
+    "typ": "Fachbegriff",
+    "hinweis": "nicht 'gastronomie'"
+   },
+   {
+    "de": "KMU",
+    "ziel": "PME",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Impressum",
+    "ziel": "Impressum (mentions légales)",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Datenschutz / DSGVO",
+    "ziel": "politique de confidentialité / RGPD",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "NRW",
+    "ziel": "NRW (Rhénanie-du-Nord-Westphalie)",
+    "typ": "Ort",
+    "hinweis": ""
+   },
+   {
+    "de": "Beratung in Ihrer Sprache",
+    "ziel": "conseil dans votre langue",
+    "typ": "Pflichtformel",
+    "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass l'assistant téléphonique IA jede Sprache spricht."
+   }
+  ],
+  "prompt": "Übersetze aus dem Deutschen ins Französisch für Unternehmer (B2B). Schreibe so, wie ein muttersprachlicher Texter einer Agentur schreibt, nicht wörtlich. Halte dich strikt an das beigefügte Glossar und an die Liste 'Nicht verwenden'. Anrede: 'vous' (Standard im B2B, auch bei Agenturen). Marken- und Produktnamen nie übersetzen. Preise, Zahlen und E-Mail-Adressen unverändert übernehmen. Keine Werbefloskeln, keine Übertreibungen, kurze Sätze."
+ }
+}

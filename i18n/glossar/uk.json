@@ -1,0 +1,468 @@
+{
+ "sprache": "uk",
+ "marke": {
+  "name": "PROJEKT EX",
+  "regel": "Nie übersetzen, nie transliterieren, immer in Großbuchstaben mit Leerzeichen: PROJEKT EX.",
+  "verboten": [
+   "Projekt EX",
+   "Projekt Ex",
+   "PROJECT EX",
+   "Project EX",
+   "PROJEKTEX",
+   "PROJET EX",
+   "プロジェクトEX",
+   "项目EX",
+   "프로젝트 EX",
+   "ПРОЕКТ EX",
+   "Проект EX",
+   "مشروع EX"
+  ]
+ },
+ "anrede": "Ви (ввічлива форма, з великої літери у зверненні не обов’язково; у текстах сайту – «ви» з малої, дієслова у формі множини).",
+ "tonregeln": [
+  "Kurz: ein Gedanke pro Satz, Kundentexte so kurz wie im Deutschen oder kürzer.",
+  "Konkret: Leistungen, Zahlen und Ergebnisse nennen statt Versprechen.",
+  "Keine Übertreibung, keine Superlative, keine KI-Floskeln (siehe verbotene_floskeln).",
+  "Preise exakt wie auf der deutschen Seite, netto, nur das Zahlenformat der Sprache.",
+  "Коротко, предметно, без канцеляризмів і без русизмів. Без перебільшень."
+ ],
+ "begriffe": {
+  "Website": "сайт",
+  "Landingpage": "лендинг",
+  "Scrollytelling": "скролітелінг",
+  "Leadgenerierung": "лідогенерація",
+  "Performance-Marketing": "performance-маркетинг",
+  "SEO": "SEO",
+  "KI-Agent": "ШІ-агент",
+  "KI-Telefonassistent": "ШІ-телефонний асистент",
+  "Werbeclips": "рекламні ролики",
+  "Ads-Management": "управління рекламою",
+  "Newsletter-Marketing": "email-маркетинг",
+  "Logo Design": "дизайн логотипа",
+  "Print Design": "дизайн для друку",
+  "Merch-Produktion": "виробництво мерчу",
+  "Visualisierung": "візуалізація",
+  "Bewertungs-Löschservice": "сервіс видалення відгуків",
+  "Dashboard": "дашборд",
+  "Warenwirtschaft": "товарний облік",
+  "Kostenloses Erstgespräch": "безкоштовна перша консультація",
+  "Moodboard": "мудборд",
+  "Projekt-Tracking": "трекінг проєкту",
+  "Kennenlernpreis": "ознайомча ціна",
+  "Eröffnungsangebot": "стартова пропозиція",
+  "netto": "нетто",
+  "zzgl. MwSt.": "без ПДВ",
+  "pro Monat": "на місяць",
+  "Mindestlaufzeit": "мінімальний термін",
+  "Einrichtungsgebühr": "плата за налаштування",
+  "Potenzialfinder": "пошук потенціалу",
+  "Ad Creatives": "рекламні креативи",
+  "Funnel": "воронка",
+  "PROJEKT EX": "PROJEKT EX",
+  "Website erstellen lassen": "створення сайтів / замовити сайт",
+  "Website (schlüsselfertig)": "сайт під ключ",
+  "Webdesign-Agentur": "веб-студія",
+  "Online-Shop": "інтернет-магазин",
+  "Visitenkarten-Website": "сайт-візитка",
+  "Domain, Hosting": "домен, хостинг",
+  "Betreuung": "підтримка",
+  "App": "додаток",
+  "KI": "ШІ (штучний інтелект)",
+  "KI-Agentur": "ШІ-агенція / AI-агенція",
+  "KI-Chatbot": "ШІ-чат-бот / чат-бот",
+  "Automatisierung": "автоматизація",
+  "Firmenliste": "список компаній / база компаній",
+  "Bewertungs-Signale": "сигнали з відгуків",
+  "Angebot (Preisangebot)": "комерційна пропозиція",
+  "netto zzgl. MwSt.": "нетто, без ПДВ (MwSt.)",
+  "Für Unternehmen": "лише для компаній",
+  "Mo–So, 24 Stunden erreichbar": "на зв'язку пн–нд, 24 години",
+  "Projekt anfragen": "обговорити проєкт",
+  "Referenzen": "портфоліо",
+  "Handwerk": "ремесло (Bau: будівництво та ремонт)",
+  "Gastronomie": "гастрономія / ресторани й кафе",
+  "KMU": "малий і середній бізнес",
+  "Impressum": "Impressum (вихідні дані)",
+  "Datenschutz / DSGVO": "політика конфіденційності / DSGVO (GDPR)",
+  "Ratingen / Düsseldorf / Ruhrgebiet": "Ратінген / Дюссельдорф / Рур",
+  "Beratung in Ihrer Sprache": "консультація вашою мовою"
+ },
+ "feste_formulierungen": {
+  "Leistungen": "Послуги",
+  "Prozess": "Процес",
+  "Branchen": "Галузі",
+  "Preise": "Ціни",
+  "Kontakt": "Контакт",
+  "Projekt starten": "Почати проєкт",
+  "Anfrage senden": "Надіслати запит",
+  "Kostenloses Erstgespräch anfragen": "Записатися на безкоштовну консультацію",
+  "{n} € zzgl. MwSt.": "{n} € без ПДВ",
+  "{n} € / Monat zzgl. MwSt.": "{n} € / місяць без ПДВ",
+  "ab {n} € zzgl. MwSt.": "від {n} € без ПДВ"
+ },
+ "preisformat": "1 290 € (нерозривний пробіл між тисячами) + без ПДВ",
+ "verbotene_floskeln": [
+  "у сучасному цифровому світі",
+  "в епоху цифровізації",
+  "безшовн",
+  "розкрийте потенціал",
+  "розкрити потенціал",
+  "революційн",
+  "на новий рівень",
+  "гейм-чейнджер",
+  "ідеальне рішення",
+  "неперевершен"
+ ],
+ "verbotene_floskeln_de_vorlage": [
+  "In der heutigen digitalen Welt",
+  "nahtlos",
+  "entfesseln",
+  "revolutionär",
+  "auf das nächste Level",
+  "Game-Changer",
+  "bahnbrechend",
+  "eintauchen",
+  "unvergleichlich"
+ ],
+ "pruefbegriffe": {
+  "Leadgenerierung": "лідогенерація",
+  "Newsletter-Marketing": "email-маркетинг",
+  "Ads-Management": "управління рекламою",
+  "Werbeclips": "рекламні ролики",
+  "Kennenlernpreis": "ознайомча ціна",
+  "Eröffnungsangebot": "стартова пропозиція",
+  "zzgl. MwSt.": "без ПДВ",
+  "Mindestlaufzeit": "мінімальний термін",
+  "Einrichtungsgebühr": "плата за налаштування",
+  "Bewertungs-Löschservice": "сервіс видалення відгуків",
+  "Potenzialfinder": "пошук потенціалу"
+ },
+ "seo_keywords": [
+  "створення сайтів у німеччині",
+  "розробка сайтів під ключ",
+  "веб студія",
+  "бізнес в німеччині для українців",
+  "чат бот для сайту",
+  "ai агенція",
+  "сайт під ключ",
+  "створення сайтів",
+  "сайт під ключ замовити",
+  "створення сайту ціна",
+  "розробка сайту під ключ ціна",
+  "створення веб сайту ціна",
+  "створення сайтів дюссельдорф",
+  "веб студія німеччина",
+  "бізнес в німеччині",
+  "webdesign düsseldorf",
+  "projektex контакти",
+  "замовити сайт",
+  "голосовий асистент для бізнесу",
+  "голосовий бот",
+  "голосовий ai",
+  "ai асистент телефон",
+  "ai агентство",
+  "ai агенти",
+  "ші для бізнесу",
+  "впровадження ші",
+  "чат бот для бізнесу",
+  "голосовий чат бот",
+  "ai чат бот",
+  "розробка мобільних додатків",
+  "розробка додатків",
+  "розробка веб додатків",
+  "розробка мобільних додатків під ключ",
+  "скільки коштує сайт",
+  "скільки коштує сайт під ключ",
+  "скільки коштує сайт візитка",
+  "приклади сайтів",
+  "портфоліо веб студії",
+  "лідогенерація",
+  "лідогенерація це",
+  "b2b лідогенерація"
+ ],
+ "_seo_keywords_hinweis": "Aus seo-texte.json und woerterbuch-<code>.json (SEO & SICHTBARKEIT). Title, Meta, H1, H2 kommen 1:1 aus seo-texte.json.",
+ "seo_woerterbuch": {
+  "quelle": "/workspace/seo/mehrsprachig/woerterbuch-uk.json (SEO & SICHTBARKEIT, 04.12.2026)",
+  "anrede": "'ви/Ви' (höflich). Kein 'ти'.",
+  "formate": "Datum 4 грудня 2026 р. bzw. 04.12.2026; Zahlen 1 250,50; Währung 1 250 € ; 'нетто, без ПДВ (MwSt.)'; Wochentage 'пн–нд'; Apostroph ʼ bzw. ' (з'явиться).",
+  "nie_uebersetzen": [
+   "PROJEKT EX",
+   "Engelstränen UG",
+   "projektex.de",
+   "kontakt@projektex.de",
+   "NOCTRA",
+   "WERKAKTE",
+   "NOVA",
+   "Ofen & Olive",
+   "FLUTLICHT 27",
+   "Golfclub Hohe Weide",
+   "PHYSIO KERN",
+   "SHK KRONE",
+   "FELD & PARTNER",
+   "Google",
+   "WhatsApp",
+   "SEO",
+   "NRW"
+  ],
+  "nicht_verwenden": [
+   {
+    "nicht": "Russismen: 'приложение', 'сайт под ключ', 'проект' (mit е)",
+    "stattdessen": "додаток, сайт під ключ, проєкт",
+    "grund": "nie aus dem Russischen übernehmen"
+   },
+   {
+    "nicht": "'UK' als Englisch behandeln",
+    "stattdessen": "uk = Ukrainisch",
+    "grund": "Sprachcode"
+   },
+   {
+    "nicht": "ти",
+    "stattdessen": "ви",
+    "grund": "B2B"
+   },
+   {
+    "nicht": "інноваційні рішення / вийти на новий рівень",
+    "stattdessen": "konkreter Nutzen",
+    "grund": "Floskel"
+   },
+   {
+    "nicht": "штучний інтелект (in kurzen Titeln)",
+    "stattdessen": "ШІ",
+    "grund": "zu lang"
+   },
+   {
+    "nicht": "ціни в гривнях",
+    "stattdessen": "nur Euro",
+    "grund": "Preise netto in €"
+   },
+   {
+    "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+    "stattdessen": "nicht erwähnen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   },
+   {
+    "nicht": "Muttersprachler-Lektorat inklusive",
+    "stattdessen": "nicht versprechen; noch offen",
+    "grund": "offenes Produktmerkmal"
+   }
+  ],
+  "glossar": [
+   {
+    "de": "PROJEKT EX",
+    "ziel": "PROJEKT EX",
+    "typ": "Marke",
+    "hinweis": "nie transliterieren"
+   },
+   {
+    "de": "Website erstellen lassen",
+    "ziel": "створення сайтів / замовити сайт",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Website (schlüsselfertig)",
+    "ziel": "сайт під ключ",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Webdesign-Agentur",
+    "ziel": "веб-студія",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Website",
+    "ziel": "сайт",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Online-Shop",
+    "ziel": "інтернет-магазин",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Landingpage",
+    "ziel": "лендинг",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Visitenkarten-Website",
+    "ziel": "сайт-візитка",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Domain, Hosting",
+    "ziel": "домен, хостинг",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Betreuung",
+    "ziel": "підтримка",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "App",
+    "ziel": "додаток",
+    "typ": "Keyword",
+    "hinweis": "'застосунок' ist normativ korrekt, gesucht wird 'додаток' → im Text beide, in Title/H1 'додаток'"
+   },
+   {
+    "de": "KI",
+    "ziel": "ШІ (штучний інтелект)",
+    "typ": "Fachbegriff",
+    "hinweis": "'AI' in Latein wird auch gesucht ('ai агенція')"
+   },
+   {
+    "de": "KI-Agentur",
+    "ziel": "ШІ-агенція / AI-агенція",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Agent",
+    "ziel": "ШІ-агент",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Chatbot",
+    "ziel": "ШІ-чат-бот / чат-бот",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "KI-Telefonassistent",
+    "ziel": "голосовий ШІ-асистент / ШІ-асистент для дзвінків",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Automatisierung",
+    "ziel": "автоматизація",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Dashboard",
+    "ziel": "дашборд",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Leadgenerierung",
+    "ziel": "лідогенерація",
+    "typ": "Keyword",
+    "hinweis": ""
+   },
+   {
+    "de": "Firmenliste",
+    "ziel": "список компаній / база компаній",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Bewertungs-Signale",
+    "ziel": "сигнали з відгуків",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Kostenloses Erstgespräch",
+    "ziel": "перша консультація безкоштовна",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Angebot (Preisangebot)",
+    "ziel": "комерційна пропозиція",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "netto zzgl. MwSt.",
+    "ziel": "нетто, без ПДВ (MwSt.)",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Für Unternehmen",
+    "ziel": "лише для компаній",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Mo–So, 24 Stunden erreichbar",
+    "ziel": "на зв'язку пн–нд, 24 години",
+    "typ": "Pflichtformel",
+    "hinweis": ""
+   },
+   {
+    "de": "Projekt anfragen",
+    "ziel": "обговорити проєкт",
+    "typ": "Fachbegriff",
+    "hinweis": "'проєкт' mit є (moderne Norm)"
+   },
+   {
+    "de": "Referenzen",
+    "ziel": "портфоліо",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Handwerk",
+    "ziel": "ремесло (Bau: будівництво та ремонт)",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Gastronomie",
+    "ziel": "гастрономія / ресторани й кафе",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "KMU",
+    "ziel": "малий і середній бізнес",
+    "typ": "Fachbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Impressum",
+    "ziel": "Impressum (вихідні дані)",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Datenschutz / DSGVO",
+    "ziel": "політика конфіденційності / DSGVO (GDPR)",
+    "typ": "Rechtsbegriff",
+    "hinweis": ""
+   },
+   {
+    "de": "Ratingen / Düsseldorf / Ruhrgebiet",
+    "ziel": "Ратінген / Дюссельдорф / Рур",
+    "typ": "Ort",
+    "hinweis": ""
+   },
+   {
+    "de": "Beratung in Ihrer Sprache",
+    "ziel": "консультація вашою мовою",
+    "typ": "Pflichtformel",
+    "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der ШІ-асистент jede Sprache spricht."
+   }
+  ],
+  "prompt": "Übersetze aus dem Deutschen ins Ukrainisch für Unternehmer (B2B). Schreibe so, wie ein muttersprachlicher Texter einer Agentur schreibt, nicht wörtlich. Halte dich strikt an das beigefügte Glossar und an die Liste 'Nicht verwenden'. Anrede: 'ви/Ви' (höflich). Marken- und Produktnamen nie übersetzen. Preise, Zahlen und E-Mail-Adressen unverändert übernehmen. Keine Werbefloskeln, keine Übertreibungen, kurze Sätze."
+ }
+}

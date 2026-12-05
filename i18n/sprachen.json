@@ -1,0 +1,195 @@
+{
+ "_hinweis": "Reihenfolge = Livegang-Reihenfolge (Eugen 04.12.). Slugs und og:locale aus i18n/seo/seo-texte.json (Kopie von /workspace/seo/mehrsprachig). Nach dem Livegang Slugs nie mehr ändern.",
+ "de": {
+  "code": "de",
+  "name": "Deutsch",
+  "hreflang": "de",
+  "og": "de_DE",
+  "dir": "ltr",
+  "label": "Sprache",
+  "slugs": {
+   "index": "",
+   "preise": "preise",
+   "kontakt": "kontakt",
+   "websites": "leistungen/websites",
+   "lokal": "webdesign-duesseldorf"
+  }
+ },
+ "sprachen": [
+  {
+   "code": "en",
+   "name": "English",
+   "hreflang": "en",
+   "og": "en_US",
+   "dir": "ltr",
+   "label": "Language",
+   "slugs": {
+    "index": "",
+    "preise": "prices",
+    "kontakt": "contact",
+    "websites": "website-design",
+    "lokal": "web-design-duesseldorf"
+   }
+  },
+  {
+   "code": "tr",
+   "name": "Türkçe",
+   "hreflang": "tr",
+   "og": "tr_TR",
+   "dir": "ltr",
+   "label": "Dil",
+   "slugs": {
+    "index": "",
+    "preise": "fiyatlar",
+    "kontakt": "iletisim",
+    "websites": "web-sitesi-yaptirma",
+    "lokal": "web-tasarim-duesseldorf"
+   }
+  },
+  {
+   "code": "ru",
+   "name": "Русский",
+   "hreflang": "ru",
+   "og": "ru_RU",
+   "dir": "ltr",
+   "label": "Язык",
+   "slugs": {
+    "index": "",
+    "preise": "prices",
+    "kontakt": "contact",
+    "websites": "websites",
+    "lokal": "web-design-duesseldorf"
+   }
+  },
+  {
+   "code": "ar",
+   "name": "العربية",
+   "hreflang": "ar",
+   "og": "ar_AR",
+   "dir": "rtl",
+   "label": "اللغة",
+   "slugs": {
+    "index": "",
+    "preise": "prices",
+    "kontakt": "contact",
+    "websites": "websites",
+    "lokal": "web-design-duesseldorf"
+   }
+  },
+  {
+   "code": "uk",
+   "name": "Українська",
+   "hreflang": "uk",
+   "og": "uk_UA",
+   "dir": "ltr",
+   "label": "Мова",
+   "slugs": {
+    "index": "",
+    "preise": "prices",
+    "kontakt": "contact",
+    "websites": "websites",
+    "lokal": "web-design-duesseldorf"
+   }
+  },
+  {
+   "code": "zh",
+   "name": "中文（简体）",
+   "hreflang": "zh-Hans",
+   "og": "zh_CN",
+   "dir": "ltr",
+   "label": "语言",
+   "slugs": {
+    "index": "",
+    "preise": "prices",
+    "kontakt": "contact",
+    "websites": "websites",
+    "lokal": "web-design-duesseldorf"
+   }
+  },
+  {
+   "code": "ja",
+   "name": "日本語",
+   "hreflang": "ja",
+   "og": "ja_JP",
+   "dir": "ltr",
+   "label": "言語",
+   "slugs": {
+    "index": "",
+    "preise": "prices",
+    "kontakt": "contact",
+    "websites": "websites",
+    "lokal": "web-design-duesseldorf"
+   }
+  },
+  {
+   "code": "ko",
+   "name": "한국어",
+   "hreflang": "ko",
+   "og": "ko_KR",
+   "dir": "ltr",
+   "label": "언어",
+   "slugs": {
+    "index": "",
+    "preise": "prices",
+    "kontakt": "contact",
+    "websites": "websites",
+    "lokal": "web-design-duesseldorf"
+   }
+  },
+  {
+   "code": "nl",
+   "name": "Nederlands",
+   "hreflang": "nl",
+   "og": "nl_NL",
+   "dir": "ltr",
+   "label": "Taal",
+   "slugs": {
+    "index": "",
+    "preise": "prijzen",
+    "kontakt": "contact",
+    "websites": "website-laten-maken",
+    "lokal": "webdesign-duesseldorf"
+   }
+  },
+  {
+   "code": "fr",
+   "name": "Français",
+   "hreflang": "fr",
+   "og": "fr_FR",
+   "dir": "ltr",
+   "label": "Langue",
+   "slugs": {
+    "index": "",
+    "preise": "tarifs",
+    "kontakt": "contact",
+    "websites": "creation-site-internet",
+    "lokal": "agence-web-duesseldorf"
+   }
+  }
+ ],
+ "seiten": [
+  "index",
+  "preise",
+  "kontakt"
+ ],
+ "seo_schluessel": {
+  "index": "start",
+  "preise": "preise",
+  "kontakt": "kontakt",
+  "websites": "websites",
+  "lokal": "lokal"
+ },
+ "available_language": [
+  "de",
+  "en",
+  "tr",
+  "ru",
+  "ar",
+  "uk",
+  "zh",
+  "ja",
+  "ko",
+  "nl",
+  "fr"
+ ]
+}

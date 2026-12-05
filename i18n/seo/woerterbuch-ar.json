@@ -1,0 +1,358 @@
+{
+ "sprache": "ar",
+ "name": "Arabisch (Hocharabisch/MSA, RTL)",
+ "anrede": "Hocharabisch (فصحى), höflich-neutral; direkte Ansprache in der 2. Person ist üblich ('شركتك'), ohne Dialekt.",
+ "formate": "Datum 4 ديسمبر 2026 (in DE üblicher als كانون الأول); westliche Ziffern 0–9 verwenden (in DE/Maghreb verbreitet, Google indexiert beides); Währung 1.250 € ; 'دون ضريبة القيمة المضافة (MwSt.)'; RTL: lateinische Wörter (PROJEKT EX, E-Mail) in <bdi> oder dir=ltr-Span einbetten, damit Satzzeichen nicht springen.",
+ "nie_uebersetzen": [
+  "PROJEKT EX",
+  "Engelstränen UG",
+  "projektex.de",
+  "kontakt@projektex.de",
+  "NOCTRA",
+  "WERKAKTE",
+  "NOVA",
+  "Ofen & Olive",
+  "FLUTLICHT 27",
+  "Golfclub Hohe Weide",
+  "PHYSIO KERN",
+  "SHK KRONE",
+  "FELD & PARTNER",
+  "Google",
+  "WhatsApp",
+  "SEO",
+  "NRW"
+ ],
+ "glossar": [
+  {
+   "de": "PROJEKT EX",
+   "ziel": "PROJEKT EX",
+   "typ": "Marke",
+   "hinweis": "lateinisch lassen, in <bdi> einbetten"
+  },
+  {
+   "de": "Website erstellen lassen",
+   "ziel": "تصميم موقع إلكتروني",
+   "typ": "Keyword",
+   "hinweis": "Suchende schreiben oft ohne Hamza: 'الكتروني'"
+  },
+  {
+   "de": "Webdesign-Agentur",
+   "ziel": "شركة تصميم مواقع",
+   "typ": "Keyword",
+   "hinweis": "nicht 'وكالة تصميم ويب'"
+  },
+  {
+   "de": "Website",
+   "ziel": "موقع إلكتروني",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Online-Shop",
+   "ziel": "متجر إلكتروني",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Landingpage",
+   "ziel": "صفحة هبوط",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Domain, Hosting",
+   "ziel": "الدومين (اسم النطاق)، الاستضافة",
+   "typ": "Fachbegriff",
+   "hinweis": "'دومين' ist umgangssprachlich verbreitet"
+  },
+  {
+   "de": "Betreuung",
+   "ziel": "الدعم والصيانة",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "App-Entwicklung",
+   "ziel": "تطوير تطبيقات / برمجة تطبيقات",
+   "typ": "Keyword",
+   "hinweis": "'برمجة' ebenfalls stark gesucht"
+  },
+  {
+   "de": "KI",
+   "ziel": "الذكاء الاصطناعي",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Agentur",
+   "ziel": "وكالة ذكاء اصطناعي",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Agent",
+   "ziel": "وكيل ذكاء اصطناعي",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KI-Chatbot",
+   "ziel": "شات بوت ذكاء اصطناعي",
+   "typ": "Keyword",
+   "hinweis": "'روبوت محادثة' korrekt, aber seltener gesucht"
+  },
+  {
+   "de": "KI-Telefonassistent",
+   "ziel": "مساعد هاتفي بالذكاء الاصطناعي / رد آلي على المكالمات",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Automatisierung",
+   "ziel": "أتمتة",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Dashboard",
+   "ziel": "لوحة بيانات",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Leadgenerierung",
+   "ziel": "توليد العملاء المحتملين",
+   "typ": "Keyword",
+   "hinweis": ""
+  },
+  {
+   "de": "Firmenliste",
+   "ziel": "قائمة شركات",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Bewertungs-Signale",
+   "ziel": "إشارات التقييمات",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Kostenloses Erstgespräch",
+   "ziel": "استشارة أولى مجانية",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Angebot (Preisangebot)",
+   "ziel": "عرض سعر",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "netto zzgl. MwSt.",
+   "ziel": "صافية دون ضريبة القيمة المضافة (MwSt.)",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Für Unternehmen",
+   "ziel": "للشركات فقط",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Mo–So, 24 Stunden erreichbar",
+   "ziel": "متاحون طوال أيام الأسبوع على مدار 24 ساعة",
+   "typ": "Pflichtformel",
+   "hinweis": ""
+  },
+  {
+   "de": "Projekt anfragen",
+   "ziel": "اطلب مشروعك",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Referenzen",
+   "ziel": "أعمالنا",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Handwerk",
+   "ziel": "الحرف (Bau: البناء والتشطيب)",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Gastronomie",
+   "ziel": "المطاعم والمقاهي",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "KMU",
+   "ziel": "الشركات الصغيرة والمتوسطة",
+   "typ": "Fachbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Impressum",
+   "ziel": "Impressum (بيانات الناشر)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Datenschutz / DSGVO",
+   "ziel": "سياسة الخصوصية / اللائحة العامة لحماية البيانات (DSGVO)",
+   "typ": "Rechtsbegriff",
+   "hinweis": ""
+  },
+  {
+   "de": "Ratingen / Düsseldorf / Ruhrgebiet / NRW",
+   "ziel": "راتينغن / دوسلدورف / منطقة الرور / ولاية شمال الراين وستفاليا (NRW)",
+   "typ": "Ort",
+   "hinweis": ""
+  },
+  {
+   "de": "Beratung in Ihrer Sprache",
+   "ziel": "استشارة بلغتك",
+   "typ": "Pflichtformel",
+   "hinweis": "in Meta und H2 von Start und Kontakt; gilt für alle Sprachen. Bedeutet: wir antworten auf Anfragen, notfalls mit KI-Übersetzung – nicht, dass der مساعد هاتفي jede Sprache spricht."
+  }
+ ],
+ "nicht_verwenden": [
+  {
+   "nicht": "Dialekt (z. B. شو، هلق، إزاي)",
+   "stattdessen": "فصحى",
+   "grund": "neutral für alle Herkunftsländer"
+  },
+  {
+   "nicht": "روبوت دردشة (im Titel)",
+   "stattdessen": "شات بوت",
+   "grund": "seltener gesucht"
+  },
+  {
+   "nicht": "ثورة رقمية / حلول مبتكرة لا مثيل لها",
+   "stattdessen": "konkreter Nutzen",
+   "grund": "Floskel"
+  },
+  {
+   "nicht": "Ostarabische Ziffern ١٢٣ gemischt mit 0–9",
+   "stattdessen": "einheitlich 0–9",
+   "grund": "Konsistenz"
+  },
+  {
+   "nicht": "Lateinische Klammern/Satzzeichen ohne RTL-Prüfung",
+   "stattdessen": "<bdi>/dir-Kapselung",
+   "grund": "Darstellungsfehler"
+  },
+  {
+   "nicht": "den KI-Telefonassistenten in dieser Sprache versprechen",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Telegram-, WhatsApp- oder WeChat-Bots als Angebot",
+   "stattdessen": "nicht erwähnen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  },
+  {
+   "nicht": "Muttersprachler-Lektorat inklusive",
+   "stattdessen": "nicht versprechen; noch offen",
+   "grund": "offenes Produktmerkmal"
+  }
+ ],
+ "keywords": {
+  "start": {
+   "haupt": "تصميم مواقع في ألمانيا",
+   "neben": [
+    "شركة تصميم مواقع",
+    "تصميم مواقع الكترونية",
+    "تطوير تطبيقات الجوال",
+    "شات بوت ذكاء اصطناعي"
+   ]
+  },
+  "websites": {
+   "haupt": "تصميم مواقع الكترونية",
+   "neben": [
+    "شركة تصميم مواقع في المانيا",
+    "تصميم موقع شركة",
+    "برمجة مواقع",
+    "تصميم مواقع الويب"
+   ]
+  },
+  "preise": {
+   "haupt": "سعر تصميم موقع الكتروني",
+   "neben": [
+    "تكلفة تصميم موقع الكتروني",
+    "اسعار تصميم المواقع"
+   ]
+  },
+  "lokal": {
+   "haupt": "تصميم مواقع دوسلدورف",
+   "neben": [
+    "شركة تصميم مواقع في المانيا",
+    "دوسلدورف المانيا",
+    "webdesign düsseldorf"
+   ]
+  },
+  "kontakt": {
+   "haupt": "projektex اتصل بنا",
+   "neben": [
+    "طلب عرض سعر موقع"
+   ]
+  },
+  "ki-telefonassistent": {
+   "haupt": "رد آلي على المكالمات",
+   "neben": [
+    "رد آلي للمكالمات",
+    "مساعد صوتي ذكي",
+    "الرد على المكالمات تلقائيا"
+   ]
+  },
+  "ki-agentur": {
+   "haupt": "وكالة ذكاء اصطناعي",
+   "neben": [
+    "حلول الذكاء الاصطناعي للشركات",
+    "شات بوت ذكاء اصطناعي",
+    "أتمتة الأعمال"
+   ]
+  },
+  "chatbots": {
+   "haupt": "شات بوت ذكاء اصطناعي",
+   "neben": [
+    "شات بوت عربي",
+    "شات بوت للمواقع"
+   ]
+  },
+  "apps": {
+   "haupt": "تطوير تطبيقات الجوال",
+   "neben": [
+    "برمجة تطبيقات الجوال",
+    "تطوير تطبيقات الويب",
+    "برمجة تطبيقات الهواتف الذكية"
+   ]
+  },
+  "website-kosten": {
+   "haupt": "تكلفة تصميم موقع الكتروني",
+   "neben": [
+    "سعر تصميم موقع الكتروني",
+    "سعر تصميم موقع ووردبريس"
+   ]
+  },
+  "referenzen": {
+   "haupt": "نماذج مواقع شركات",
+   "neben": [
+    "أمثلة مواقع إلكترونية"
+   ]
+  },
+  "leadgenerierung": {
+   "haupt": "توليد العملاء المحتملين",
+   "neben": [
+    "lead generation"
+   ]
+  }
+ }
+}
