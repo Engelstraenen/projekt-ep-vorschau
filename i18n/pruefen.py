@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Prüft die Sprachversionen (WS-29). Aufruf: python3 i18n/pruefen.py [--json bericht.json]
-FEHLER: verbotene KI-Floskel, Wort aus „nicht verwenden“ (SEO-Wörterbuch), Title/Meta/H1 nicht 1:1 aus seo-texte.json, Preis in Überschriften von /preise, fehlendes noindex, veränderte deutsche Seiten, falsche Markenschreibung, fehlender Pflichtbegriff aus dem Glossar,
+FEHLER: verbotene KI-Floskel, Wort aus „nicht verwenden“ (SEO-Wörterbuch), Title/Meta/H1 nicht 1:1 aus seo-texte.json, Preis in Überschriften von /preise, fehlendes noindex, fehlender Sprachumschalter oder hreflang auf deutschen Seiten, falsche Markenschreibung, fehlender Pflichtbegriff aus dem Glossar,
 abweichende Preise gegenüber der deutschen Seite, fehlende/falsche hreflang-, lang- oder dir-Angaben,
 interne Links ohne Ziel. HINWEIS: deutsche Reststellen (unübersetzte Textstücke)."""
 import html, json, os, re, subprocess, sys
@@ -119,9 +119,29 @@ def main():
             rest = [t for t in Q['seg'].values() if len(t) > 14 and re.search(r'[a-zäöüß]{4} [a-zäöüß]{3}', t) and html.unescape(t) in v]
             if rest: warns.append(f'{c}/{s}: {len(rest)} deutsche Textstücke: ' + ' | '.join(x[:50] for x in rest[:5]))
             r.setdefault('fehler', {})[s] = len(errs) - e0
-    # deutsche Seiten dürfen nicht verändert sein
-    d = subprocess.run(['git', '-C', ROOT, 'diff', '--name-only', 'HEAD', '--'] + [x + '.html' for x in SEITEN] + ['leistungen/websites.html'], capture_output=True, text=True).stdout.strip()
-    if d: errs.append('deutsche Seiten verändert: ' + d.replace('\n', ', '))
+    # deutsche Seiten: Umschalter (Header + Mobilmenü) und hreflang auf übersetzten Seiten
+    for rel in B.de_public_pages():
+        h = open(os.path.join(ROOT, rel), encoding='utf-8').read()
+        if '<header class="top">' not in h:
+            continue  # Weiterleitungsseiten ohne Kopfzeile
+        if 'class="lang-switch"' not in h:
+            errs.append(f'de/{rel}: Sprachumschalter im Header fehlt')
+        if '<div class="mega" id="mega"' in h and 'class="mega-langs"' not in h:
+            errs.append(f'de/{rel}: Sprachumschalter im Mobilmenü fehlt')
+        seite = B.seite_for_de(rel)
+        if seite:
+            want = B.url(B.DE, seite)
+            hl = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', h))
+            if len(hl) != len(ALL) + 1 or hl.get('de') != want or 'x-default' not in hl:
+                errs.append(f'de/{rel}: hreflang unvollständig ({len(hl)})')
+            for code, u in hl.items():
+                if not target(u.replace(DOMAIN, '')):
+                    errs.append(f'de/{rel}: hreflang {code} -> {u} ohne Ziel')
+        # Umschalter-Links
+        for href in re.findall(r'<details class="lang-switch">.*?</details>', h, flags=re.S):
+            for u in re.findall(r'href="([^"]+)"', href):
+                if not target(u):
+                    errs.append(f'de/{rel}: Umschalter-Link ohne Ziel {u}')
     sm = open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read()
     for l in LANGS:
         for s in SEITEN:

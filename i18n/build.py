@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sprachversionen von projektex.de bauen (WS-29).
 
-Quelle: die deutschen Seiten (index, preise, kontakt) – sie werden NICHT verändert.
+Quelle: die deutschen Seiten (index, preise, kontakt). Inhalt und Design bleiben, es kommen nur Sprachumschalter (Header und Mobilmenü) und auf Seiten mit Übersetzung hreflang dazu.
 Je Sprache entsteht /<code>/index.html und /<code>/<slug>.html (Slugs in i18n/sprachen.json, aus SEOs seo-texte.json).
   i18n/texte/<code>.json    Fließtext (seg), Sätze mit Auszeichnung (html), Skripttexte (skript), UI (ui)
   i18n/seo/seo-texte.json   Title, Meta, H1, H2 von SEO & SICHTBARKEIT – werden 1:1 übernommen, nie übersetzt
@@ -50,6 +50,95 @@ def hreflang_links(seite):
 def switch_lis(cur, seite):
     return ''.join(f'<li><a href="{rel_path(l, seite)}" hreflang="{l["hreflang"]}" lang="{l["hreflang"]}"'
                    + (' aria-current="true"' if l['code'] == cur['code'] else '') + f'>{l["name"]}</a></li>' for l in ALL)
+
+
+def de_href(rel):
+    rel = rel.replace('\\', '/')
+    if rel in ('index.html', ''):
+        return '/'
+    return '/' + (rel[:-5] if rel.endswith('.html') else rel)
+
+
+def seite_for_de(rel):
+    name = rel.replace('\\', '/')
+    if name == 'index.html':
+        return 'index'
+    stem = name[:-5] if name.endswith('.html') else name
+    return stem if stem in SEITEN else None
+
+
+def switch_lis_de(rel):
+    seite = seite_for_de(rel)
+    href_de = de_href(rel)
+    out = []
+    for l in ALL:
+        href = href_de if l['code'] == 'de' else (rel_path(l, seite) if seite else rel_path(l, 'index'))
+        cur = ' aria-current="true"' if l['code'] == 'de' else ''
+        out.append(f'<li><a href="{href}" hreflang="{l["hreflang"]}" lang="{l["hreflang"]}"{cur}>{l["name"]}</a></li>')
+    return ''.join(out)
+
+
+def de_public_pages():
+    out = []
+    for pat in ('*.html', 'leistungen/*.html', 'branchen/*.html'):
+        import glob
+        for f in glob.glob(os.path.join(ROOT, pat)):
+            rel = os.path.relpath(f, ROOT).replace('\\', '/')
+            out.append(rel)
+    return sorted(out)
+
+
+def strip_de_i18n(s):
+    s = re.sub(r'\n?<!--i18n:hreflang-->.*?<!--/i18n:hreflang-->\n?', '\n', s, flags=re.S)
+    s = re.sub(r'\n?<link rel="stylesheet" href="/assets/i18n.css">\n?', '\n', s)
+    s = re.sub(r'<details class="lang-switch">.*?</details>', '', s, flags=re.S)
+    s = re.sub(r'<nav class="mega-langs"[^>]*>.*?</nav>', '', s, flags=re.S)
+    return s
+
+
+def inject_de(rel, s):
+    """Sprachumschalter und (nur bei übersetzten Seiten) hreflang in eine deutsche Seite einsetzen. Inhalt unverändert."""
+    s = strip_de_i18n(s)
+    if '<header class="top">' not in s:
+        return s  # Weiterleitungsseiten ohne Kopfzeile bleiben unverändert
+    seite = seite_for_de(rel)
+    if seite:
+        block = '<!--i18n:hreflang-->\n' + hreflang_links(seite) + '<!--/i18n:hreflang-->\n'
+        s, n = re.subn(r'(<link rel="canonical" href="[^"]*">\n)', lambda m: m.group(1) + block, s, count=1)
+        if n != 1:
+            sys.exit(f'{rel}: canonical für hreflang nicht gefunden')
+    if '</head>' not in s:
+        sys.exit(f'{rel}: </head> fehlt')
+    s = s.replace('</head>', '<link rel="stylesheet" href="/assets/i18n.css">\n</head>', 1)
+    lis = switch_lis_de(rel)
+    sw = (f'<details class="lang-switch"><summary aria-label="Sprache: Deutsch"><span aria-hidden="true">DE</span></summary><ul>{lis}</ul></details>')
+    if re.search(r'<div class="right">', s):
+        s, n = re.subn(r'(<header class="top">.*?<div class="right">)', lambda m: m.group(1) + sw, s, count=1, flags=re.S)
+        if n != 1:
+            sys.exit(f'{rel}: Header-.right nicht eindeutig')
+    elif re.search(r'<header class="top">', s):
+        s, n = re.subn(r'(<header class="top">\s*<a class="brand"[^>]*>.*?</a>)', lambda m: m.group(1) + sw, s, count=1, flags=re.S)
+        if n != 1:
+            sys.exit(f'{rel}: 404-Header für Umschalter nicht gefunden')
+    else:
+        sys.exit(f"{rel}: header.top ohne einsetzbare Stelle")
+    if re.search(r'<div class="mega" id="mega"', s):
+        s, n = re.subn(r'(<div class="mega" id="mega"[^>]*>\n?)', lambda m: m.group(1) + f'<nav class="mega-langs" aria-label="Sprache"><ul>{lis}</ul></nav>', s, count=1)
+        if n != 1:
+            sys.exit(f'{rel}: mega-Menü nicht eindeutig')
+    return s
+
+
+def write_de_pages():
+    n = 0
+    for rel in de_public_pages():
+        p = os.path.join(ROOT, rel)
+        src = open(p, encoding='utf-8').read()
+        out = inject_de(rel, src)
+        if out != src:
+            open(p, 'w', encoding='utf-8').write(out)
+        n += 1
+    print('de-seiten mit Umschalter:', n)
 
 
 def esc(t):
@@ -296,12 +385,13 @@ def main():
             for f in os.listdir(d):
                 if f.endswith('.html'): os.remove(os.path.join(d, f))
     for seite in SEITEN:
-        src = open(os.path.join(ROOT, seite + '.html'), encoding='utf-8').read()
+        src = strip_de_i18n(open(os.path.join(ROOT, seite + '.html'), encoding='utf-8').read())
         for l in LANGS:
             T = json.load(open(os.path.join(I18N, 'texte', l['code'] + '.json'), encoding='utf-8'))
             out = build_lang(l, seite, src, T)
             os.makedirs(os.path.join(ROOT, l['code']), exist_ok=True)
             open(out_file(l, seite), 'w', encoding='utf-8').write(out)
+    write_de_pages()
     update_htaccess(stale); write_sitemap()
     # Abschluss mit dem CI-Werkzeug, damit `python3 tools/csp.py && git diff --exit-code` grün bleibt
     import subprocess
