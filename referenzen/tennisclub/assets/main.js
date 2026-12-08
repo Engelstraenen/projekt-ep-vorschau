@@ -125,7 +125,7 @@
     tio.observe(csvg);
   }
 
-  /* ---------- Buchungen für die Club-App (gleiche Herkunft engelstraenen.github.io) ---------- */
+  /* ---------- Buchungen für die Club-App (gemeinsamer Browser-Speicher mit der Club-App) ---------- */
   const tkSave = (b) => { try { const L = JSON.parse(localStorage.getItem('tk-bookings') || '[]'); L.push(Object.assign({ id: 'w' + Date.now(), src: 'web', ts: Date.now() }, b)); localStorage.setItem('tk-bookings', JSON.stringify(L)); } catch (e) {} };
   const tkIso = (d) => { const x = new Date(); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() + d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; };
 
