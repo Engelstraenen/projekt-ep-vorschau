@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-iTEMN7Vh8bVPJNF3i8T4dISXTsuigABpTaPf/YQhgHY=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-vs9+pzqcNrXcb8XBunFuIivrkBFsUu9w8vDWUYtMvDY=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-PWXVAAqrXnYu8fAmPjxgNsIf4ZviE5hUWFZshDRYcWo=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-vs9+pzqcNrXcb8XBunFuIivrkBFsUu9w8vDWUYtMvDY=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>window.__errs = []; addEventListener("error", (e) => window.__errs.push(String(e.message || e.target?.src || e))); addEventListener("unhandledrejection", (e) => window.__errs.push("Promise: " + (e.reason?.message || e.reason))); { const ce = console.error; console.error = (...a) => { window.__errs.push("Konsole: " + a.join(" ").slice(0, 300)); ce.apply(console, a); }; }</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -511,6 +511,34 @@
     section.ch .copy > h2 { font-size: clamp(22px, 6.4vh, 30px); }
     section.ch .copy > p:not(.kicker) { margin-top: 10px; } section.ch .copy > .more { margin-top: 14px; }
   }
+  /* Kundenreferenzen (WS-32): kompakte Kacheln zwischen Team und Footer, nur als Kundenprojekt markierte Projekte */
+  #kundenreferenzen { position: relative; z-index: 1; text-align: left; padding: clamp(40px, 7vh, 88px) var(--gutter) clamp(56px, 9vh, 110px); }
+  .kr-in { max-width: 1080px; margin: 0 auto; }
+  .kr-head { text-align: center; max-width: 40em; margin: 0 auto clamp(24px, 4vh, 40px); text-shadow: 0 0 3px #fff, 0 0 14px rgba(255,255,255,.95), 0 0 28px rgba(255,255,255,.8); }
+  .kr-kicker { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
+  #kundenreferenzen .kr-title { font-size: clamp(28px, 3.2vw, 48px); font-weight: 600; letter-spacing: -.035em; line-height: 1.08; max-width: none; margin: 0; }
+  .kr-lead { color: var(--ink-2); font-size: clamp(16px, 1.3vw, 19px); margin-top: 14px; }
+  .kr-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1.2vw, 16px); }
+  .kr-card { min-width: 0; }
+  .kr-link { display: flex; flex-direction: column; height: 100%; color: var(--ink); background: #FAFAFB; border: 1px solid rgba(0,0,0,.06);
+    border-radius: 18px; overflow: hidden; position: relative; transition: border-color .2s var(--ease), box-shadow .2s var(--ease); }
+  .kr-link:hover { text-decoration: none; border-color: rgba(0,0,0,.12); box-shadow: 0 6px 22px rgba(0,0,0,.07); }
+  .kr-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+  .kr-img { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #ECECEF; }
+  .kr-img img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform .45s var(--ease); }
+  .kr-link:hover .kr-img img { transform: scale(1.035); }
+  .kr-t { display: flex; flex-direction: column; gap: 2px; padding: 11px 13px 13px; }
+  .kr-t b { font-size: 15px; font-weight: 650; letter-spacing: -.015em; line-height: 1.2; }
+  .kr-t small { font-size: 13px; color: var(--ink-2); line-height: 1.3; }
+  .kr-badge { position: absolute; top: 9px; left: 9px; font-size: 11px; font-weight: 600; letter-spacing: .01em; padding: 3px 8px; border-radius: 999px; background: var(--ink); color: #fff; }
+  @media (max-width: 860px) {
+    .kr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .kr-t { padding: 9px 10px 11px; }
+    .kr-t b { font-size: 14px; }
+    .kr-t small { font-size: 12px; }
+    .kr-badge { font-size: 10px; padding: 2px 7px; top: 7px; left: 7px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .kr-img img, .kr-link { transition: none; } .kr-link:hover .kr-img img { transform: none; } }
 </style>
 <link rel="stylesheet" href="/assets/nav.css">
 <link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
@@ -814,6 +842,20 @@
         </ul>
       </div>
     </section>
+    <section class="kr" id="kundenreferenzen" aria-labelledby="kr-h">
+      <div class="kr-in">
+        <div class="kr-head"><p class="kr-kicker">Referenzen</p><h2 class="kr-title" id="kr-h">Referenzen aus Kundenaufträgen</h2><p class="kr-lead">Diese Seiten haben wir für echte Kunden gebaut.</p></div>
+        <ul class="kr-grid" role="list">
+          <li class="kr-card"><a class="kr-link" aria-label="Edelmatt Wohnkonzepte, Spachteltechniken, Kundenauftrag (öffnet in neuem Tab)" href="https://engelstraenen.github.io/edelmatt-wohnkonzepte/" target="_blank" rel="noopener"><span class="kr-img" aria-hidden="true"><img src="/img/branchen/edelmatt-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="kr-t"><b>Edelmatt Wohnkonzepte</b><small>Spachteltechniken</small></span><span class="kr-badge">Kundenauftrag</span></a></li>
+          <li class="kr-card"><a class="kr-link" aria-label="BAU Facility Services, Facility Management und Hausmeisterservice, Kundenauftrag (öffnet in neuem Tab)" href="/referenzen/bfs/" target="_blank" rel="noopener"><span class="kr-img" aria-hidden="true"><img src="/img/branchen/bfs-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="kr-t"><b>BAU Facility Services</b><small>Facility Management und Hausmeisterservice</small></span><span class="kr-badge">Kundenauftrag</span></a></li>
+          <li class="kr-card"><a class="kr-link" aria-label="Service Point, Gebäudereinigung, Kundenauftrag (öffnet in neuem Tab)" href="/referenzen/service-point/" target="_blank" rel="noopener"><span class="kr-img" aria-hidden="true"><img src="/img/branchen/service-point-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="kr-t"><b>Service Point</b><small>Gebäudereinigung</small></span><span class="kr-badge">Kundenauftrag</span></a></li>
+          <li class="kr-card"><a class="kr-link" aria-label="Fahrschule Neandertal, Fahrschule, Kundenauftrag (öffnet in neuem Tab)" href="/referenzen/fahrschule-neandertal/" target="_blank" rel="noopener"><span class="kr-img" aria-hidden="true"><img src="/img/branchen/fahrschule-neandertal-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="kr-t"><b>Fahrschule Neandertal</b><small>Fahrschule</small></span><span class="kr-badge">Kundenauftrag</span></a></li>
+          <li class="kr-card"><a class="kr-link" aria-label="Car Service TAN, Lackiererei und Karosserie, Kundenauftrag (öffnet in neuem Tab)" href="/referenzen/carservice-tan/" target="_blank" rel="noopener"><span class="kr-img" aria-hidden="true"><img src="/img/branchen/carservice-tan-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="kr-t"><b>Car Service TAN</b><small>Lackiererei und Karosserie</small></span><span class="kr-badge">Kundenauftrag</span></a></li>
+          <li class="kr-card"><a class="kr-link" aria-label="Dr. Schiwago, Gastronomie, Kundenauftrag (öffnet in neuem Tab)" href="/referenzen/drschiwago/" target="_blank" rel="noopener"><span class="kr-img" aria-hidden="true"><img src="/img/branchen/drschiwago-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="kr-t"><b>Dr. Schiwago</b><small>Gastronomie</small></span><span class="kr-badge">Kundenauftrag</span></a></li>
+          <li class="kr-card"><a class="kr-link" aria-label="NANIWA, Ramen und Sushi, Kundenauftrag (öffnet in neuem Tab)" href="/referenzen/naniwa/" target="_blank" rel="noopener"><span class="kr-img" aria-hidden="true"><img src="/img/branchen/naniwa-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="kr-t"><b>NANIWA</b><small>Ramen und Sushi</small></span><span class="kr-badge">Kundenauftrag</span></a></li>
+        </ul>
+      </div>
+    </section>
     <footer class="epf" id="epf" role="contentinfo">
   <div class="epf-cta">
     <p class="epf-kicker">Projekt starten</p>
@@ -893,7 +935,7 @@ function splitText(el, how, opts = {}) {
 const textSecs = [];
 document.querySelectorAll('main > section[data-key]').forEach((sec) => {
   if (sec.id === 'intro') return; // die Startseite hat ihre eigene Einblendung
-  const own = (sel) => [...sec.querySelectorAll(sel)].filter((e) => !e.closest('#answer, #team') && !e.closest('.rv'));
+  const own = (sel) => [...sec.querySelectorAll(sel)].filter((e) => !e.closest('#answer, #team, #kundenreferenzen') && !e.closest('.rv'));
   // Kicker sind Flex-Container mit Abstand: reinen Text erst in einen Span packen, sonst würde jedes Wort zum eigenen Flex-Element
   own('.kicker').slice(0, 1).forEach((e) => { if (!e.children.length) e.innerHTML = `<span>${e.innerHTML}</span>`; splitText(e, 'type'); });
   own('h2').forEach((e) => splitText(e, sec.id === 'manifest' ? 'blur' : sec.id === 'kontakt' ? (mobile || touch ? 'fog' : 'swarm') : pickStyle())); // Schluss-Slogan: Buchstaben wie Schwarm-Teilchen; mobil/Touch ruhiger (Wörter blenden weich ein, keine fliegenden Buchstaben)
