@@ -42,8 +42,8 @@ body.sturm .wetter i{background:var(--or)}
 @media(max-width:520px){.wetter{display:none}.logo b{font-size:19px}}
 
 /* Menü */
-.menue{position:fixed;inset:0;z-index:80;background:var(--bg2);display:grid;grid-template-columns:1.1fr 1fr;opacity:0;pointer-events:none;transition:opacity .35s;overflow:auto}
-.menue.auf{opacity:1;pointer-events:auto}
+.menue{position:fixed;inset:0;z-index:80;background:var(--bg2);display:grid;grid-template-columns:1.1fr 1fr;opacity:0;pointer-events:none;visibility:hidden;transition:opacity .35s,visibility 0s linear .35s;overflow:auto}
+.menue.auf{opacity:1;pointer-events:auto;visibility:visible;transition:opacity .35s,visibility 0s linear 0s}
 .menue .zu{position:absolute;top:12px;right:var(--pad);width:48px;height:48px;font-size:30px;z-index:2}
 .menue nav{padding:96px var(--pad) 40px;display:flex;flex-direction:column;gap:6px}
 .menue nav a{font:400 clamp(26px,3.4vw,44px)/1.15 var(--serif);text-decoration:none;padding:4px 0;display:flex;gap:14px;align-items:baseline;transform:translateY(16px);opacity:0;transition:transform .5s,opacity .5s,color .2s}

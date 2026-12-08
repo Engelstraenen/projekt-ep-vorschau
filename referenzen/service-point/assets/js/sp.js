@@ -11,8 +11,17 @@ const nav = $('.nav');
 const onNav = () => nav && nav.classList.toggle('on', scrollY > 40);
 addEventListener('scroll', onNav, { passive: true }); onNav();
 const menu = $('.menu');
-$$('[data-menu]').forEach(b => b.addEventListener('click', () => { const o = !menu.classList.contains('open'); menu.classList.toggle('open', o); document.body.style.overflow = o ? 'hidden' : ''; }));
-$$('.menu a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); document.body.style.overflow = ''; }));
+// Geschlossen: Menü zusätzlich inert (nicht fokussierbar, nicht im Screenreader) und aria-expanded=false am Burger; CSS setzt visibility:hidden
+const menuSetzen = (o) => {
+  if (!menu) return;
+  menu.classList.toggle('open', o);
+  menu.inert = !o;
+  $$('button.burger[data-menu]').forEach(b => b.setAttribute('aria-expanded', String(o)));
+  document.body.style.overflow = o ? 'hidden' : '';
+};
+menuSetzen(false);
+$$('[data-menu]').forEach(b => b.addEventListener('click', () => menuSetzen(!menu.classList.contains('open'))));
+$$('.menu a').forEach(a => a.addEventListener('click', () => menuSetzen(false)));
 
 try { localStorage.removeItem('spMode'); } catch (e) {}
 

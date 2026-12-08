@@ -7,14 +7,23 @@
   addEventListener('scroll', kopfCheck, { passive: true }); kopfCheck();
   // Menü
   const menue = $('.menue');
-  $$('[data-menue]').forEach(b => b.addEventListener('click', () => { menue.classList.add('auf'); document.body.style.overflow = 'hidden'; }));
-  $$('.menue .zu, .menue a').forEach(b => b.addEventListener('click', () => { menue.classList.remove('auf'); document.body.style.overflow = ''; }));
+  // Geschlossen: Menü zusätzlich inert (nicht fokussierbar, nicht im Screenreader) und aria-expanded=false am Burger; CSS setzt visibility:hidden
+  const menueSetzen = (auf) => {
+    if (!menue) return;
+    menue.classList.toggle('auf', auf);
+    menue.inert = !auf;
+    $$('[data-menue]').forEach(b => b.setAttribute('aria-expanded', String(auf)));
+    document.body.style.overflow = auf ? 'hidden' : '';
+  };
+  menueSetzen(false);
+  $$('[data-menue]').forEach(b => b.addEventListener('click', () => menueSetzen(true)));
+  $$('.menue .zu, .menue a').forEach(b => b.addEventListener('click', () => menueSetzen(false)));
   // Modale
   const auf = id => { const m = document.getElementById(id); if (!m) return; m.classList.add('auf'); document.body.style.overflow = 'hidden'; m.dispatchEvent(new Event('auf')); };
   const zu = m => { m.classList.remove('auf'); document.body.style.overflow = ''; };
-  $$('[data-modal]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); menue && menue.classList.remove('auf'); auf(b.dataset.modal); }));
+  $$('[data-modal]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); menueSetzen(false); auf(b.dataset.modal); }));
   $$('.modal').forEach(m => { m.addEventListener('click', e => { if (e.target === m) zu(m); }); $$('.zu', m).forEach(b => b.addEventListener('click', () => zu(m))); });
-  addEventListener('keydown', e => { if (e.key === 'Escape') { $$('.modal.auf').forEach(zu); menue && menue.classList.remove('auf'); document.body.style.overflow = ''; } });
+  addEventListener('keydown', e => { if (e.key === 'Escape') { $$('.modal.auf').forEach(zu); menueSetzen(false); } });
   // Schritt-Modale (Sturmschaden / Bewerbung in 60 Sekunden)
   $$('.modal[data-schritte]').forEach(m => {
     const st = $$('.schritt', m), bar = $('.fortschritt i', m), uhr = $('.uhr b', m);
