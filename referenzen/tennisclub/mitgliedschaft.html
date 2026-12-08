@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mitgliedschaft – TC Kreidelinie · Demo</title>
+<meta name="description" content="Beiträge, Familienbeitrag, Schnupperjahr und Anmeldung.">
+<meta name="theme-color" content="#2e5a44">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css?v=16">
+<link rel="stylesheet" href="assets/style.css?v=16">
+</head>
+<body class="sub">
+<header class="top is-solid" id="top">
+  <a class="brand" href="index.html" aria-label="TC Kreidelinie – Start"><img src="assets/logo.svg" alt="" width="36" height="36"><span>TC Kreidelinie</span></a>
+  <button class="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span></button>
+  <nav class="nav" id="nav" aria-label="Hauptmenü">
+    <a href="platzbuchung.html">Platz buchen</a><a href="training.html">Training</a><a href="partner.html">Partnerbörse</a><a href="jugend.html">Jugend &amp; Familie</a><a href="mitgliedschaft.html">Mitglied werden</a><a href="spielplan.html">Spielplan</a><a href="clubhaus.html">Clubhaus</a><a href="index.html#bewertungen">Bewertungen</a><a class="btn" href="https://engelstraenen.github.io/kreidelinie-app/">Club-App</a>
+  </nav>
+</header>
+<main>
+<section class="sub-hero">
+  <a class="back" href="index.html#mitglied">← Zurück zur Doppel-Seitenlinie</a>
+  <span class="eyebrow">Doppel-Seitenlinie · Mitglied werden</span>
+  <h1 style="font-size:clamp(40px,6vw,86px);margin-top:14px;max-width:16ch">Ein Jahr Tennis. <em>Ohne Kleingedrucktes.</em></h1>
+  <p class="lead" style="margin-top:18px">Klare Beiträge, Familienpreis, Schnupperjahr zum halben Preis – und keine Arbeitsstunden-Pflicht.</p>
+</section>
+<div class="sub-img reveal"><img src="assets/img/mitglieder-2048.webp" srcset="assets/img/mitglieder-1280.webp 1280w, assets/img/mitglieder-2048.webp 2048w" sizes="(max-width:900px) 200vw, 92vw" alt="Mitglieder aller Altersgruppen lachen am Eingang des Clubhauses" width="2048" height="1136" fetchpriority="high"></div>
+<section class="sec" id="mitglied" data-anchor>
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <span class="chap-no">Doppel-Seitenlinie</span>
+      <h2>Was kostet ein Jahr Tennis <em>für euch?</em></h2>
+      <p class="lead">Stell deine Familie zusammen. Der Rechner zeigt den Jahresbeitrag – und rechts, ab wie vielen Stunden sich die Mitgliedschaft gegenüber dem Gastspiel lohnt.</p>
+    </div>
+    <div class="calc">
+      <div class="calc__box reveal" id="calcBox">
+        <div class="stepper" data-k="erw"><span><b>Erwachsene</b><small>ab 18 Jahren</small></span><span class="ctl"><button type="button" aria-label="weniger Erwachsene">−</button><output>1</output><button type="button" aria-label="mehr Erwachsene">+</button></span></div>
+        <div class="stepper" data-k="kind"><span><b>Kinder &amp; Jugendliche</b><small>bis 18 Jahre</small></span><span class="ctl"><button type="button" aria-label="weniger Kinder">−</button><output>0</output><button type="button" aria-label="mehr Kinder">+</button></span></div>
+        <div class="stepper" data-k="stud"><span><b>Studierende &amp; Azubis</b><small>bis 27 Jahre</small></span><span class="ctl"><button type="button" aria-label="weniger Studierende">−</button><output>0</output><button type="button" aria-label="mehr Studierende">+</button></span></div>
+        <div class="seg" role="group" aria-label="Tarif" style="margin-top:18px"><button type="button" aria-pressed="true" data-tarif="voll">Vollmitglied</button><button type="button" aria-pressed="false" data-tarif="schnupper">Schnupperjahr</button></div>
+        <p class="small" style="margin-top:18px">Euer Jahresbeitrag</p>
+        <div class="price" id="price">240 €</div>
+        <p class="small" id="priceTxt">Familien ab 3 Personen zahlen den gedeckelten Familienbeitrag.</p>
+        <a class="btn btn--solid" href="mitgliedschaft.html" style="margin-top:10px">Mitgliedschaft anfragen <span class="arr">→</span></a>
+      </div>
+      <div class="calc__box reveal">
+        <b>Gast oder Mitglied?</b>
+        <p class="small" style="margin:4px 0 12px">Spielstunden pro Woche (eine Person, Saison mit 40 Wochen)</p>
+        <label class="sr" for="hRange">Stunden pro Woche</label>
+        <input class="range" type="range" id="hRange" min="0" max="4" step=".5" value="1">
+        <svg class="chart" viewBox="0 0 420 240" id="beChart" role="img" aria-label="Kostenvergleich Gast und Mitglied"></svg>
+        <p id="beTxt" style="font-weight:700;margin:8px 0 0"></p>
+      </div>
+    </div>
+    <div class="data reveal">
+      <div>
+        <span class="eyebrow">Tennis wächst wieder</span>
+        <h3 style="margin:10px 0">Mitglieder im Deutschen Tennis Bund</h3>
+        <p class="small">Nach dem Höchststand in den 90ern ging es lange bergab. Seit 2021 steigen die Zahlen jedes Jahr – 2025 zum fünften Mal in Folge, erstmals seit 2012 wieder über 1,5 Millionen.</p>
+      </div>
+      <div>
+        <div class="bars" id="dtbBars">
+          <div class="bar light"><span>1994</span><i data-w="100"></i><span>≈ 2,3 Mio.</span></div>
+          <div class="bar light"><span>2021</span><i data-w="60"></i><span>≈ 1,38 Mio.</span></div>
+          <div class="bar"><span>2025</span><i data-w="66"></i><span>&gt; 1,5 Mio.</span></div>
+        </div>
+        <p class="src" style="margin-top:12px">Quellen: <a href="https://www.tennis.de/content/dam/tennis/dtb/Verband/dokumente/dtb-gesch%C3%A4ftsbericht/2025/2025_DTB-Gescha%CC%88ftsbericht_.pdf.coredownload.inline.pdf" rel="noopener">DTB-Geschäftsbericht 2025</a>, <a href="https://de.statista.com/infografik/10686/mitglieder-im-deutschen-tennis-bund" rel="noopener">Statista</a>. Balken gerundet.</p>
+      </div>
+    </div>
+    <p class="demo-note">Alle Beiträge und Gastpreise sind Beispielwerte eines fiktiven Vereins.</p>
+  </div>
+</section>
+<section class="sec"><div class="wrap">
+  <div class="menu">
+    <article class="dish reveal"><div class="dish__b"><div class="row"><strong>Erwachsene</strong><span>240 €/Jahr</span></div><p class="small">Spielen ohne Platzgebühr, Partnerbörse, Mannschaften.</p></div></article>
+    <article class="dish reveal"><div class="dish__b"><div class="row"><strong>Kinder &amp; Jugend</strong><span>90 €/Jahr</span></div><p class="small">Bis 18 Jahre, Ballschule und Teams inklusive Platznutzung.</p></div></article>
+    <article class="dish reveal"><div class="dish__b"><div class="row"><strong>Familie</strong><span>460 €/Jahr</span></div><p class="small">Gedeckelt ab 3 Personen, egal wie viele Kinder.</p></div></article>
+  </div>
+  <h2 style="margin:clamp(48px,6vw,90px) 0 22px">Anfrage in drei Schritten</h2>
+  <form class="calc__box reveal" id="memForm" novalidate style="max-width:640px">
+    <div class="field"><label for="mName">Name</label><input id="mName" autocomplete="name" required></div>
+    <div class="field"><label for="mMail">E-Mail</label><input id="mMail" type="email" autocomplete="email" required></div>
+    <div class="field"><label for="mTarif">Tarif</label><select id="mTarif"><option>Schnupperjahr</option><option>Erwachsene</option><option>Familie</option><option>Kinder &amp; Jugend</option></select></div>
+    <label class="check"><input type="checkbox" required id="mDs"> Ich habe die <a href="datenschutz.html">Datenschutzhinweise</a> gelesen.</label>
+    <input class="hp" tabindex="-1" autocomplete="off" name="website" aria-hidden="true">
+    <button class="btn btn--solid" type="submit">Anfrage senden (Demo) <span class="arr">→</span></button>
+  </form>
+  <p class="demo-note">Fiktiver Verein: Beiträge sind Beispielwerte, das Formular sendet nichts.</p>
+</div></section>
+<section class="sec" style="padding-top:0">
+  <div class="wrap weiter">
+    <a class="weiter__card" href="clubhaus.html"><span class="pause__tag">Kurz ins Clubhaus</span><b>Mitglieder-Grillabend</b><span class="small">An jedem Heimspieltag auf der Wiese.</span></a>
+    <a class="weiter__card weiter__card--next" href="index.html#samstag"><span class="eyebrow">Weiter in der Geschichte</span><b>Mittellinie: Ein Samstag im Club</b><span class="small">Von der Platzpflege bis zum Feierabend-Doppel.</span></a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot__grid">
+    <div>
+      <a class="brand" href="index.html" style="color:#fff"><img src="assets/logo.svg" alt="" width="36" height="36" style="filter:brightness(1.6)"><span data-club>TC Kreidelinie</span></a>
+      <p style="opacity:.85;margin-top:14px">Tennis im Grünen · 6 Allwetterplätze · Clubhaus &amp; Bistro<br>Musterweg 1 · 00000 Musterstadt</p>
+      <div class="social" aria-label="Social Media (Demo)">
+        <a href="#demo" aria-label="Instagram (Demo)"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1-3.6.2-5.5 2-5.7 5.7-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.6 2 5.5 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.6-.2 5.5-2 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.6-2-5.5-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 3.9.1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.9.1s-2.9 0-3.9-.1c-2.6-.1-3.8-1.3-3.9-3.9-.1-1-.1-1.3-.1-3.9s0-2.9.1-3.9C4.3 5.5 5.5 4.2 8.1 4.1c1-.1 1.3-.1 3.9-.1z"/></svg></a>
+        <a href="#demo" aria-label="Facebook (Demo)"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8z"/></svg></a>
+        <a href="#demo" aria-label="TikTok (Demo)"><svg viewBox="0 0 24 24"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.8a5.7 5.7 0 1 0 4.9 5.6V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></a>
+        <a href="#demo" aria-label="YouTube (Demo)"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+        <a href="#demo" aria-label="WhatsApp (Demo)"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Bewertungen</h4>
+      <div class="portals">
+        <a class="portal" href="index.html#bewertungen"><span>Google</span><small>Demo · kein Profil</small></a>
+        <a class="portal" href="index.html#bewertungen"><span>Tripadvisor (Bistro)</span><small>Demo · kein Profil</small></a>
+        <a class="portal" href="index.html#bewertungen"><span>Trustpilot</span><small>Demo · kein Profil</small></a>
+      </div>
+      <p class="small" style="color:rgba(248,245,238,.75);margin-top:8px">Fiktiver Verein: keine Noten, keine erfundenen Zahlen.</p>
+    </div>
+    <div>
+      <h4>Club</h4>
+      <ul>
+        <li><a href="platzbuchung.html">Platzbuchung &amp; Preise</a></li>
+        <li><a href="training.html">Training &amp; Probetraining</a></li>
+        <li><a href="jugend.html">Jugend &amp; Familie</a></li>
+        <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
+        <li><a href="partner.html">Partnerbörse</a></li>
+        <li><a href="spielplan.html">Spielplan</a></li>
+        <li><a href="clubhaus.html">Clubhaus &amp; Bistro</a></li>
+        <li><a href="https://engelstraenen.github.io/kreidelinie-app/">Club-App</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="#" data-consent-open>Cookie-Einstellungen</a></li>
+        <li><a href="minimal/">Ruhige Fassung ohne Film</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot__bottom"><span>Demo-Webseite eines fiktiven Tennisvereins · alle Namen, Preise und Personen erfunden</span><span>Schriften lokal · keine Fremdanfragen</span></div>
+</footer>
+<div class="consent" id="consent" role="dialog" aria-label="Datenschutz-Einstellungen">
+  <b>Nur das Nötigste.</b>
+  <p style="margin:6px 0 0">Diese Seite setzt keine Tracking-Cookies und lädt keine Inhalte von Dritten. Externe Inhalte (z. B. Karten oder Bewertungs-Widgets) würden erst nach deiner Zustimmung geladen.</p>
+  <div class="row"><button class="btn btn--solid" data-consent="ok">Verstanden</button><a class="btn" href="datenschutz.html">Mehr erfahren</a></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/main.js?v=16" defer></script>
+</body>
+</html>

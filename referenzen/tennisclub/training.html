@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Training & Probetraining – TC Kreidelinie · Demo</title>
+<meta name="description" content="Probetraining kostenlos, Kurse für Einsteiger, Wiedereinsteiger und Medenspieler, Trainerteam.">
+<meta name="theme-color" content="#2e5a44">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css?v=16">
+<link rel="stylesheet" href="assets/style.css?v=16">
+</head>
+<body class="sub">
+<header class="top is-solid" id="top">
+  <a class="brand" href="index.html" aria-label="TC Kreidelinie – Start"><img src="assets/logo.svg" alt="" width="36" height="36"><span>TC Kreidelinie</span></a>
+  <button class="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span></button>
+  <nav class="nav" id="nav" aria-label="Hauptmenü">
+    <a href="platzbuchung.html">Platz buchen</a><a href="training.html">Training</a><a href="partner.html">Partnerbörse</a><a href="jugend.html">Jugend &amp; Familie</a><a href="mitgliedschaft.html">Mitglied werden</a><a href="spielplan.html">Spielplan</a><a href="clubhaus.html">Clubhaus</a><a href="index.html#bewertungen">Bewertungen</a><a class="btn" href="https://engelstraenen.github.io/kreidelinie-app/">Club-App</a>
+  </nav>
+</header>
+<main>
+<section class="sub-hero">
+  <a class="back" href="index.html#training">← Zurück zur Aufschlaglinie</a>
+  <span class="eyebrow">Aufschlaglinie · Training</span>
+  <h1 style="font-size:clamp(40px,6vw,86px);margin-top:14px;max-width:16ch">Besser werden, <em>ohne Druck.</em></h1>
+  <p class="lead" style="margin-top:18px">Vom ersten Ball bis zum Medenspiel: drei Trainer, feste Gruppen, kostenloses Probetraining.</p>
+</section>
+<div class="sub-img reveal"><img src="assets/img/aufschlag-2048.webp" srcset="assets/img/aufschlag-1280.webp 1280w, assets/img/aufschlag-2048.webp 2048w" sizes="(max-width:900px) 200vw, 92vw" alt="Trainer zeigt einem Spieler den Ballwurf beim Aufschlag" width="2048" height="1136" fetchpriority="high"></div>
+<section class="sec" id="training" data-anchor>
+  <div class="wrap">
+    
+
+    <div class="coaches" id="coaches">
+      <article class="coach reveal">
+        <div class="coach__img"><img src="assets/img/coach-lena-800.webp" alt="Trainerin Lena auf dem Platz" loading="lazy" width="800" height="1000"></div>
+        <div class="coach__b"><h3>Lena</h3><div class="chips"><span class="chip">Einsteiger</span><span class="chip">Damen</span><span class="chip">Cardio-Tennis</span></div>
+        <p class="small">Holt Wiedereinsteiger nach Jahren Pause zurück auf den Platz – ohne Druck, mit viel Spiel.</p>
+        <details><summary>Probetraining bei Lena</summary><div class="slots" data-coach="Lena"></div></details></div>
+      </article>
+      <article class="coach reveal">
+        <div class="coach__img"><img src="assets/img/coach-marco-800.webp" alt="Trainer Marco auf dem Platz" loading="lazy" width="800" height="1000"></div>
+        <div class="coach__b"><h3>Marco</h3><div class="chips"><span class="chip">Medenspiel</span><span class="chip">Technik</span><span class="chip">Videoanalyse</span></div>
+        <p class="small">Für alle, die besser werden wollen: Aufschlag, Taktik im Doppel, Vorbereitung aufs Medenspiel.</p>
+        <details><summary>Probetraining bei Marco</summary><div class="slots" data-coach="Marco"></div></details></div>
+      </article>
+      <article class="coach reveal">
+        <div class="coach__img"><img src="assets/img/coach-jonas-800.webp" alt="Jugendtrainer Jonas auf dem Platz" loading="lazy" width="800" height="1000"></div>
+        <div class="coach__b"><h3>Jonas</h3><div class="chips"><span class="chip">Kinder 4–10</span><span class="chip">Ballschule</span><span class="chip">Feriencamps</span></div>
+        <p class="small">Macht aus Bewegungsspielen Tennis: Kleinfeld, weiche Bälle, viele Erfolgserlebnisse.</p>
+        <details><summary>Probetraining bei Jonas</summary><div class="slots" data-coach="Jonas"></div></details></div>
+      </article>
+    </div>
+
+    <div class="lk reveal">
+      <div>
+        <span class="eyebrow">Leistungsklasse</span>
+        <h3 style="margin:10px 0">Wo stehst du gerade?</h3>
+        <p class="small">In Deutschland wird die Spielstärke in Leistungsklassen von LK 25 (Einstieg) bis LK 1 (Spitze) gemessen. Schieb den Regler – wir sagen dir, welches Training passt.</p>
+        <label class="sr" for="lkRange">Leistungsklasse</label>
+        <input class="range" type="range" id="lkRange" min="1" max="25" value="22">
+      </div>
+      <div>
+        <div class="lk__out" id="lkOut">LK 22</div>
+        <p id="lkTxt" style="font-size:19px;margin:12px 0 0"></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec"><div class="wrap">
+  <div class="facts">
+    <div class="fact reveal"><b>0 €</b>Probetraining, 60 Minuten, Schläger inklusive</div>
+    <div class="fact reveal"><b>4 Pers.</b>maximal pro Gruppe – viel Spielzeit für jeden</div>
+    <div class="fact reveal"><b>LK 25 → 1</b>Training für jede Leistungsklasse</div>
+  </div>
+  <h2 style="margin:clamp(48px,6vw,90px) 0 22px">Kurse</h2>
+  <div class="menu">
+    <article class="dish reveal"><div class="dish__b"><div class="row"><strong>Einsteiger</strong><span>8 × 60 min</span></div><p class="small">Vorhand, Rückhand, Aufschlag von Grund auf. Danach spielst du dein erstes Match.</p><p><b>Beispielpreis 120 €</b></p></div></article>
+    <article class="dish reveal"><div class="dish__b"><div class="row"><strong>Wiedereinstieg</strong><span>6 × 60 min</span></div><p class="small">Für alle, die früher gespielt haben: Technik auffrischen, Kondition aufbauen.</p><p><b>Beispielpreis 95 €</b></p></div></article>
+    <article class="dish reveal"><div class="dish__b"><div class="row"><strong>Match &amp; Taktik</strong><span>10 × 90 min</span></div><p class="small">Doppel-Stellungen, Return, Matchpraxis – Vorbereitung aufs Medenspiel.</p><p><b>Beispielpreis 220 €</b></p></div></article>
+  </div>
+  <h2 style="margin:clamp(48px,6vw,90px) 0 22px">Die Leistungsklasse (LK)</h2>
+  <div class="split"><p class="lead reveal">Seit 2020 misst der Deutsche Tennis Bund die Spielstärke in Leistungsklassen von LK 25 bis LK 1. Jedes gewertete Match verändert deine LK – wer regelmäßig spielt, sieht seinen Fortschritt schwarz auf weiß.</p>
+  <ol class="steps reveal"><li><span><b>LK 25–20</b><br><span class="small">Einstieg und Hobby – hier fängt jeder an.</span></span></li><li><span><b>LK 19–12</b><br><span class="small">Solide Vereinsspieler, viele Mannschaften spielen hier.</span></span></li><li><span><b>LK 11–1</b><br><span class="small">Leistungsbereich bis zur Spitze.</span></span></li></ol></div>
+  <p style="margin-top:28px"><a class="btn btn--solid" href="index.html#training">Probetraining wählen <span class="arr">→</span></a></p>
+  <p class="demo-note">Trainer, Kurse und Preise sind Beispiele eines fiktiven Vereins.</p>
+</div></section>
+<section class="sec" style="padding-top:0">
+  <div class="wrap weiter">
+    <a class="weiter__card" href="clubhaus.html"><span class="pause__tag">Kurz ins Clubhaus</span><b>Nach dem Training: Bowl & Eistee</b><span class="small">Die Match-Bowl ist das beliebteste Gericht nach dem Kurs.</span></a>
+    <a class="weiter__card weiter__card--next" href="index.html#partner"><span class="eyebrow">Weiter in der Geschichte</span><b>Netz: Partnerbörse</b><span class="small">Kein Partner? Gibt’s nicht mehr.</span></a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot__grid">
+    <div>
+      <a class="brand" href="index.html" style="color:#fff"><img src="assets/logo.svg" alt="" width="36" height="36" style="filter:brightness(1.6)"><span data-club>TC Kreidelinie</span></a>
+      <p style="opacity:.85;margin-top:14px">Tennis im Grünen · 6 Allwetterplätze · Clubhaus &amp; Bistro<br>Musterweg 1 · 00000 Musterstadt</p>
+      <div class="social" aria-label="Social Media (Demo)">
+        <a href="#demo" aria-label="Instagram (Demo)"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1-3.6.2-5.5 2-5.7 5.7-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.6 2 5.5 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.6-.2 5.5-2 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.6-2-5.5-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 3.9.1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.9.1s-2.9 0-3.9-.1c-2.6-.1-3.8-1.3-3.9-3.9-.1-1-.1-1.3-.1-3.9s0-2.9.1-3.9C4.3 5.5 5.5 4.2 8.1 4.1c1-.1 1.3-.1 3.9-.1z"/></svg></a>
+        <a href="#demo" aria-label="Facebook (Demo)"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8z"/></svg></a>
+        <a href="#demo" aria-label="TikTok (Demo)"><svg viewBox="0 0 24 24"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.8a5.7 5.7 0 1 0 4.9 5.6V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></a>
+        <a href="#demo" aria-label="YouTube (Demo)"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+        <a href="#demo" aria-label="WhatsApp (Demo)"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Bewertungen</h4>
+      <div class="portals">
+        <a class="portal" href="index.html#bewertungen"><span>Google</span><small>Demo · kein Profil</small></a>
+        <a class="portal" href="index.html#bewertungen"><span>Tripadvisor (Bistro)</span><small>Demo · kein Profil</small></a>
+        <a class="portal" href="index.html#bewertungen"><span>Trustpilot</span><small>Demo · kein Profil</small></a>
+      </div>
+      <p class="small" style="color:rgba(248,245,238,.75);margin-top:8px">Fiktiver Verein: keine Noten, keine erfundenen Zahlen.</p>
+    </div>
+    <div>
+      <h4>Club</h4>
+      <ul>
+        <li><a href="platzbuchung.html">Platzbuchung &amp; Preise</a></li>
+        <li><a href="training.html">Training &amp; Probetraining</a></li>
+        <li><a href="jugend.html">Jugend &amp; Familie</a></li>
+        <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
+        <li><a href="partner.html">Partnerbörse</a></li>
+        <li><a href="spielplan.html">Spielplan</a></li>
+        <li><a href="clubhaus.html">Clubhaus &amp; Bistro</a></li>
+        <li><a href="https://engelstraenen.github.io/kreidelinie-app/">Club-App</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="#" data-consent-open>Cookie-Einstellungen</a></li>
+        <li><a href="minimal/">Ruhige Fassung ohne Film</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot__bottom"><span>Demo-Webseite eines fiktiven Tennisvereins · alle Namen, Preise und Personen erfunden</span><span>Schriften lokal · keine Fremdanfragen</span></div>
+</footer>
+<div class="consent" id="consent" role="dialog" aria-label="Datenschutz-Einstellungen">
+  <b>Nur das Nötigste.</b>
+  <p style="margin:6px 0 0">Diese Seite setzt keine Tracking-Cookies und lädt keine Inhalte von Dritten. Externe Inhalte (z. B. Karten oder Bewertungs-Widgets) würden erst nach deiner Zustimmung geladen.</p>
+  <div class="row"><button class="btn btn--solid" data-consent="ok">Verstanden</button><a class="btn" href="datenschutz.html">Mehr erfahren</a></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/main.js?v=16" defer></script>
+</body>
+</html>

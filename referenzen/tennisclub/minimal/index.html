@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TC Kreidelinie – Tennisclub im Grünen · Minimal · Demo</title>
+<meta name="description" content="Demo eines fiktiven Tennisvereins, ruhige Fassung: Plätze buchen auch als Gast, Probetraining, Jugend, Mitgliedschaft, Spielplan und Clubhaus.">
+<meta name="theme-color" content="#f4f0e7"><meta name="robots" content="noindex">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="../assets/img/mn/hero-m-900.webp" media="(max-width:980px) and (orientation:portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="../assets/img/mn/hero-1100.webp" imagesrcset="../assets/img/mn/hero-1100.webp 1100w, ../assets/img/mn/hero-1600.webp 1600w, ../assets/img/mn/hero-2048.webp 2048w" imagesizes="100vw" media="(min-width:981px), (orientation:landscape)" fetchpriority="high">
+<link rel="stylesheet" href="../assets/fonts2.css?v=9">
+<link rel="stylesheet" href="minimal.css?v=9">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top" id="top">
+  <div class="top__in">
+    <a class="brand" href="./"><img src="../assets/logo.svg" alt="" width="30" height="30"><span>TC Kreidelinie</span></a>
+    <button class="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Hauptmenü">
+      <a href="#platz">Platz buchen</a><a href="#training">Training</a><a href="#jugend">Jugend</a><a href="#mitglied">Mitglied werden</a><a href="#samstag">Spielplan</a><a href="#clubhaus">Clubhaus</a><a href="#bewertungen">Bewertungen</a>
+      <a class="btn btn--solid btn--sm" href="../platzbuchung.html#buchen">Jetzt buchen</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h-hero">
+  <figure class="hero__img">
+        <picture>
+          <source media="(max-width:980px) and (orientation:portrait)" srcset="../assets/img/mn/hero-m-900.webp">
+          <img src="../assets/img/mn/hero-1100.webp" srcset="../assets/img/mn/hero-1100.webp 1100w, ../assets/img/mn/hero-1600.webp 1600w, ../assets/img/mn/hero-2048.webp 2048w" sizes="100vw" alt="Die sechs Allwetterplätze und das Clubhaus von oben, im Abendlicht" width="1100" height="1375" fetchpriority="high">
+        </picture>
+      </figure>
+  <div class="wrap hero__in">
+    <div class="hero__text">
+        <p class="hero__kick">Tennisclub · 6 Allwetterplätze</p>
+        <h1 id="h-hero"><span>Spiel.</span><span>Satz.</span><span><em>Club.</em></span></h1>
+        <p class="lead">Plätze buchen auch ohne Mitgliedschaft, Training für jedes Niveau, danach auf die Terrasse.</p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="../platzbuchung.html#buchen">Platz buchen <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn" href="#training">Probetraining</a>
+        </div>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+    <div class="facts" aria-label="Der Club in Zahlen (Beispielwerte)">
+      <div><b>6</b><span>Allwetterplätze, ganzjährig</span></div>
+      <div><b>07–21</b><span>Uhr buchbar, jeden Tag</span></div>
+      <div><b>20 €</b><span>Gaststunde je Platz</span></div>
+      <div><b>0 €</b><span>Probetraining, 60 Minuten</span></div>
+    </div>
+</div>
+
+<section class="ch" id="platz" aria-labelledby="h-platz">
+  <div class="wrap">
+    <div class="ch__head">
+      <p class="ch__no">01<small>Grundlinie</small></p>
+      <div>
+        <h2 id="h-platz">Spielen, wann es passt. <em>Auch ohne Mitgliedschaft.</em></h2>
+        <p class="lead">Tag wählen, freie Stunde antippen, Platz aussuchen. Der Torcode kommt sofort aufs Handy.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div>
+        <ol class="steps">
+          <li><div><b>Tag und Stunde wählen</b><span>Wochenende vormittags und werktags ab 17 Uhr sind am beliebtesten.</span></div></li>
+          <li><div><b>Platz antippen</b><span>Plätze 1–2 an der Terrasse, Platz 5 neben dem Kinderfeld, Platz 6 am ruhigsten.</span></div></li>
+          <li><div><b>Verleih dazu</b><span>Schläger, Bälle oder Ballmaschine liegen bei Ankunft am Bistro-Tresen bereit.</span></div></li>
+          <li><div><b>Bezahlen, Code erhalten</b><span>Per App oder am Tresen. Das Tor öffnet zur gebuchten Stunde.</span></div></li>
+        </ol>
+        <div class="day" aria-label="Beispiel-Belegung heute, 7 bis 21 Uhr">
+          <div class="day__bar"><i class="f"></i><i class="f"></i><i></i><i></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="m"></i><i class="f"></i><i></i><i></i><i></i><i class="m"></i></div>
+          <div class="day__scale"><span>07</span><span>14</span><span>21 Uhr</span></div>
+          <div class="legend"><span>frei</span><span>voll</span></div>
+        </div>
+        <div class="cta-row"><a class="btn btn--solid" href="../platzbuchung.html#buchen">Freie Stunde wählen <span class="arrow" aria-hidden="true">→</span></a><span class="note">Belegung und Preise sind Beispielwerte.</span></div>
+      </div>
+      <figure class="pic pic--tall"><img src="../assets/img/mn/gaeste-720.webp" srcset="../assets/img/mn/gaeste-720.webp 720w, ../assets/img/mn/gaeste-1200.webp 1200w" sizes="(max-width:980px) 100vw, 40vw" alt="Zwei Gäste mit Schlägern auf dem Rücken betreten den Platz" loading="lazy" width="720" height="400"><figcaption>Gäste spielen ohne Vereinsausweis.</figcaption></figure>
+    </div>
+
+    <div class="body body--flip" style="margin-top:clamp(56px,8vw,112px)">
+      <div>
+        <h3>Kein Schläger? Nimm einen von uns.</h3>
+        <ul class="rows" style="margin-top:20px">
+          <li><b>Leihschläger Allround</b><span class="p">3 €</span><span class="sub">Einsteiger, 280 g</span></li>
+          <li><b>Junior 25"</b><span class="p">2 €</span><span class="sub">Kinder 8–10 Jahre</span></li>
+          <li><b>Dose Bälle</b><span class="p">5 €</span><span class="sub">4 neue Bälle zum Mitnehmen</span></li>
+          <li><b>Ballmaschine</b><span class="p">8 € / Std.</span><span class="sub">Steht bei Ankunft auf deinem Platz</span></li>
+        </ul>
+        <p class="note" style="margin-top:14px">Ab 12 Stunden im Jahr lohnt sich die Mitgliedschaft (Beispielrechnung).</p>
+      </div>
+      <figure class="pic"><img src="../assets/img/mn/schlaeger-720.webp" srcset="../assets/img/mn/schlaeger-720.webp 720w, ../assets/img/mn/schlaeger-1200.webp 1200w" sizes="(max-width:980px) 100vw, 40vw" alt="Am Bistro-Tresen wird ein Leihschläger übergeben" loading="lazy" width="720" height="400"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="training" aria-labelledby="h-training">
+  <div class="wrap">
+    <div class="ch__head">
+      <p class="ch__no">02<small>Aufschlaglinie</small></p>
+      <div>
+        <h2 id="h-training">Besser werden, <em>ohne Druck.</em></h2>
+        <p class="lead">Drei Trainer, Gruppen mit höchstens vier Personen, die erste Stunde schenken wir dir. Schläger inklusive.</p>
+      </div>
+    </div>
+    <ul class="coaches">
+      <li><p class="tags">Einsteiger · Damen · Cardio-Tennis</p><div><h3>Lena</h3><p class="lead" style="margin-top:8px">Holt Wiedereinsteiger nach Jahren Pause zurück auf den Platz, mit viel Spiel.</p></div></li>
+      <li><p class="tags">Medenspiel · Technik · Videoanalyse</p><div><h3>Marco</h3><p class="lead" style="margin-top:8px">Aufschlag, Taktik im Doppel, Vorbereitung aufs Medenspiel.</p></div></li>
+      <li><p class="tags">Kinder 4–10 · Ballschule · Camps</p><div><h3>Jonas</h3><p class="lead" style="margin-top:8px">Macht aus Bewegungsspielen Tennis: Kleinfeld, weiche Bälle, viele Erfolgserlebnisse.</p></div></li>
+    </ul>
+    <div class="body" style="margin-top:clamp(48px,6vw,88px)">
+      <div>
+        <h3>Kurse</h3>
+        <ul class="rows" style="margin-top:20px">
+          <li><b>Einsteiger · 8 × 60 min</b><span class="p">120 €</span><span class="sub">Vorhand, Rückhand, Aufschlag von Grund auf. Danach dein erstes Match.</span></li>
+          <li><b>Wiedereinstieg · 6 × 60 min</b><span class="p">95 €</span><span class="sub">Technik auffrischen, Kondition aufbauen.</span></li>
+          <li><b>Match &amp; Taktik · 10 × 90 min</b><span class="p">220 €</span><span class="sub">Doppel-Stellungen, Return, Matchpraxis.</span></li>
+        </ul>
+        <p class="note" style="margin-top:14px">Die Spielstärke misst der Deutsche Tennis Bund seit 2020 in Leistungsklassen von LK 25 (Einstieg) bis LK 1. Kurse für jede LK. Preise sind Beispiele.</p>
+        <div class="cta-row"><a class="btn btn--solid" href="../training.html#training">Probetraining wählen <span class="arrow" aria-hidden="true">→</span></a></div>
+      </div>
+      <figure class="pic pic--tall"><img src="../assets/img/mn/training-720.webp" srcset="../assets/img/mn/training-720.webp 720w, ../assets/img/mn/training-1200.webp 1200w" sizes="(max-width:980px) 100vw, 40vw" alt="Trainerin spielt einer Spielerin Bälle aus dem Korb zu" loading="lazy" width="720" height="400"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="jugend" aria-labelledby="h-jugend">
+  <div class="wrap">
+    <div class="ch__head">
+      <p class="ch__no">03<small>Einzel-Seitenlinie</small></p>
+      <div>
+        <h2 id="h-jugend">Erst spielen. <em>Dann Tennis.</em></h2>
+        <p class="lead">Kinder lernen auf Feldern in ihrer Größe, mit langsamen Bällen. So klappt der Ballwechsel schon in der ersten Stunde.</p>
+      </div>
+    </div>
+    <div class="body body--flip">
+      <div>
+        <div class="ruler" aria-label="Spielfeldlänge nach Alter">
+          <div class="ruler__row"><b>Ballschule<br><span class="note">4–5 Jahre</span></b><div class="ruler__track" style="--w:20%"><i class="ruler__fill"></i><span>ohne festes Feld</span></div></div>
+          <div class="ruler__row"><b>Kleinfeld<br><span class="note">6–8 Jahre</span></b><div class="ruler__track" style="--w:46%"><i class="ruler__fill"></i><span>ca. 11 m</span></div></div>
+          <div class="ruler__row"><b>Midcourt<br><span class="note">9–10 Jahre</span></b><div class="ruler__track" style="--w:76%"><i class="ruler__fill"></i><span>ca. 18 m</span></div></div>
+          <div class="ruler__row"><b>Großfeld<br><span class="note">ab 11 Jahren</span></b><div class="ruler__track" style="--w:100%"><i class="ruler__fill"></i><span>23,77 m</span></div></div>
+        </div>
+        <ul class="rows" style="margin-top:32px">
+          <li><b>Was braucht mein Kind?</b><span></span><span class="sub">Turnschuhe und bequeme Kleidung. Kinderschläger leihen wir in vier Größen.</span></li>
+          <li><b>Was kostet das?</b><span class="p">90 € / Jahr</span><span class="sub">Probetraining kostenlos, Familien zahlen den gedeckelten Familienbeitrag (Beispiel).</span></li>
+          <li><b>Wo warte ich?</b><span></span><span class="sub">Auf der Terrasse direkt am Kinderplatz, mit Eltern-Kaffee zum Clubpreis.</span></li>
+        </ul>
+        <div class="cta-row"><a class="btn btn--solid" href="../jugend.html#jugend">Alter wählen &amp; Probetraining <span class="arrow" aria-hidden="true">→</span></a><span class="note">3 Feriencamps: Ostern, Sommer, Herbst</span></div>
+      </div>
+      <figure class="pic pic--tall"><img src="../assets/img/mn/kinder-720.webp" srcset="../assets/img/mn/kinder-720.webp 720w, ../assets/img/mn/kinder-1200.webp 1200w" sizes="(max-width:980px) 100vw, 40vw" alt="Trainer klatscht mit einem Mädchen auf dem Kleinfeld ab" loading="lazy" width="720" height="400"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="partner" aria-labelledby="h-partner">
+  <div class="wrap">
+    <div class="ch__head">
+      <p class="ch__no">04<small>Netz</small></p>
+      <div>
+        <h2 id="h-partner">Kein Partner? <em>Gibt's nicht mehr.</em></h2>
+        <p class="lead">Die Partnerbörse zeigt nur Leute, die ungefähr gleich stark spielen (± 3 LK) und zur selben Zeit können.</p>
+      </div>
+    </div>
+    <div class="body">
+      <ol class="steps">
+        <li><div><b>Profil in 30 Sekunden</b><span>Leistungsklasse, Einzel oder Doppel, bevorzugte Zeiten. Mehr nicht.</span></div></li>
+        <li><div><b>Vorschläge ± 3 LK</b><span>Nur Partner, mit denen ein ausgeglichenes Match wahrscheinlich ist.</span></div></li>
+        <li><div><b>Anfragen, Platz mitbuchen</b><span>Sagt jemand zu, schlägt die App gleich einen freien Platz vor.</span></div></li>
+        <li><div><b>Feste Runden</b><span>Aus einzelnen Matches werden Doppelrunden. Gäste machen nach kostenloser Registrierung mit.</span></div></li>
+      </ol>
+      <figure class="pic"><img src="../assets/img/mn/netz-720.webp" srcset="../assets/img/mn/netz-720.webp 720w, ../assets/img/mn/netz-1200.webp 1200w" sizes="(max-width:980px) 100vw, 40vw" alt="Handschlag am Netz nach einem Match" loading="lazy" width="720" height="400"><figcaption><a class="link" href="../partner.html#partner">Partner suchen <span class="arrow" aria-hidden="true">→</span></a></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="mitglied" aria-labelledby="h-mitglied">
+  <div class="wrap">
+    <div class="ch__head">
+      <p class="ch__no">05<small>Doppel-Seitenlinie</small></p>
+      <div>
+        <h2 id="h-mitglied">Ein Jahr Tennis. <em>Ohne Kleingedrucktes.</em></h2>
+        <p class="lead">Klare Beiträge, Familienpreis, Schnupperjahr zum halben Preis und keine Arbeitsstunden-Pflicht.</p>
+      </div>
+    </div>
+    <div class="fees">
+      <div><b>240 €<small> / Jahr</small></b><h3>Erwachsene</h3><p>Spielen ohne Platzgebühr, Partnerbörse, Mannschaften.</p></div>
+      <div><b>90 €<small> / Jahr</small></b><h3>Kinder &amp; Jugend</h3><p>Bis 18 Jahre, Ballschule und Teams inklusive Platznutzung.</p></div>
+      <div><b>460 €<small> / Jahr</small></b><h3>Familie</h3><p>Gedeckelt ab 3 Personen, egal wie viele Kinder.</p></div>
+    </div>
+    <div class="break">
+      <b>12</b>
+      <p>Stunden im Jahr: Ab da ist die Mitgliedschaft günstiger als das Gastspiel (240 € statt 12 × 20 €). Wer einmal pro Woche spielt, liegt bei rund 40 Stunden.</p>
+    </div>
+    <div class="cta-row"><a class="btn btn--solid" href="../mitgliedschaft.html#mitglied">Beitrag ausrechnen &amp; anfragen <span class="arrow" aria-hidden="true">→</span></a><span class="note">Beiträge sind Beispielwerte eines fiktiven Vereins.</span></div>
+  </div>
+</section>
+
+<section class="ch" id="samstag" aria-labelledby="h-samstag">
+  <div class="wrap">
+    <div class="ch__head">
+      <p class="ch__no">06<small>Mittellinie</small></p>
+      <div>
+        <h2 id="h-samstag">Ein Samstag <em>im Club.</em></h2>
+        <p class="lead">Neun Mannschaften von U12 bis Herren 50. Heimspiele mit Zuschauerbank und Grill.</p>
+      </div>
+    </div>
+    <div class="body">
+      <ol class="timeline">
+        <li><time>07:00</time><div><b>Platzpflege</b><span>Allwetterplätze brauchen kein Wasser, nur einen Besen und jemanden, der früh aufsteht.</span></div></li>
+        <li><time>09:00</time><div><b>Ballschule</b><span>16 Kinder, 4 Minifelder. Eltern trinken solange Kaffee im Bistro.</span></div></li>
+        <li><time>11:00</time><div><b>Gäste-Stunde</b><span>Die meisten Gastbuchungen kommen am Wochenende vormittags.</span></div></li>
+        <li class="live"><time>14:00</time><div><b>Medenspiel Damen 30</b><span>Im Livebetrieb kommen Ergebnisse aus der Datenbank des Landesverbands.</span></div></li>
+        <li><time>17:00</time><div><b>Training Leistung</b><span>Marco bereitet die Herren 40 auf den Aufstieg vor, Plätze 1 und 2.</span></div></li>
+        <li><time>19:00</time><div><b>Feierabend-Doppel</b><span>Offen für alle, die Paarungen lost die Club-App aus.</span></div></li>
+        <li><time>21:00</time><div><b>Letzter Ball</b><span>Die Plätze schließen, die Terrasse noch nicht.</span></div></li>
+      </ol>
+      <figure class="pic pic--tall"><img src="../assets/img/mn/linie-720.webp" srcset="../assets/img/mn/linie-720.webp 720w, ../assets/img/mn/linie-1200.webp 1200w" sizes="(max-width:980px) 100vw, 40vw" alt="Platzwart zieht mit der Linienmaschine eine frische weiße Linie" loading="lazy" width="720" height="400"><figcaption><a class="link" href="../spielplan.html#samstag">Mannschaften &amp; Spielplan <span class="arrow" aria-hidden="true">→</span></a></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="clubhaus" aria-labelledby="h-clubhaus">
+  <div class="wrap">
+    <div class="ch__head">
+      <p class="ch__no">07<small>Gegenüber</small></p>
+      <div>
+        <h2 id="h-clubhaus">Vom Platz <em>an den Tisch.</em></h2>
+        <p class="lead">Clubhaus und Bistro sind offen für alle, auch ohne Schläger. Den Tisch für nach dem Match gleich mit dem Platz buchen.</p>
+      </div>
+    </div>
+    <div class="body body--flip">
+      <div>
+        <ul class="menu">
+          <li><b>Match-Bowl</b><span class="p">13,90 €</span><small>Gegrilltes Hähnchen, Avocado, Gurke, Kerne, Zitronen-Dressing · Allergene: K, M</small></li>
+          <li><b>Flammkuchen</b><span class="p">11,50 €</span><small>Crème fraîche, Zwiebeln, Speck · Allergene: A, G</small></li>
+          <li><b>Zitronen-Tagliatelle</b><span class="p">14,50 €</span><small>Hausgemacht, Parmesan, Basilikum, vegetarisch · Allergene: A, C, G</small></li>
+          <li><b>Clubschnitzel</b><span class="p">16,50 €</span><small>Paniert, mit Zitrone und Kartoffelsalat · Allergene: A, C, G, M</small></li>
+        </ul>
+        <div class="hours"><span><b>Küche</b> bis 21 Uhr</span><span><b>Brunch</b> sonntags 10–13 Uhr</span><span><b>Tische 1–4</b> direkt am Platz</span></div>
+        <div class="cta-row"><a class="btn btn--solid" href="../clubhaus.html#plan">Tisch reservieren <span class="arrow" aria-hidden="true">→</span></a><span class="note">Preise und Karte sind Beispiele.</span></div>
+      </div>
+      <figure class="pic pic--tall"><img src="../assets/img/mn/kueche-720.webp" srcset="../assets/img/mn/kueche-720.webp 720w, ../assets/img/mn/kueche-1200.webp 1200w" sizes="(max-width:980px) 100vw, 40vw" alt="Koch richtet in der Clubhaus-Küche einen Salat an" loading="lazy" width="720" height="400"></figure>
+    </div>
+    <div class="duo">
+      <figure class="pic"><img src="../assets/img/mn/terrasse-720.webp" srcset="../assets/img/mn/terrasse-720.webp 720w, ../assets/img/mn/terrasse-1200.webp 1200w" sizes="(max-width:980px) 100vw, 58vw" alt="Volle Terrasse am Abend mit Blick auf die Plätze" loading="lazy" width="720" height="400"></figure>
+      <figure class="pic"><img src="../assets/img/mn/bistro-720.webp" srcset="../assets/img/mn/bistro-720.webp 720w, ../assets/img/mn/bistro-1200.webp 1200w" sizes="40vw" alt="Gäste bestellen am Bistro-Tresen" loading="lazy" width="720" height="400"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ch reviews" id="bewertungen" aria-labelledby="h-rev">
+  <div class="wrap">
+    <div class="ch__head">
+      <p class="ch__no">08<small>Bewertungen</small></p>
+      <div>
+        <h2 id="h-rev">Was Gäste <em>sagen würden.</em></h2>
+        <p class="lead">Fiktiver Verein: keine echten Bewertungen. Im Livebetrieb stehen hier echte Profile mit Note, Anzahl und Stand-Datum.</p>
+      </div>
+    </div>
+    <div class="quotes">
+      <blockquote>„Spontan gebucht, zehn Minuten später auf dem Platz und danach noch zwei Stunden auf der Terrasse.“<figcaption>Beispiel · noch keine echte Bewertung</figcaption></blockquote>
+      <blockquote>„Unsere Tochter wollte nach der ersten Ballschule gar nicht mehr nach Hause.“<figcaption>Beispiel · noch keine echte Bewertung</figcaption></blockquote>
+      <blockquote>„Über die Partnerbörse habe ich endlich eine feste Doppelrunde gefunden.“<figcaption>Beispiel · noch keine echte Bewertung</figcaption></blockquote>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="brand" href="./"><img src="../assets/logo.svg" alt="" width="30" height="30" style="filter:brightness(1.6)"><span>TC Kreidelinie</span></a>
+        <p style="opacity:.88;margin-top:14px">Tennis im Grünen · 6 Allwetterplätze · Clubhaus &amp; Bistro<br>Musterweg 1 · 00000 Musterstadt</p>
+        <div class="social" aria-label="Social Media (Demo)"><a href="#demo" aria-label="Instagram (Demo)"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1-3.6.2-5.5 2-5.7 5.7-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.6 2 5.5 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.6-.2 5.5-2 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.6-2-5.5-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 3.9.1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.9.1s-2.9 0-3.9-.1c-2.6-.1-3.8-1.3-3.9-3.9-.1-1-.1-1.3-.1-3.9s0-2.9.1-3.9C4.3 5.5 5.5 4.2 8.1 4.1c1-.1 1.3-.1 3.9-.1z"/></svg></a><a href="#demo" aria-label="Facebook (Demo)"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8z"/></svg></a><a href="#demo" aria-label="TikTok (Demo)"><svg viewBox="0 0 24 24"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.8a5.7 5.7 0 1 0 4.9 5.6V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></a><a href="#demo" aria-label="YouTube (Demo)"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="#demo" aria-label="WhatsApp (Demo)"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a></div>
+      </div>
+      <div>
+        <h4>Bewertungen</h4>
+        <div class="portals">
+          <a class="portal" href="#bewertungen"><span>Google</span><small>Demo · kein Profil</small></a>
+          <a class="portal" href="#bewertungen"><span>Tripadvisor (Bistro)</span><small>Demo · kein Profil</small></a>
+          <a class="portal" href="#bewertungen"><span>Trustpilot</span><small>Demo · kein Profil</small></a>
+        </div>
+      </div>
+      <div>
+        <h4>Club</h4>
+        <ul>
+          <li><a href="../platzbuchung.html">Platzbuchung &amp; Preise</a></li>
+          <li><a href="../training.html">Training</a></li>
+          <li><a href="../jugend.html">Jugend &amp; Familie</a></li>
+          <li><a href="../mitgliedschaft.html">Mitgliedschaft</a></li>
+          <li><a href="../partner.html">Partnerbörse</a></li>
+          <li><a href="../spielplan.html">Spielplan</a></li>
+          <li><a href="../clubhaus.html#plan">Clubhaus &amp; Bistro</a></li>
+          <li><a href="https://engelstraenen.github.io/kreidelinie-app/">Club-App</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="../impressum.html">Impressum</a></li>
+          <li><a href="../datenschutz.html">Datenschutz</a></li>
+        </ul>
+        <h4 style="margin-top:24px">Fassung</h4>
+        <ul><li><a href="../">Zur Fassung mit Film &amp; Bewegung</a></li></ul>
+      </div>
+    </div>
+    <div class="foot__bottom"><span>Demo-Webseite eines fiktiven Tennisvereins · alle Namen, Preise und Personen erfunden</span><span>Keine Cookies · Schriften lokal</span></div>
+  </div>
+</footer>
+<script src="minimal.js?v=9" defer></script>
+</body>
+</html>

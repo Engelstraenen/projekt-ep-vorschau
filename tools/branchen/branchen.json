@@ -425,6 +425,22 @@
       "href": "referenzen/golfclub/app/",
       "bild": "img/apps/golfclub-mobil-480.webp",
       "kurz": "Startzeiten buchen, 18 Löcher auf der 3D-Platzkarte, Scorekarte und Mitgliederausweis."
+    },
+    "tennisclub": {
+      "name": "TC Kreidelinie",
+      "label": "Tennisclub",
+      "art": "demo",
+      "href": "referenzen/tennisclub/",
+      "bild": "img/websites/tennisclub-poster-960.webp",
+      "kurz": "Tennisclub zum Erleben, mit Film und Bewegung beim Scrollen: Plätze buchen, Training, Jugend, Mitgliedschaft und Clubhaus."
+    },
+    "tennisclub-minimal": {
+      "name": "TC Kreidelinie · ruhige Fassung",
+      "label": "Tennisclub",
+      "art": "demo",
+      "href": "referenzen/tennisclub/minimal/",
+      "bild": "img/websites/tennisclub-minimal-960.webp",
+      "kurz": "Dieselbe Tennisclub-Website als ruhige, minimalistische Fassung ohne Film."
     }
   },
   "shops_apps": [
@@ -992,6 +1008,37 @@
         [
           "Einstieg und Mitgliedschaft",
           "Schnupperkurs, Platzreife, Jugend und Familie, dazu klare Mitgliedschaftsmodelle."
+        ]
+      ]
+    },
+    {
+      "slug": "tennisclub",
+      "gruppe": "sport",
+      "name": "Tennisclub",
+      "refs": [
+        "tennisclub",
+        "tennisclub-minimal"
+      ],
+      "title": "Website für Tennisclubs in Ratingen & NRW | PROJEKT EX",
+      "meta": "Websites für Tennisclubs: Plätze buchen, Training, Jugend, Mitgliedschaft und Clubhaus. Musterseite TC Kreidelinie von PROJEKT EX in zwei Fassungen, ruhig und mit Film.",
+      "h1": "Website für Tennisclubs: Plätze buchen, Training finden, Club erleben",
+      "lead": "PROJEKT EX baut Websites für Tennisclubs, auf denen Gäste und Mitglieder Plätze buchen, Trainingsangebote finden und das Clubleben sehen.",
+      "text": [
+        "Wer einen Tennisclub sucht, will wissen, ob man auch ohne Mitgliedschaft spielen kann, welche Trainings es gibt und was im Clubhaus los ist. Die Website muss das klar zeigen: Platzbuchung, Training, Jugend, Mitgliedschaft, Spielplan und Clubhaus.",
+        "Als Musterseite dient der fiktive Tennisclub TC Kreidelinie, in zwei Fassungen: eine ruhige, minimalistische Fassung und eine Fassung mit Film und Bewegung beim Scrollen."
+      ],
+      "bausteine": [
+        [
+          "Plätze buchen",
+          "Platzbuchung auch ohne Mitgliedschaft, mit Übersicht der Plätze."
+        ],
+        [
+          "Training und Jugend",
+          "Training für jedes Niveau, Jugend, Camps und Probetraining."
+        ],
+        [
+          "Mitgliedschaft und Clubhaus",
+          "Mitgliedschaft, Spielplan, Partnerbörse und Clubhaus an einem Ort."
         ]
       ]
     },

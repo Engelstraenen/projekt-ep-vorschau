@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jugend & Familie – TC Kreidelinie · Demo</title>
+<meta name="description" content="Ballschule, Kleinfeld, Jugendteams und Feriencamps für Kinder von 4 bis 18.">
+<meta name="theme-color" content="#2e5a44">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css?v=16">
+<link rel="stylesheet" href="assets/style.css?v=16">
+</head>
+<body class="sub">
+<header class="top is-solid" id="top">
+  <a class="brand" href="index.html" aria-label="TC Kreidelinie – Start"><img src="assets/logo.svg" alt="" width="36" height="36"><span>TC Kreidelinie</span></a>
+  <button class="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span></button>
+  <nav class="nav" id="nav" aria-label="Hauptmenü">
+    <a href="platzbuchung.html">Platz buchen</a><a href="training.html">Training</a><a href="partner.html">Partnerbörse</a><a href="jugend.html">Jugend &amp; Familie</a><a href="mitgliedschaft.html">Mitglied werden</a><a href="spielplan.html">Spielplan</a><a href="clubhaus.html">Clubhaus</a><a href="index.html#bewertungen">Bewertungen</a><a class="btn" href="https://engelstraenen.github.io/kreidelinie-app/">Club-App</a>
+  </nav>
+</header>
+<main>
+<section class="sub-hero">
+  <a class="back" href="index.html#jugend">← Zurück zur Einzel-Seitenlinie</a>
+  <span class="eyebrow">Einzel-Seitenlinie · Jugend</span>
+  <h1 style="font-size:clamp(40px,6vw,86px);margin-top:14px;max-width:16ch">Erst spielen. <em>Dann Tennis.</em></h1>
+  <p class="lead" style="margin-top:18px">Kinder lernen bei uns auf Feldern in ihrer Größe – mit langsamen Bällen, vielen Treffern und viel Lachen.</p>
+</section>
+<div class="sub-img reveal"><img src="assets/img/camp-2048.webp" srcset="assets/img/camp-1280.webp 1280w, assets/img/camp-2048.webp 2048w" sizes="(max-width:900px) 200vw, 92vw" alt="Kinder sitzen beim Feriencamp mit ihren Trainern in einer Reihe auf dem Platz" width="2048" height="1136" fetchpriority="high"></div>
+<section class="sec" id="jugend" data-anchor>
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <span class="chap-no">Einzel-Seitenlinie</span>
+      <h2>Der Platz wächst <em>mit deinem Kind.</em></h2>
+      <p class="lead">Kinder lernen Tennis auf kleineren Feldern mit langsameren Bällen – so klappt der Ballwechsel schon in der ersten Stunde. Wähle das Alter:</p>
+    </div>
+    <div class="kids">
+      <div class="kids__court reveal">
+        <div class="agepick" id="agePick" role="group" aria-label="Alter des Kindes"></div>
+        <svg viewBox="0 0 260 130" id="kidSvg" role="img" aria-label="Spielfeldgröße im Vergleich zum Großfeld">
+          <rect class="fullc" x="10" y="10" width="240" height="110" rx="2"/>
+          <rect class="kidc" id="kidRect" x="75" y="37" width="110" height="56" rx="2"/>
+          <line x1="130" y1="5" x2="130" y2="125" stroke="rgba(36,38,42,.5)" stroke-width="2" stroke-dasharray="3 3"/>
+        </svg>
+        <p class="small" style="margin-top:10px">Gestrichelt: das Großfeld mit 23,77 m Länge.</p>
+      </div>
+      <div class="kids__res reveal" id="kidRes"></div>
+    </div>
+    <div class="duo">
+      <div class="photo reveal"><img src="assets/img/eltern-kaffee-1280.webp" srcset="assets/img/eltern-kaffee-1280.webp 1280w, assets/img/eltern-kaffee-2048.webp 2048w" sizes="(max-width:640px) 200vw, 55vw" alt="Eltern mit Cappuccino auf der Terrasse schauen dem Kindertraining zu" loading="lazy" width="2048" height="1136"></div>
+      <div class="photo reveal"><img src="assets/img/familie-1280.webp" srcset="assets/img/familie-1280.webp 1280w, assets/img/familie-2048.webp 2048w" sizes="(max-width:640px) 200vw, 40vw" alt="Vater und Tochter spielen, die Mutter schaut mit dem Kleinkind zu" loading="lazy" width="2048" height="1136"></div>
+    </div>
+  </div>
+</section>
+<section class="sec"><div class="wrap">
+  <div class="facts">
+    <div class="fact reveal"><b>ab 4</b>Ballschule mit Schaumstoffbällen</div>
+    <div class="fact reveal"><b>11 → 23,77 m</b>das Spielfeld wächst mit dem Alter</div>
+    <div class="fact reveal"><b>3 Camps</b>Oster-, Sommer- und Herbstferien (Beispiel)</div>
+  </div>
+  <h2 style="margin:clamp(48px,6vw,90px) 0 22px">Der Weg</h2>
+  <ol class="steps">
+    <li class="reveal"><span><b>Ballschule (4–5 Jahre)</b><br><span class="small">Werfen, Fangen, Balance – Tennis als Spiel, ohne festes Feld.</span></span></li>
+    <li class="reveal"><span><b>Kleinfeld (6–8 Jahre)</b><br><span class="small">Ca. 11 m langes Feld, niedriges Netz, sehr langsame Bälle.</span></span></li>
+    <li class="reveal"><span><b>Midcourt (9–10 Jahre)</b><br><span class="small">Ca. 18 m, erste Spiele gegen andere Vereine.</span></span></li>
+    <li class="reveal"><span><b>Großfeld (ab 11 Jahren)</b><br><span class="small">23,77 m, normale Bälle, Jugendmannschaften im Medenspiel.</span></span></li>
+  </ol>
+  <h2 style="margin:clamp(48px,6vw,90px) 0 12px">Für Eltern</h2>
+  <div class="faq">
+    <details><summary>Was braucht mein Kind?</summary><p>Turnschuhe und bequeme Kleidung. Kinderschläger leihen wir in vier Größen.</p></details>
+    <details><summary>Was kostet das?</summary><p>Das Probetraining ist kostenlos. Kinder zahlen im Beispiel 90 € Jahresbeitrag, Familien den gedeckelten Familienbeitrag.</p></details>
+    <details><summary>Wo warte ich?</summary><p>Auf der Terrasse direkt am Kinderplatz – mit Eltern-Kaffee zum Clubpreis.</p></details>
+  </div>
+  <p style="margin-top:28px"><a class="btn btn--solid" href="index.html#jugend">Alter wählen &amp; Probetraining <span class="arr">→</span></a></p>
+  <p class="demo-note">Camps, Gruppen und Preise sind Beispiele eines fiktiven Vereins.</p>
+</div></section>
+<section class="sec" style="padding-top:0">
+  <div class="wrap weiter">
+    <a class="weiter__card" href="index.html#clubhaus"><span class="pause__tag">Kurz ins Clubhaus</span><b>Eltern-Kaffee an Tisch 2 und 3</b><span class="small">Direkt neben dem Kinderplatz.</span></a>
+    <a class="weiter__card weiter__card--next" href="index.html#mitglied"><span class="eyebrow">Weiter in der Geschichte</span><b>Doppel-Seitenlinie: Mitglied werden</b><span class="small">Was kostet ein Jahr Tennis für euch?</span></a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot__grid">
+    <div>
+      <a class="brand" href="index.html" style="color:#fff"><img src="assets/logo.svg" alt="" width="36" height="36" style="filter:brightness(1.6)"><span data-club>TC Kreidelinie</span></a>
+      <p style="opacity:.85;margin-top:14px">Tennis im Grünen · 6 Allwetterplätze · Clubhaus &amp; Bistro<br>Musterweg 1 · 00000 Musterstadt</p>
+      <div class="social" aria-label="Social Media (Demo)">
+        <a href="#demo" aria-label="Instagram (Demo)"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1-3.6.2-5.5 2-5.7 5.7-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.6 2 5.5 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.6-.2 5.5-2 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.6-2-5.5-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 3.9.1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.9.1s-2.9 0-3.9-.1c-2.6-.1-3.8-1.3-3.9-3.9-.1-1-.1-1.3-.1-3.9s0-2.9.1-3.9C4.3 5.5 5.5 4.2 8.1 4.1c1-.1 1.3-.1 3.9-.1z"/></svg></a>
+        <a href="#demo" aria-label="Facebook (Demo)"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8z"/></svg></a>
+        <a href="#demo" aria-label="TikTok (Demo)"><svg viewBox="0 0 24 24"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.8a5.7 5.7 0 1 0 4.9 5.6V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></a>
+        <a href="#demo" aria-label="YouTube (Demo)"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+        <a href="#demo" aria-label="WhatsApp (Demo)"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Bewertungen</h4>
+      <div class="portals">
+        <a class="portal" href="index.html#bewertungen"><span>Google</span><small>Demo · kein Profil</small></a>
+        <a class="portal" href="index.html#bewertungen"><span>Tripadvisor (Bistro)</span><small>Demo · kein Profil</small></a>
+        <a class="portal" href="index.html#bewertungen"><span>Trustpilot</span><small>Demo · kein Profil</small></a>
+      </div>
+      <p class="small" style="color:rgba(248,245,238,.75);margin-top:8px">Fiktiver Verein: keine Noten, keine erfundenen Zahlen.</p>
+    </div>
+    <div>
+      <h4>Club</h4>
+      <ul>
+        <li><a href="platzbuchung.html">Platzbuchung &amp; Preise</a></li>
+        <li><a href="training.html">Training &amp; Probetraining</a></li>
+        <li><a href="jugend.html">Jugend &amp; Familie</a></li>
+        <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
+        <li><a href="partner.html">Partnerbörse</a></li>
+        <li><a href="spielplan.html">Spielplan</a></li>
+        <li><a href="clubhaus.html">Clubhaus &amp; Bistro</a></li>
+        <li><a href="https://engelstraenen.github.io/kreidelinie-app/">Club-App</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="#" data-consent-open>Cookie-Einstellungen</a></li>
+        <li><a href="minimal/">Ruhige Fassung ohne Film</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot__bottom"><span>Demo-Webseite eines fiktiven Tennisvereins · alle Namen, Preise und Personen erfunden</span><span>Schriften lokal · keine Fremdanfragen</span></div>
+</footer>
+<div class="consent" id="consent" role="dialog" aria-label="Datenschutz-Einstellungen">
+  <b>Nur das Nötigste.</b>
+  <p style="margin:6px 0 0">Diese Seite setzt keine Tracking-Cookies und lädt keine Inhalte von Dritten. Externe Inhalte (z. B. Karten oder Bewertungs-Widgets) würden erst nach deiner Zustimmung geladen.</p>
+  <div class="row"><button class="btn btn--solid" data-consent="ok">Verstanden</button><a class="btn" href="datenschutz.html">Mehr erfahren</a></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/main.js?v=16" defer></script>
+</body>
+</html>
