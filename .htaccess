@@ -119,3 +119,9 @@ ErrorDocument 404 /404.html
     Require all denied
   </LimitExcept>
 </Files>
+# Check-Seite (/check/): Rückrufbitte, ebenfalls nur POST (Prüfung zusätzlich in check-anfrage.php)
+<Files "check-anfrage.php">
+  <LimitExcept POST>
+    Require all denied
+  </LimitExcept>
+</Files>
