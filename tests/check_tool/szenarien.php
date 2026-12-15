@@ -20,6 +20,7 @@ erwarte('Weiterleitung auf 169.254.169.254', 'http://testseite.de/zu-metadaten',
 erwarte('Weiterleitung auf anderen Port', 'http://testseite.de/zu-port', 'ziel');
 erwarte('Weiterleitung auf file://', 'http://testseite.de/zu-datei', 'ziel');
 erwarte('evil-intern.de direkt', 'http://evil-intern.de/ok', 'intern');
+erwarte('Domain nicht vorhanden (DNS)', 'https://gibt-es-nicht-test.de/', 'dns');
 erwarte('Größenlimit 2 MB', 'http://testseite.de/gross', '', fn($r) => str_contains(json_encode($r['punkte'], JSON_UNESCAPED_UNICODE), 'größer als 2 MB'));
 erwarte('Zeitlimit 8 s', 'http://testseite.de/langsam', 'zeit');
 erwarte('PDF statt Seite', 'http://testseite.de/pdf', 'kein_html');

@@ -117,6 +117,7 @@ function sc_resolve(string $host): array {
   $ips = [];
   if (defined('SC_TEST_DNS') && isset(SC_TEST_DNS[$host])) {   // nur Tests: feste DNS-Antworten; Loopback nur für ausdrücklich freigegebene Testhosts
     $ip = SC_TEST_DNS[$host];
+    if ($ip === '') return ['ok' => false, 'fehler' => 'dns'];   // nur Tests: Domain existiert nicht (NXDOMAIN)
     if (!sc_ip_public($ip) && !(defined('SC_TEST_LOOPBACK_HOSTS') && in_array($host, (array)SC_TEST_LOOPBACK_HOSTS, true))) return ['ok' => false, 'fehler' => 'intern'];
     return ['ok' => true, 'ips' => [$ip]];
   }
@@ -213,7 +214,7 @@ function sc_fetch_chain(string $startUrl, float $ende): array {
     }
     $kette[] = ['url' => $pu['url'], 'status' => $r['status']];
     if ($r['fehler'] !== '' || $r['status'] === 0) {
-      return ['ok' => false, 'fehler' => ($r['curl'] === 28 ? 'zeit' : 'verbindung'), 'kette' => $kette, 'zertfehler' => $zertFehler];
+      return ['ok' => false, 'fehler' => ($r['curl'] === 28 ? 'zeit' : ($zertFehler ? 'zertifikat' : 'verbindung')), 'kette' => $kette, 'zertfehler' => $zertFehler];
     }
     if ($r['status'] >= 300 && $r['status'] < 400 && !empty($r['headers']['location'])) {
       if ($hop === SC_MAX_REDIRECTS) return ['ok' => false, 'fehler' => 'weiterleitungen', 'kette' => $kette];
@@ -259,6 +260,8 @@ function sc_parse_html(string $html, string $contentType): array {
   } elseif (!mb_check_encoding($html, 'UTF-8')) {
     $html = (string)mb_convert_encoding($html, 'UTF-8', 'Windows-1252');
   }
+  // Der Text ist jetzt UTF-8. Eine alte Meta-Angabe (z. B. windows-1252) würde libxml sonst ein zweites Mal umwandeln (Umlaute kaputt).
+  $html = (string)preg_replace('/(<meta\b[^>]*?charset\s*=\s*["\']?)[\w\-:]+/i', '$1utf-8', $html, 2);
   $prev = libxml_use_internal_errors(true);
   $dom = new DOMDocument();
   $dom->loadHTML('<?xml encoding="UTF-8">' . $html, LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING | LIBXML_COMPACT);
@@ -293,8 +296,32 @@ function sc_parse_html(string $html, string $contentType): array {
     if (str_starts_with($href, 'tel:')) $tel = true;
     if (str_starts_with($href, 'mailto:')) $mail = true;
   }
+  $impB = false; $datB = false;
+  $knoepfe = $xp->query('//button | //*[@role="button"] | //a[not(@href)] | //*[@onclick]');
+  if ($knoepfe) foreach ($knoepfe as $k) {
+    $kt = strtolower(trim(preg_replace('/\s+/u', ' ', $k->textContent) ?? ''));
+    if ($kt === '' || mb_strlen($kt) > 60) continue;
+    if (preg_match('/impressum|imprint|legal notice/', $kt)) $impB = true;
+    if (preg_match('/datenschutz|privacy/', $kt)) $datB = true;
+  }
   $out['impressum'] = $imp; $out['datenschutz'] = $dat; $out['tel'] = $tel; $out['mail'] = $mail;
-  $out['formular'] = $xp->query('//form[.//input[not(@type) or @type="text" or @type="email" or @type="tel"] or .//textarea]')->length > 0;
+  $out['impressum_knopf'] = !$imp && $impB; $out['datenschutz_knopf'] = !$dat && $datB;
+  $out['formular'] = false;
+  $forms = $xp->query('//form');
+  if ($forms) foreach ($forms as $fo) {
+    /** @var DOMElement $fo */
+    $kennung = strtolower($fo->getAttribute('role') . ' ' . $fo->getAttribute('action') . ' ' . $fo->getAttribute('id') . ' ' . $fo->getAttribute('class') . ' ' . $fo->getAttribute('name'));
+    if (preg_match('/search|suche|suchen|find|query/', $kennung)) continue;
+    if ($xp->query('.//input[' . $lc('@type') . "='search']", $fo)->length) continue;
+    if ($xp->query('.//textarea', $fo)->length) { $out['formular'] = true; break; }
+    $felder = 0;
+    foreach ($xp->query('.//input[not(@type) or ' . $lc('@type') . "='text' or " . $lc('@type') . "='email' or " . $lc('@type') . "='tel']", $fo) as $in) {
+      /** @var DOMElement $in */
+      if (preg_match('/^(q|s|search|suche|suchbegriff|query|keyword|term)$/i', $in->getAttribute('name'))) continue;
+      $felder++;
+    }
+    if ($felder >= 2) { $out['formular'] = true; break; }   // ein einzelnes E-Mail-Feld ist eine Newsletter-Anmeldung, kein Kontaktformular
+  }
   $out['og_title'] = $meta('property', 'og:title') !== '';
   $out['og_desc'] = $meta('property', 'og:description') !== '';
   $out['og_image'] = $meta('property', 'og:image') !== '';
@@ -309,6 +336,8 @@ function sc_parse_html(string $html, string $contentType): array {
   $out['schema_typen'] = array_values(array_unique(array_slice($types, 0, 30)));
   $body = $xp->query('//body');
   $text = ($body && $body->length) ? preg_replace('/\s+/u', ' ', (string)$body->item(0)->textContent) : '';
+  $out['tel_text'] = !$tel && (bool)preg_match('/(?:tel(?:efon)?|fon|mobil|handy|anruf\w*|ruf)[\s.:]*(?:\+49|0049|\(?0\)?)[\s\d()\/.\-]{7,}/iu', (string)$text);
+  $out['mail_text'] = !$mail && (bool)preg_match('/[A-Za-z0-9._%+\-]+\s?(?:@|\[at\]|\(at\))\s?[A-Za-z0-9.\-]+\.[A-Za-z]{2,}/u', (string)$text);
   $out['textlaenge'] = mb_strlen(trim((string)$text));
   $out['skripte'] = $xp->query('//script')->length;
   $out['links'] = $links ? $links->length : 0;
@@ -369,7 +398,7 @@ function sc_bewerte(array $f, array $h, array $probe, string $startScheme): arra
   } elseif ($probe['art'] === 'offen') {
     $c[] = sc_punkt('weiterleitung', 'Sicherheit', 'Weiterleitung von http auf https', 'http:// leitet automatisch auf https:// um', 0, 5, 'Unter http:// wird die Seite ohne Weiterleitung ausgeliefert.', 'Alte Links und Eingaben ohne https landen auf einer ungesicherten Version. Google sieht zwei Fassungen derselben Seite.');
   } else {
-    $c[] = sc_punkt('weiterleitung', 'Sicherheit', 'Weiterleitung von http auf https', 'http:// leitet automatisch auf https:// um', 2, 5, 'Unter http:// kam keine brauchbare Antwort.', 'Wer die Adresse ohne https eintippt, sieht womöglich eine Fehlerseite statt Ihrer Website.', 'gelb');
+    $c[] = sc_punkt('weiterleitung', 'Sicherheit', 'Weiterleitung von http auf https', 'http:// leitet automatisch auf https:// um', 2, 5, 'Unter http:// konnten wir die Seite nicht erreichen.', 'Wer die Adresse ohne https eintippt, landet womöglich bei einer Fehlermeldung statt bei Ihrer Website.', 'gelb');
   }
 
   // 2 Geschwindigkeit
@@ -386,15 +415,16 @@ function sc_bewerte(array $f, array $h, array $probe, string $startScheme): arra
   $enc = strtolower((string)($hd['content-encoding'] ?? ''));
   $komp = in_array($enc, ['gzip', 'br', 'deflate', 'zstd'], true);
   $c[] = sc_punkt('kompression', 'Geschwindigkeit', 'Komprimierte Übertragung', 'gzip oder Brotli eingeschaltet', $komp ? 4 : ($b < 2000 ? 4 : 0), 4,
-    $komp ? 'Die Seite wird komprimiert (' . $enc . ') übertragen.' : 'Die Seite wird unkomprimiert übertragen.',
+    $komp ? 'Die Seite wird komprimiert (' . ['br' => 'Brotli', 'gzip' => 'gzip', 'deflate' => 'deflate', 'zstd' => 'zstd'][$enc] . ') übertragen.' : 'Die Seite wird unkomprimiert übertragen.',
     $komp ? 'Weniger Daten, schnellere Anzeige, besonders im Mobilfunknetz.' : 'Der Server schickt mehr Daten als nötig. Mit einer Einstellung am Server wird die Seite spürbar schneller.');
   $cc = strtolower((string)($hd['cache-control'] ?? ''));
-  $hatAlter = (bool)preg_match('/max-age=([1-9]\d*)|s-maxage=([1-9]\d*)/', $cc) || !empty($hd['expires']);
+  $hatAlter = (bool)preg_match('/(?<![\w\-])max-age=([1-9]\d*)/', $cc) || (!empty($hd['expires']) && !preg_match('/no-store|no-cache|max-age=0/', $cc));
+  $verbot = (bool)preg_match('/no-store/', $cc);
   $hatVal = !empty($hd['etag']) || !empty($hd['last-modified']);
-  $p = $hatAlter ? 3 : ($hatVal ? 2 : 0);
+  $p = $hatAlter ? 3 : ($verbot ? 0 : ($hatVal ? 2 : 0));
   $c[] = sc_punkt('caching', 'Geschwindigkeit', 'Zwischenspeicher (Caching)', 'Cache-Control mit Laufzeit gesetzt', $p, 3,
-    $hatAlter ? 'Der Server gibt eine Cache-Dauer vor.' : ($hatVal ? 'Es gibt nur Prüfmarken (ETag oder Datum), keine feste Cache-Dauer.' : 'Es sind keine Cache-Angaben gesetzt.'),
-    $hatAlter ? 'Wiederkehrende Besucher laden die Seite deutlich schneller.' : 'Wiederkehrende Besucher laden jedes Mal alles neu. Das ist unnötig langsam.');
+    $hatAlter ? 'Der Server gibt eine Cache-Dauer vor.' : ($verbot ? 'Der Server verbietet das Zwischenspeichern der Seite.' : ($hatVal ? 'Der Server nennt keine feste Speicherdauer. Bei jedem Besuch muss der Browser erst nachfragen, ob sich etwas geändert hat.' : ($cc !== '' ? 'Der Server erlaubt kein dauerhaftes Zwischenspeichern.' : 'Es sind keine Cache-Angaben gesetzt.'))),
+    $hatAlter ? 'Wiederkehrende Besucher laden die Seite deutlich schneller.' : ($hatVal && !$verbot ? 'Das funktioniert, ist aber langsamer als nötig. Mit einer Speicherdauer für Bilder und Gestaltung laden wiederkehrende Besucher spürbar schneller.' : 'Wiederkehrende Besucher laden jedes Mal alles neu. Das ist unnötig langsam.'));
 
   // 3 Handy
   $vp = strtolower($h['viewport']);
@@ -424,17 +454,17 @@ function sc_bewerte(array $f, array $h, array $probe, string $startScheme): arra
   }
 
   // 5 Vertrauen und Kontakt
-  $c[] = sc_punkt('impressum', 'Vertrauen', 'Link zum Impressum', 'Impressum von jeder Seite erreichbar', $h['impressum'] ? 6 : 0, 6,
-    $h['impressum'] ? 'Ein Impressum-Link ist vorhanden.' : 'Es wurde kein Impressum-Link gefunden.',
-    $h['impressum'] ? 'Die Anbieterkennzeichnung ist auffindbar, das schafft Vertrauen.' : 'Für Websites von Betrieben in Deutschland ist das Impressum Pflicht. Fehlt es, drohen Abmahnungen, und Kunden zweifeln an der Seriosität.');
-  $c[] = sc_punkt('datenschutz', 'Vertrauen', 'Link zur Datenschutzerklärung', 'Datenschutzerklärung von jeder Seite erreichbar', $h['datenschutz'] ? 6 : 0, 6,
-    $h['datenschutz'] ? 'Ein Link zur Datenschutzerklärung ist vorhanden.' : 'Es wurde kein Link zur Datenschutzerklärung gefunden.',
-    $h['datenschutz'] ? 'Besucher finden die Angaben zum Datenschutz auf einen Klick.' : 'Eine Datenschutzerklärung ist in Deutschland fast immer Pflicht, schon wegen der Server-Logs. Ohne sie drohen Abmahnungen.');
-  $n = (int)$h['tel'] + (int)$h['mail'] + (int)$h['formular'];
-  $arten = array_filter([$h['tel'] ? 'Telefon-Link' : '', $h['mail'] ? 'E-Mail-Link' : '', $h['formular'] ? 'Formular' : '']);
+  $c[] = sc_punkt('impressum', 'Vertrauen', 'Link zum Impressum', 'Impressum von jeder Seite erreichbar', $h['impressum'] ? 6 : ($h['impressum_knopf'] ? 3 : 0), 6,
+    $h['impressum'] ? 'Ein Impressum-Link ist vorhanden.' : ($h['impressum_knopf'] ? 'Das Impressum öffnet sich über eine Schaltfläche, einen normalen Link dafür gibt es nicht.' : 'Es wurde kein Impressum-Link gefunden.'),
+    $h['impressum'] ? 'Die Anbieterkennzeichnung ist auffindbar, das schafft Vertrauen.' : ($h['impressum_knopf'] ? 'Besucher finden es, Suchmaschinen und Prüfprogramme aber schlechter. Ein echter Link im Fuß der Seite ist sicherer.' : 'Für Websites von Betrieben in Deutschland ist das Impressum Pflicht. Fehlt es, drohen Abmahnungen, und Kunden zweifeln an der Seriosität.'));
+  $c[] = sc_punkt('datenschutz', 'Vertrauen', 'Link zur Datenschutzerklärung', 'Datenschutzerklärung von jeder Seite erreichbar', $h['datenschutz'] ? 6 : ($h['datenschutz_knopf'] ? 3 : 0), 6,
+    $h['datenschutz'] ? 'Ein Link zur Datenschutzerklärung ist vorhanden.' : ($h['datenschutz_knopf'] ? 'Die Datenschutzerklärung öffnet sich über eine Schaltfläche, einen normalen Link dafür gibt es nicht.' : 'Es wurde kein Link zur Datenschutzerklärung gefunden.'),
+    $h['datenschutz'] ? 'Besucher finden die Angaben zum Datenschutz auf einen Klick.' : ($h['datenschutz_knopf'] ? 'Besucher finden sie, Suchmaschinen und Prüfprogramme aber schlechter. Ein echter Link im Fuß der Seite ist sicherer.' : 'Eine Datenschutzerklärung ist in Deutschland fast immer Pflicht, schon wegen der Server-Logs. Ohne sie drohen Abmahnungen.'));
+  $n = (int)($h['tel'] || $h['tel_text']) + (int)($h['mail'] || $h['mail_text']) + (int)$h['formular'];
+  $arten = array_filter([$h['tel'] ? 'Telefon-Link' : ($h['tel_text'] ? 'Telefonnummer (nicht anklickbar)' : ''), $h['mail'] ? 'E-Mail-Link' : ($h['mail_text'] ? 'E-Mail-Adresse (nicht anklickbar)' : ''), $h['formular'] ? 'Formular' : '']);
   $c[] = sc_punkt('kontakt', 'Vertrauen', 'Kontaktmöglichkeit', 'Mindestens zwei Wege: Telefon, E-Mail oder Formular', $n >= 2 ? 8 : ($n === 1 ? 5 : 0), 8,
     $n === 0 ? 'Auf dieser Seite wurde kein Telefon-Link, keine E-Mail-Adresse und kein Formular gefunden.' : 'Gefunden: ' . implode(', ', $arten) . '.',
-    $n >= 2 ? 'Interessenten können sich so melden, wie es ihnen passt. Am Handy reicht ein Tipp auf die Nummer.' : ($n === 1 ? 'Es gibt einen Weg. Ein zweiter Kanal holt zusätzliche Anfragen, weil nicht jeder anrufen oder schreiben mag.' : 'Wer Interesse hat, findet keinen schnellen Weg zu Ihnen. Jede Anfrage, die hier verloren geht, geht an die Konkurrenz.'));
+    $n >= 2 ? 'Interessenten können sich so melden, wie es ihnen passt. Am Handy reicht ein Tipp auf die Nummer.' : ($n === 1 ? ($h['tel_text'] ? 'Es gibt einen Weg, aber die Nummer lässt sich am Handy nicht antippen. Mit einem Telefon-Link reicht ein Tipp. Ein zweiter Kanal holt zusätzliche Anfragen.' : 'Es gibt einen Weg. Ein zweiter Kanal holt zusätzliche Anfragen, weil nicht jeder anrufen oder schreiben mag.') : 'Wer Interesse hat, findet keinen schnellen Weg zu Ihnen. Jede Anfrage, die hier verloren geht, geht an die Konkurrenz.'));
 
   // 6 Auftritt bei Google und in sozialen Netzwerken
   $og = (int)$h['og_title'] + (int)$h['og_desc'] + (int)$h['og_image'];
@@ -443,8 +473,8 @@ function sc_bewerte(array $f, array $h, array $probe, string $startScheme): arra
     $og === 3 ? 'Wird Ihre Seite per WhatsApp oder in sozialen Netzwerken geteilt, erscheint eine saubere Karte mit Bild.' : 'Beim Teilen per WhatsApp oder auf Facebook erscheint eine unschöne oder leere Vorschau. Das wirkt weniger vertrauenswürdig.');
   $typen = array_map('strtolower', $h['schema_typen']);
   $lokal = array_values(array_intersect($typen, SC_LOKAL));
-  if ($lokal) $c[] = sc_punkt('schema', 'Auftritt', 'Strukturierte Daten (schema.org)', 'LocalBusiness mit Adresse, Telefon und Öffnungszeiten', 5, 5, 'Strukturierte Daten gefunden: ' . implode(', ', array_slice($h['schema_typen'], 0, 4)) . '.', 'Google kann Name, Adresse und Öffnungszeiten Ihres Betriebs eindeutig lesen. Das hilft bei „in der Nähe“-Suchen.');
-  elseif ($typen) $c[] = sc_punkt('schema', 'Auftritt', 'Strukturierte Daten (schema.org)', 'LocalBusiness mit Adresse, Telefon und Öffnungszeiten', 2, 5, 'Strukturierte Daten gefunden (' . implode(', ', array_slice($h['schema_typen'], 0, 4)) . '), aber keine Angaben zu einem lokalen Betrieb.', 'Google erkennt die Seite, aber nicht Ihren Standort und Ihre Öffnungszeiten. Das kostet Sichtbarkeit bei lokalen Suchen.', 'gelb');
+  if ($lokal) $c[] = sc_punkt('schema', 'Auftritt', 'Strukturierte Daten (schema.org)', 'LocalBusiness mit Adresse, Telefon und Öffnungszeiten', 5, 5, 'Angaben zu einem lokalen Betrieb sind vorhanden.', 'Google kann Name, Adresse und Öffnungszeiten Ihres Betriebs eindeutig lesen. Das hilft bei „in der Nähe“-Suchen.');
+  elseif ($typen) $c[] = sc_punkt('schema', 'Auftritt', 'Strukturierte Daten (schema.org)', 'LocalBusiness mit Adresse, Telefon und Öffnungszeiten', 2, 5, 'Es sind Daten für Suchmaschinen eingebaut, aber nichts zu Ihrem Betrieb (Adresse, Öffnungszeiten).', 'Google erkennt die Seite, aber nicht Ihren Standort und Ihre Öffnungszeiten. Das kostet Sichtbarkeit bei lokalen Suchen.', 'gelb');
   else $c[] = sc_punkt('schema', 'Auftritt', 'Strukturierte Daten (schema.org)', 'LocalBusiness mit Adresse, Telefon und Öffnungszeiten', 0, 5, 'Es wurden keine strukturierten Daten gefunden.', 'Google muss Adresse und Öffnungszeiten aus dem Fließtext raten. Mit strukturierten Daten erscheinen Sie eher mit allen Angaben bei lokalen Suchen.');
   return $c;
 }
@@ -478,7 +508,7 @@ function sc_pruefen(string $eingabe): array {
   }
   if (!$f['ok']) return ['ok' => false, 'fehler' => $f['fehler']];
   $r = $f['antwort'];
-  if ($r['status'] >= 400) return ['ok' => false, 'fehler' => 'status', 'status' => $r['status']];
+  if ($r['status'] >= 400) return ['ok' => false, 'fehler' => !empty($f['zertfehler']) ? 'zertifikat' : 'status', 'status' => $r['status']];
   $ct = strtolower((string)($r['headers']['content-type'] ?? ''));
   if ($ct !== '' && !str_contains($ct, 'html') && !str_contains($ct, 'xml') && !str_contains($ct, 'text/plain')) return ['ok' => false, 'fehler' => 'kein_html'];
   $h = sc_parse_html($r['body'], $ct);
