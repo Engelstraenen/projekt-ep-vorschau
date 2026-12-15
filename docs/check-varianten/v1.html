@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kostenloser Website-Check: Ihre Seite in 10 Sekunden prüfen | PROJEKT EX</title>
+<meta name="description" content="Adresse eingeben, Ergebnis sofort: Punktzahl, Ampel und Klartext zu HTTPS, Ladezeit, Handy-Ansicht, Google-Grundlagen, Impressum und Kontakt. Kostenlos, ohne Anmeldung, ohne Rückruf.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PROJEKT EX">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://projektex.de/check/">
+<meta property="og:title" content="Kostenloser Website-Check: Ihre Seite in 10 Sekunden prüfen | PROJEKT EX">
+<meta property="og:description" content="Adresse eingeben, Ergebnis sofort: Punktzahl, Ampel und Klartext zu HTTPS, Ladezeit, Handy-Ansicht, Google-Grundlagen, Impressum und Kontakt. Kostenlos, ohne Anmeldung, ohne Rückruf.">
+<link rel="canonical" href="https://projektex.de/check/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2714%27 fill=%27none%27 stroke=%27%230071E3%27 stroke-width=%273%27/%3E%3C/svg%3E">
+<style>
+:root {
+    --bg: #FFFFFF; --bg-2: #F5F5F7; --ink: #1D1D1F; --ink-2: #6E6E73; --line: #D2D2D7;
+    --blue: #0071E3; --blue-ink: #0066CC; --amber: #A34A00; --amber-bg: #FFF4E5;
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Segoe UI", Inter, Arial, sans-serif;
+    --gutter: clamp(20px, 6vw, 88px);
+  }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { font-family: var(--font); color: var(--ink); font-size: 17px; line-height: 1.55; letter-spacing: -.01em; -webkit-font-smoothing: antialiased; }
+a { color: var(--blue-ink); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 12px; z-index: 60; border-radius: 8px; }
+.skip:focus { left: 8px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+header.top { position: sticky; top: 0; z-index: 30; height: 60px; display: flex; align-items: center; justify-content: space-between; padding: 0 var(--gutter);
+    background: rgba(255,255,255,.82); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(210,210,215,.6); }
+.brand { font-size: 17px; font-weight: 500; color: var(--ink); display: flex; align-items: center; gap: 10px; }
+.brand:hover { text-decoration: none; }
+.brand b { color: var(--blue); font-weight: 650; }
+.brand i { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--blue); position: relative; }
+.brand i::after { content: '···'; position: absolute; inset: 0; display: grid; place-items: center; color: var(--blue); font-style: normal; font-size: 10px; }
+footer { background: var(--bg-2); padding: 34px var(--gutter) 60px; display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 13px; color: var(--ink-2); }
+footer span:first-child { margin-right: auto; }
+footer a { color: var(--ink-2); }
+/* Website-Check (/check/): gemeinsame Bausteine. Farben je Version über --ct-* gesetzt. */
+:root { --ease-out: cubic-bezier(.23, 1, .32, 1); --tint: #EEF5FF; }
+.check main { display: block; }
+.check h1, .check h2, .check h3 { text-wrap: balance; }
+.check p, .check li { text-wrap: pretty; }
+.check { --ct-card: #fff; --ct-line: #E5E5EA; --ct-ink: #1D1D1F; --ct-mute: #515154; --ct-tint: #EEF5FF;
+  --ct-g: #1B6B37; --ct-gb: #E6F4EA; --ct-gd: #2E9E54; --ct-y: #7A4F00; --ct-yb: #FFF3D1; --ct-yd: #E8A200; --ct-r: #A8211A; --ct-rb: #FDECEA; --ct-rd: #D93025; }
+.nb { white-space: nowrap; }
+.c-kicker { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #5B5B60; font-weight: 600; margin-bottom: 16px; }
+.c-lead { font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; color: #3A3A3C; max-width: 34em; margin-top: 22px; }
+.c-h2 { font-size: clamp(28px, 3.4vw, 46px); font-weight: 650; letter-spacing: -.04em; line-height: 1.08; }
+.c-sub { color: var(--ink-2); font-size: clamp(16px, 1.3vw, 19px); margin-top: 14px; max-width: 40em; }
+[hidden] { display: none !important; }
+
+.c-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid transparent; font: inherit; font-size: 17px; font-weight: 600; letter-spacing: -.01em; text-decoration: none; cursor: pointer;
+  transition: transform .16s var(--ease-out), background-color .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.c-btn:hover { text-decoration: none; }
+.c-btn:active { transform: scale(.97); }
+.c-btn--voll { background: var(--blue); color: #fff; }
+.c-btn[disabled] { opacity: .65; cursor: progress; transform: none; }
+@media (hover: hover) and (pointer: fine) { .c-btn--voll:hover:not([disabled]) { background: #0066CC; } }
+
+/* Eingabe */
+.ct-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; margin-top: 28px; max-width: 640px; align-items: end; }
+.ct-form label { grid-column: 1 / -1; font-size: 15px; font-weight: 600; color: var(--ct-ink); }
+.ct-form input { font: inherit; font-size: 17px; color: var(--ct-ink); background: var(--bg-2); border: 1px solid transparent; border-radius: 999px; padding: 0 24px; min-height: 56px; width: 100%; appearance: none; -webkit-appearance: none;
+  transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.ct-form input::placeholder { color: #66666B; }
+.ct-form input:focus { background: #fff; border-color: var(--blue); outline: none; box-shadow: 0 0 0 3px rgba(0, 113, 227, .2); }
+.ct-form input[aria-invalid="true"] { border-color: var(--ct-r); background: #fff; }
+.ct-status { grid-column: 1 / -1; margin: 0; padding: 12px 16px; border-radius: 16px; background: var(--ct-rb); color: var(--ct-r); font-size: 15px; font-weight: 500; }
+.ct-status:empty { display: none; }
+.ct-privat { grid-column: 1 / -1; font-size: 13.5px; color: var(--ct-mute); line-height: 1.5; max-width: 46em; }
+.ct-privat a { text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 560px) { .ct-form { grid-template-columns: 1fr; } .ct-form .c-btn { width: 100%; } }
+
+/* Ampel: Punkt, Wort (nie nur Farbe) */
+.ct-ampel { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 650; padding: 5px 12px 5px 10px; border-radius: 999px; white-space: nowrap; flex: none; }
+.ct-ampel i { width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+.ct-ampel b { font-weight: 650; }
+.ct-ampel.ct-gruen { background: var(--ct-gb); color: var(--ct-g); }
+.ct-ampel.ct-gelb { background: var(--ct-yb); color: var(--ct-y); }
+.ct-ampel.ct-rot { background: var(--ct-rb); color: var(--ct-r); }
+.ct-ampel.ct-info { background: var(--bg-2); color: var(--ct-mute); }
+.ct-ampel.ct-gruen i { background: var(--ct-gd); } .ct-ampel.ct-gelb i { background: var(--ct-yd); border-radius: 2px; transform: rotate(45deg); } .ct-ampel.ct-rot i { background: var(--ct-rd); border-radius: 2px; }
+
+/* Ergebnis */
+.ct-ergebnis { color: var(--ct-ink); scroll-margin-top: 88px; }
+.ct-beispiel { margin-bottom: 20px; padding: 14px 18px; border-radius: 16px; background: #FFF4E5; color: #5C3300; font-size: 15px; border: 1px solid #F3D3A1; }
+.ct-kopf { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(20px, 4vw, 44px); align-items: center; }
+.ct-kopf-t { min-width: 0; }
+.ct-ergebnis-h { font-size: clamp(28px, 3.6vw, 46px); font-weight: 650; letter-spacing: -.045em; line-height: 1.05; }
+.ct-ergebnis-h:focus { outline: none; }
+.ct-adresse { margin-top: 8px; color: var(--ct-mute); font-size: 15.5px; overflow-wrap: anywhere; }
+.ct-satz { margin-top: 14px; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.4; max-width: 34em; }
+.ct-zahlen { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.ct-zahlen span { font-size: 14px; font-weight: 600; padding: 5px 12px; border-radius: 999px; }
+.ct-g { background: var(--ct-gb); color: var(--ct-g); } .ct-y { background: var(--ct-yb); color: var(--ct-y); } .ct-r { background: var(--ct-rb); color: var(--ct-r); }
+.ct-ring { position: relative; width: clamp(132px, 16vw, 176px); aspect-ratio: 1; flex: none; }
+.ct-ring svg { width: 100%; height: 100%; display: block; }
+.ct-ring-bg { stroke: var(--ct-line); }
+.ct-ring-fg { transition: stroke-dashoffset 1.1s var(--ease-out); }
+.ct-ring.ct-gruen .ct-ring-fg { stroke: var(--ct-gd); } .ct-ring.ct-gelb .ct-ring-fg { stroke: var(--ct-yd); } .ct-ring.ct-rot .ct-ring-fg { stroke: var(--ct-rd); }
+.ct-ring-zahl { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+.ct-ring-zahl b { font-size: clamp(40px, 5vw, 56px); font-weight: 650; letter-spacing: -.05em; line-height: 1; font-variant-numeric: tabular-nums; }
+.ct-ring-zahl span { font-size: 13px; color: var(--ct-mute); margin-top: 2px; }
+.ct-hebel { margin-top: clamp(24px, 4vh, 40px); padding: clamp(18px, 2.4vw, 28px); border-radius: 24px; background: var(--ct-tint); }
+.ct-hebel h3 { font-size: 19px; letter-spacing: -.02em; }
+.ct-hebel ol { margin: 14px 0 0 1.3em; display: grid; gap: 12px; }
+.ct-hebel li b { display: block; font-size: 16.5px; }
+.ct-hebel li span { color: var(--ct-mute); font-size: 15.5px; }
+.ct-hebel p { margin-top: 8px; color: var(--ct-mute); }
+.ct-gruppen { display: grid; gap: clamp(24px, 4vh, 40px); margin-top: clamp(28px, 5vh, 48px); }
+.ct-gruppe h3 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--ct-mute); font-weight: 650; margin-bottom: 10px; }
+.ct-liste { list-style: none; display: grid; gap: 10px; }
+.ct-zeile { background: var(--ct-card); border-radius: 20px; padding: 18px 20px 20px; box-shadow: 0 0 0 1px var(--ct-line); border-left: 5px solid transparent; }
+.ct-z-gruen { border-left-color: var(--ct-gd); } .ct-z-gelb { border-left-color: var(--ct-yd); } .ct-z-rot { border-left-color: var(--ct-rd); } .ct-z-info { border-left-color: var(--ct-line); }
+.ct-zeile-kopf { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.ct-zeile h4, .ct-vz h4 { font-size: 17.5px; font-weight: 650; letter-spacing: -.02em; line-height: 1.25; }
+.ct-ist { margin-top: 8px; font-size: 15.5px; overflow-wrap: anywhere; }
+.ct-bed { margin-top: 10px; font-size: 15.5px; color: var(--ct-mute); line-height: 1.5; }
+.ct-bed b { color: var(--ct-ink); font-weight: 650; }
+.ct-hinweis { margin-top: 18px; font-size: 14.5px; color: var(--ct-mute); max-width: 50em; }
+.ct-psi { margin-top: 24px; padding: 18px 22px; border-radius: 22px; background: var(--ct-card); box-shadow: 0 0 0 1px var(--ct-line); display: flex; gap: 18px; align-items: center; }
+.ct-psi-leer { color: var(--ct-mute); font-size: 15px; }
+.ct-psi-zahl { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-content: center; text-align: center; border: 6px solid var(--ct-line); }
+.ct-psi.ct-gruen .ct-psi-zahl { border-color: var(--ct-gd); } .ct-psi.ct-gelb .ct-psi-zahl { border-color: var(--ct-yd); } .ct-psi.ct-rot .ct-psi-zahl { border-color: var(--ct-rd); }
+.ct-psi-zahl b { font-size: 26px; line-height: 1; letter-spacing: -.04em; } .ct-psi-zahl span { font-size: 11px; color: var(--ct-mute); }
+.ct-psi-text h3 { font-size: 18px; } .ct-psi-text p { margin-top: 4px; font-size: 15px; color: var(--ct-mute); } .ct-psi-n { font-size: 13px !important; }
+.ct-cta { margin-top: clamp(28px, 5vh, 48px); padding: clamp(18px, 2.6vw, 28px); border-radius: 24px; background: var(--ct-card); box-shadow: 0 0 0 1px var(--ct-line); }
+.ct-cta-t { font-size: 20px; font-weight: 650; letter-spacing: -.03em; }
+.ct-cta-zeile { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 14px; }
+.ct-cta-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: var(--blue); color: #fff; font-weight: 600; font-size: 16px; text-decoration: none; transition: transform .16s var(--ease-out), background-color .2s ease; }
+.ct-cta-btn:active { transform: scale(.97); } .ct-cta-btn:hover { text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .ct-cta-btn:hover { background: #0066CC; } }
+.ct-cta-klein { font-size: 14.5px; color: var(--ct-mute); max-width: 30em; }
+.ct-cta-klein a, .ct-preis a { color: var(--blue-ink); text-decoration: underline; text-underline-offset: 2px; }
+.ct-preis { margin-top: 14px; font-size: 14.5px; color: var(--ct-mute); }
+.ct-ende { margin-top: 20px; }
+.ct-neu { font: inherit; font-size: 15px; font-weight: 600; background: none; border: 1px solid var(--line); color: var(--blue-ink); border-radius: 999px; min-height: 44px; padding: 0 20px; cursor: pointer; transition: border-color .2s ease, transform .16s var(--ease-out); }
+.ct-neu:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .ct-neu:hover { border-color: var(--ink); } }
+.ct a:focus-visible, .ct button:focus-visible, .ct input:focus-visible, .ct-cta a:focus-visible, .ct-neu:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+
+/* Laden */
+.ct-laedt-t { font-size: 18px; font-weight: 550; } .ct-laedt-t:focus { outline: none; }
+.ct-skel { display: grid; gap: 12px; margin-top: 22px; }
+.ct-skel i { display: block; height: 74px; border-radius: 20px; background: var(--bg-2); }
+@media (prefers-reduced-motion: no-preference) {
+  .ct-skel i { background: linear-gradient(100deg, var(--bg-2) 30%, #fff 50%, var(--bg-2) 70%) 0 0 / 220% 100%; animation: ct-shim 1.3s linear infinite; }
+  @keyframes ct-shim { to { background-position: -220% 0; } }
+  .ct-ergebnis > * { animation: ct-rein .45s var(--ease-out) both; }
+  .ct-ergebnis > *:nth-child(2) { animation-delay: 60ms; } .ct-ergebnis > *:nth-child(3) { animation-delay: 120ms; } .ct-ergebnis > *:nth-child(n+4) { animation-delay: 180ms; }
+  @keyframes ct-rein { from { opacity: 0; transform: translateY(10px); } }
+}
+@media (max-width: 640px) {
+  .ct-kopf { grid-template-columns: 1fr; justify-items: start; }
+  .ct-zeile-kopf { align-items: flex-start; flex-direction: column-reverse; gap: 8px; }
+  .ct-psi { align-items: flex-start; }
+}
+
+/* Kundenprojekte (gleiches Muster wie auf der Startseite) */
+.c-ref { min-width: 0; }
+.c-ref > a { position: relative; display: flex; flex-direction: column; height: 100%; color: var(--ink); background: #FAFAFB; border: 1px solid rgba(0,0,0,.06); border-radius: 18px; overflow: hidden; text-decoration: none; transition: box-shadow .25s ease, border-color .25s ease; }
+.c-ref-img { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #ECECEF; }
+.c-ref-img img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform .3s var(--ease-out); }
+.c-ref-t { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px 14px; }
+.c-ref-t b { font-size: 16px; font-weight: 650; letter-spacing: -.015em; line-height: 1.2; }
+.c-ref-t small { font-size: 13.5px; color: var(--ink-2); line-height: 1.3; }
+.c-ref-badge { position: absolute; top: 10px; left: 10px; font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: var(--ink); color: #fff; }
+.c-ref > a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) { .c-ref > a:hover { border-color: rgba(0,0,0,.12); box-shadow: 0 8px 26px rgba(0,0,0,.09); } .c-ref > a:hover .c-ref-img img { transform: scale(1.03); } }
+.ct-streifen { list-style: none; margin-top: 24px; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity; overscroll-behavior-x: contain; padding: 4px 2px 18px; scrollbar-width: thin; }
+.ct-streifen > li { flex: 0 0 min(62vw, 230px); scroll-snap-align: start; }
+.ct-streifen .c-ref-t b { font-size: 15px; } .ct-streifen .c-ref-t small { font-size: 12.5px; }
+.ct-streifen:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 8px; }
+@media (min-width: 700px) { .ct-streifen { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); overflow: visible; padding-bottom: 4px; } .ct-streifen > li { flex: none; } }
+.ct-preisband { margin-top: 28px; padding: 16px 20px; border-radius: 20px; background: var(--bg-2); font-size: 15.5px; color: #3A3A3C; display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: baseline; }
+.ct-preisband b { font-weight: 650; color: var(--ink); } .ct-preisband a { color: var(--blue-ink); text-decoration: underline; text-underline-offset: 2px; }
+.ct-geprueft { list-style: none; margin-top: 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.ct-geprueft li { background: var(--bg-2); border-radius: 20px; padding: 18px 20px; display: grid; gap: 4px; align-content: start; }
+.ct-geprueft b { font-size: 17.5px; letter-spacing: -.02em; } .ct-geprueft span { font-size: 15px; color: #3A3A3C; }
+@media (max-width: 900px) { .ct-geprueft { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .ct-geprueft { grid-template-columns: 1fr; } }
+
+/* V1: hell, ruhiges Formular und Punktering */
+.v1-in { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+.v1-hero { padding: clamp(32px, 7vh, 84px) 0 clamp(36px, 6vh, 72px); background: radial-gradient(1100px 520px at 12% -12%, #E6F1FF 0%, rgba(255,255,255,0) 62%), #fff; }
+.v1-hero .v1-in { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 5vw, 84px); align-items: center; }
+.v1-hero h1 { font-size: clamp(40px, 5.2vw, 82px); line-height: .99; letter-spacing: -.058em; font-weight: 650; }
+.v1-hero h1 .mute { color: var(--ink-2); }
+.v1-mock { background: #fff; border-radius: 30px; padding: clamp(20px, 2.6vw, 32px); box-shadow: 0 0 0 1px #E5E5EA, 0 60px 120px -60px rgba(0, 40, 100, .35); pointer-events: none; user-select: none; }
+.v1-mock-k { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #5B5B60; font-weight: 650; display: flex; justify-content: space-between; }
+.v1-mock-k span:last-child { background: #FFF4E5; color: #5C3300; padding: 2px 10px; border-radius: 999px; letter-spacing: .04em; text-transform: none; }
+.v1-mock .ct-kopf { margin-top: 14px; gap: 18px; } .v1-mock .ct-ring { width: 108px; } .v1-mock .ct-ring-zahl b { font-size: 34px; }
+.v1-mock-liste { list-style: none; margin-top: 14px; display: grid; gap: 8px; }
+.v1-mock-liste li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px; background: var(--bg-2); border-radius: 14px; font-size: 14.5px; font-weight: 550; }
+.v1-erg { background: var(--bg-2); padding: clamp(32px, 6vh, 64px) 0; }
+.v1-erg[hidden] { display: none; }
+.v1-erg .ct-ergebnis { max-width: 980px; margin: 0 auto; }
+.v1-erg .ct-kopf { background: #fff; border-radius: 30px; padding: clamp(22px, 3vw, 40px); box-shadow: 0 0 0 1px #E5E5EA; }
+.v1-sek { padding: clamp(52px, 9vh, 108px) 0; }
+.v1-grau { background: var(--bg-2); }
+.v1-schmal { max-width: 980px; }
+@media (max-width: 1000px) { .v1-hero .v1-in { grid-template-columns: 1fr; } .v1-mock { display: none; } }
+
+.ct-endcta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 28px; font-size: 15px; color: #515154; }
+</style>
+<link rel="stylesheet" href="/assets/nav.css">
+<style>/* Kopfzeile mit Menü wie auf den Unterseiten (Funktionscheck 30.11.: Burger-Menü fehlte) */
+header.top nav.links { display: flex; gap: clamp(22px, 2.4vw, 36px); font-size: 13.5px; letter-spacing: -.005em; align-items: center; }
+header.top nav.links a { color: var(--ink); opacity: .72; transition: opacity .2s ease; }
+header.top nav.links a:hover { opacity: 1; text-decoration: none; }
+header.top .right { display: flex; align-items: center; gap: 12px; }
+header.top .btn.small { display: inline-flex; align-items: center; height: 36px; padding: 0 17px; border-radius: 999px; font-size: 14px; font-weight: 500; color: #fff; background: var(--blue); }
+header.top .btn.small:hover { text-decoration: none; }
+@media (max-width: 860px) { header.top nav.links { display: none; } header.top .btn.small { height: 34px; padding: 0 14px; font-size: 13px; } }
+@media (max-width: 430px) { header.top .brand i { display: none; } header.top .menu-mobile { font-size: 0; gap: 0; } }
+</style>
+<link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
+<link rel="stylesheet" href="/assets/consent-theme.css">
+<link rel="stylesheet" href="/assets/ep-fx.css?v=20261130">
+<link rel="stylesheet" href="/assets/liquid-glass.css">
+</head>
+<body class="check check-v1">
+<a class="skip" href="#main">Direkt zum Inhalt</a>
+<header class="top">
+  <a class="brand" href="/">PROJEKT <b>EX</b><i aria-hidden="true"></i></a>
+  <nav class="links" aria-label="Hauptnavigation"><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mega">Leistungen <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a href="/#finder">Potenzialfinder</a><a href="/prozess">Prozess</a><a href="/branchen">Branchen</a><a href="/faq">FAQ</a><a href="/preise">Preise</a></nav>
+  <div class="right"><button class="menu-mobile" type="button" aria-expanded="false" aria-controls="mega" aria-label="Menü öffnen"><i aria-hidden="true"></i>Menü</button><a class="btn small" href="/kontakt">Angebot anfragen</a></div>
+</header>
+<div class="scrollbar" aria-hidden="true"><span id="scrollbar"></span></div>
+<div class="mega" id="mega" data-lenis-prevent role="region" aria-label="Unsere Leistungen">
+    <div class="mega-head"><p>Alle 15 Leistungen<span class="menu-scroll-hint"> · Wischen / scrollen für weitere Punkte</span></p><a href="/#websites">Als Geschichte erleben ›</a></div>
+    <div class="mega-grid">
+      <a class="tile" href="/leistungen/websites"><span class="thumb" aria-hidden="true"><img src="/lab/digital-design-320.webp" alt="Symbolbild Websites" loading="lazy" decoding="async" width="320" height="213"></span><span><small>01 · Design</small><b>Websites</b><span>Design, Entwicklung, Hosting &amp; Betreuung</span></span></a>
+      <a class="tile" href="/leistungen/seo"><span class="thumb" aria-hidden="true"><img src="/lab/seo-320.webp" alt="Symbolbild SEO &amp; Sichtbarkeit" loading="lazy" decoding="async" width="320" height="213"></span><span><small>02 · Find</small><b>SEO &amp; Sichtbarkeit</b><span>Audit, On-page, Content</span></span></a>
+      <a class="tile" href="/leistungen/systeme"><span class="thumb" aria-hidden="true"><img src="/lab/dashboards-320.webp" alt="Symbolbild Systeme &amp; Dashboards" loading="lazy" decoding="async" width="320" height="213"></span><span><small>03 · Manage</small><b>Systeme &amp; Dashboards</b><span>Warenwirtschaft, Personal, Dashboards</span></span></a>
+      <a class="tile" href="/leistungen/automatisierung-chatbots"><span class="thumb" aria-hidden="true"><img src="/lab/workflow-320.webp" alt="Symbolbild Automatisierung &amp; KI-Agenten" loading="lazy" decoding="async" width="320" height="213"></span><span><small>04 · Connect</small><b>Automatisierung &amp; KI-Agenten</b><span>Agenten, Integrationen, Abläufe</span></span></a>
+      <a class="tile" href="/leistungen/apps"><span class="thumb" aria-hidden="true"><img src="/lab/app-design-320.webp" alt="Symbolbild App Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>05 · Develop</small><b>App Design</b><span>UX, UI, Prototyp, Entwicklung</span></span></a>
+      <a class="tile" href="/leistungen/bewertungs-loeschservice"><span class="thumb" aria-hidden="true"><img src="/vorschau/projektex-loeschservice/assets/bewertungen-640.webp" alt="Symbolbild Bewertungs-Löschservice" loading="lazy" decoding="async" width="640" height="427"></span><span><small>06 · Protect</small><b>Bewertungs-Löschservice</b><span>Prüfen, melden, Fallstatus</span></span></a>
+      <a class="tile" href="/leistungen/werbeclips"><span class="thumb" aria-hidden="true"><img src="/lab/campaign-320.webp" alt="Symbolbild Werbeclips" loading="lazy" decoding="async" width="320" height="213"></span><span><small>07 · Create</small><b>Werbeclips</b><span>Werbefilme, Motion Design, Social Ads</span></span></a>
+      <a class="tile" href="/leistungen/ads-management"><span class="thumb" aria-hidden="true"><img src="/lab/ads-320.webp" alt="Symbolbild Ads-Management" loading="lazy" decoding="async" width="320" height="213"></span><span><small>08 · Run</small><b>Ads-Management</b><span>Meta, TikTok, Google, laufend betreut</span></span></a>
+      <a class="tile" href="/leistungen/newsletter-marketing"><span class="thumb"></span><span><small>09</small><b>Newsletter-Marketing</b><span>Aufbau, Texte, Versand</span></span></a>
+      <a class="tile" href="/leistungen/leadgenerierung"><span class="thumb" aria-hidden="true"><img src="/lab/plan-board-320.webp" alt="Symbolbild Leadgenerierung" loading="lazy" decoding="async" width="320" height="213"></span><span><small>Leads</small><b>Leadgenerierung</b><span>Firmenlisten, Bewertungs-Signale</span></span></a>
+      <a class="tile" href="/leistungen/logo-design"><span class="thumb" aria-hidden="true"><img src="/lab/logo-design-320.webp" alt="Symbolbild Logo Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>10 · Brand</small><b>Logo Design</b><span>Logo, Farben, Schrift, Brand Guide</span></span></a>
+      <a class="tile" href="/leistungen/print-design"><span class="thumb" aria-hidden="true"><img src="/lab/print-320.webp" alt="Symbolbild Print Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>11 · Craft</small><b>Print Design</b><span>Textil, Objekte, Packaging</span></span></a>
+      <a class="tile" href="/leistungen/merch"><span class="thumb" aria-hidden="true"><img src="/lab/merch-320.webp" alt="Symbolbild Merch-Produktion" loading="lazy" decoding="async" width="320" height="213"></span><span><small>12 · Produce</small><b>Merch-Produktion</b><span>Jersey, Denim, Strick, Kollektionen</span></span></a>
+      <a class="tile" href="/leistungen/visualisierung"><span class="thumb" aria-hidden="true"><img src="/lab/spaces-320.webp" alt="Symbolbild Räume &amp; Visualisierung" loading="lazy" decoding="async" width="320" height="213"></span><span><small>13 · Envision</small><b>Räume &amp; Visualisierung</b><span>Garten, Interior, Architektur</span></span></a>
+      <a class="tile" href="/leistungen/individuelle-auftraege"><span class="thumb" aria-hidden="true"><img src="/lab/produkt-320.webp" alt="Symbolbild Individuelle Aufträge" loading="lazy" decoding="async" width="320" height="213"></span><span><small>Mehr</small><b>Individuelle Aufträge</b><span>Wenn deine Idee in kein Raster passt</span></span></a>
+    </div>
+    <nav class="mega-extra" aria-label="Weitere Seiten"><a href="/#finder">Potenzialfinder</a><a href="/prozess">Prozess</a><a href="/branchen">Branchen</a><a href="/faq">FAQ</a><a href="/#kontakt">Projekt starten</a><a href="/preise">Preise</a></nav>
+  </div>
+
+<main id="main">
+<div id="ct" data-variante="v1" data-api="/check-api.php">
+<section class="v1-hero" aria-labelledby="h-hero"><div class="v1-in">
+  <div class="v1-text">
+        <h1 id="h-hero">Wie gut ist Ihre <span class="nb">Website?</span> <span class="mute">Sie sehen es in 10 Sekunden.</span></h1>
+    <p class="c-lead">Tragen Sie Ihre Adresse ein. Ein Programm ruft die Seite ab und prüft sie sofort. Sie bekommen eine Punktzahl, eine Ampel pro Punkt und zu jedem Befund einen Satz, was er für Ihren Betrieb bedeutet.</p>
+    <form class="ct-form" id="ct-form" novalidate autocomplete="off" aria-label="Website-Check">
+      <label for="ct-url">Adresse Ihrer Website</label>
+      <input id="ct-url" name="url" type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="300" placeholder="www.ihr-betrieb.de" aria-describedby="ct-status ct-privat" required>
+      <button class="c-btn c-btn--voll" id="ct-los" type="submit">Jetzt prüfen</button>
+      <p class="ct-status" id="ct-status" role="alert"></p>
+      <p class="ct-privat" id="ct-privat">Wir speichern weder Ihre Adresse noch das Ergebnis. Der Abruf der Seite läuft über unseren Server, mehr dazu in der <a href="/datenschutz#website-check">Datenschutzerklärung</a>.</p>
+    </form>
+  </div>
+  <div class="v1-mock" aria-hidden="true">
+    <p class="v1-mock-k"><span>So sieht das Ergebnis aus</span><span>Beispiel</span></p>
+    <div class="ct-kopf"><div class="ct-ring ct-gelb"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke-width="10" class="ct-ring-bg"/><circle cx="60" cy="60" r="52" fill="none" stroke-width="10" stroke-linecap="round" class="ct-ring-fg" stroke-dasharray="326.7" stroke-dashoffset="91.5" transform="rotate(-90 60 60)"/></svg><div class="ct-ring-zahl"><b>72</b><span>von 100</span></div></div>
+    <div class="ct-kopf-t"><p class="ct-ergebnis-h" style="font-size:26px">Gut</p><p class="ct-adresse">www.beispiel-betrieb.de</p></div></div>
+    <ul class="v1-mock-liste"><li>HTTPS <span class="ct-ampel ct-gruen"><i></i><b>Gut</b></span></li><li>Handy-Ansicht <span class="ct-ampel ct-gruen"><i></i><b>Gut</b></span></li><li>Beschreibung für Google <span class="ct-ampel ct-gelb"><i></i><b>Verbesserbar</b></span></li><li>Impressum <span class="ct-ampel ct-rot"><i></i><b>Schwach</b></span></li></ul></div>
+</div></section>
+<section class="v1-erg" aria-label="Ergebnis"><div class="v1-in"><div id="ct-ergebnis" class="ct-ergebnis" hidden tabindex="-1"></div></div></section></div>
+<section class="v1-sek" aria-labelledby="h-pruefen"><div class="v1-in v1-schmal">
+  <h2 class="c-h2" id="h-pruefen">Das prüft der Check</h2>
+  <ul class="ct-geprueft"><li><b>Sicherheit</b><span>HTTPS und die Weiterleitung von http auf https.</span></li><li><b>Geschwindigkeit</b><span>Antwortzeit, Größe der Seite, Komprimierung und Zwischenspeicher.</span></li><li><b>Handy</b><span>Ob die Seite für Smartphones eingerichtet ist.</span></li><li><b>Gefunden werden</b><span>Titel, Beschreibung, Hauptüberschrift und Beschreibungen der Bilder.</span></li><li><b>Vertrauen und Kontakt</b><span>Impressum, Datenschutzerklärung und Wege, Sie zu erreichen.</span></li><li><b>Auftritt</b><span>Vorschau beim Teilen und strukturierte Daten für lokale Suchen.</span></li></ul><p class="c-sub">Was der Check nicht kann: Er sieht die Adresse, die Sie eingeben, und nur den Text, den der Server liefert. Gestaltung, Inhalte und Fotos beurteilt er nicht, und welchen Platz Ihre Seite bei Google hat, sagt er auch nicht.</p>
+</div></section>
+<section class="v1-sek v1-grau" id="referenzen" aria-labelledby="h-ref"><div class="v1-in">
+  <h2 class="c-h2" id="h-ref">Echte Kundenprojekte</h2>
+  <p class="c-sub">Diese Websites haben wir für Betriebe gebaut. Alle Karten führen zu Kundenprojekten, nicht zu Musterseiten.</p>
+  <ul class="ct-streifen" role="list" tabindex="0" aria-label="Kundenprojekte"><li class="c-ref"><a href="https://engelstraenen.github.io/edelmatt-wohnkonzepte/" target="_blank" rel="noopener"><span class="c-ref-img" aria-hidden="true"><img src="/img/branchen/edelmatt-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="c-ref-t"><b>Edelmatt Wohnkonzepte</b><small>Spachteltechniken</small></span><span class="c-ref-badge">Kundenprojekt</span><span class="visually-hidden"> (öffnet in neuem Tab)</span></a></li>
+<li class="c-ref"><a href="/referenzen/bfs/" target="_blank" rel="noopener"><span class="c-ref-img" aria-hidden="true"><img src="/img/branchen/bfs-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="c-ref-t"><b>BAU Facility Services</b><small>Facility Management und Hausmeisterservice</small></span><span class="c-ref-badge">Kundenprojekt</span><span class="visually-hidden"> (öffnet in neuem Tab)</span></a></li>
+<li class="c-ref"><a href="/referenzen/service-point/" target="_blank" rel="noopener"><span class="c-ref-img" aria-hidden="true"><img src="/img/branchen/service-point-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="c-ref-t"><b>Service Point</b><small>Gebäudereinigung</small></span><span class="c-ref-badge">Kundenprojekt</span><span class="visually-hidden"> (öffnet in neuem Tab)</span></a></li>
+<li class="c-ref"><a href="/referenzen/fahrschule-neandertal/" target="_blank" rel="noopener"><span class="c-ref-img" aria-hidden="true"><img src="/img/branchen/fahrschule-neandertal-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="c-ref-t"><b>Fahrschule Neandertal</b><small>Fahrschule</small></span><span class="c-ref-badge">Kundenprojekt</span><span class="visually-hidden"> (öffnet in neuem Tab)</span></a></li>
+<li class="c-ref"><a href="/referenzen/carservice-tan/" target="_blank" rel="noopener"><span class="c-ref-img" aria-hidden="true"><img src="/img/branchen/carservice-tan-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="c-ref-t"><b>Car Service TAN</b><small>Lackiererei und Karosserie</small></span><span class="c-ref-badge">Kundenprojekt</span><span class="visually-hidden"> (öffnet in neuem Tab)</span></a></li>
+<li class="c-ref"><a href="/referenzen/drschiwago/" target="_blank" rel="noopener"><span class="c-ref-img" aria-hidden="true"><img src="/img/branchen/drschiwago-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="c-ref-t"><b>Dr. Schiwago</b><small>Gastronomie</small></span><span class="c-ref-badge">Kundenprojekt</span><span class="visually-hidden"> (öffnet in neuem Tab)</span></a></li>
+<li class="c-ref"><a href="/referenzen/naniwa/" target="_blank" rel="noopener"><span class="c-ref-img" aria-hidden="true"><img src="/img/branchen/naniwa-960.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span><span class="c-ref-t"><b>NANIWA</b><small>Ramen und Sushi</small></span><span class="c-ref-badge">Kundenprojekt</span><span class="visually-hidden"> (öffnet in neuem Tab)</span></a></li></ul><p class="ct-preisband" data-gueltig-bis="2026-12-31"><span><b>Eröffnungsangebot bis 31.12.2026:</b> Website pauschal <b>500 € netto</b>, App <b>700 € netto</b>.</span><a href="/preise">Zur Preisseite</a></p>
+<p class="ct-preisband" data-nach-ablauf="2026-12-31" hidden><span>Das Eröffnungsangebot ist beendet. Aktuelle Preise stehen auf der Preisseite.</span><a href="/preise">Zur Preisseite</a></p><p class="ct-endcta"><a class="ct-cta-btn" href="/kontakt" data-herkunft>Angebot anfragen</a><span>Antwort schriftlich per E-Mail. Kein Anruf, kein Termin.</span></p>
+</div></section>
+</main>
+<footer class="epf" id="epf" role="contentinfo">
+  <div class="epf-cta">
+    <p class="epf-kicker">Projekt starten</p>
+    <p class="epf-big"><a href="/kontakt">Erzähl uns von deiner Idee. <span>Wir machen sie sichtbar.</span><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></p>
+    <p class="epf-mail"><a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a></p>
+    <p class="epf-phone"><span class="wa-ki-wrap"><a href="tel:+4915204388945" aria-describedby="tel-ki-2">+49 1520 4388945</a><small class="wa-ki" id="tel-ki-2">Hier antwortet unser KI-Assistent</small></span></p>
+    <p class="epf-hours">Mo–So, 24 Stunden erreichbar</p>
+    <p class="epf-wa"><span class="wa-ki-wrap"><a class="btn small" href="https://wa.me/4915204388945" aria-describedby="wa-ki-2">WhatsApp</a><small class="wa-ki" id="wa-ki-2">Hier antwortet unser KI-Assistent</small></span></p>
+    <p class="epf-social"><a class="btn small" href="https://www.instagram.com/projektex.de_/" target="_blank" rel="me noopener" aria-label="PROJEKT EX auf Instagram, @projektex.de_"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="16" height="16"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.25 6.2a1.05 1.05 0 1 1-1.05 1.05A1.05 1.05 0 0 1 17.25 6.2z"/></svg><span>Instagram</span></a> <a class="btn small" href="https://www.tiktok.com/@projektex" target="_blank" rel="me noopener" aria-label="PROJEKT EX auf TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="16" height="16"><path fill="currentColor" d="M14.4 3c.25 2.55 1.6 4.2 4.1 4.55v2.35c-1.38.03-2.65-.4-3.85-1.2v6.55A6.15 6.15 0 0 1 8.4 21.5 6.15 6.15 0 0 1 2.25 15.35 6.15 6.15 0 0 1 8.4 9.2c.4 0 .8.04 1.18.12v2.52a3.7 3.7 0 0 0-1.18-.18 3.65 3.65 0 0 0-3.65 3.69A3.65 3.65 0 0 0 8.4 19.05a3.65 3.65 0 0 0 3.65-3.7V3h2.35z"/></svg><span>TikTok</span></a></p>
+  </div>
+  <div class="epf-cols">
+    <nav aria-label="Leistungen"><p class="epf-h">Leistungen</p><ul><li><a href="/leistungen/websites">Websites</a></li><li><a href="/leistungen/seo">SEO &amp; Sichtbarkeit</a></li><li><a href="/leistungen/systeme">Systeme &amp; Dashboards</a></li><li><a href="/leistungen/automatisierung-chatbots">Automatisierung &amp; KI-Agenten</a></li><li><a href="/leistungen/ki-telefonassistent">KI-Telefonassistent</a></li><li><a href="/leistungen/apps">App Design</a></li><li><a href="/leistungen/bewertungs-loeschservice">Bewertungs-Löschservice</a></li><li><a href="/leistungen/werbeclips">Werbeclips</a></li><li><a href="/leistungen/ads-management">Ads-Management</a></li><li><a href="/leistungen/newsletter-marketing">Newsletter-Marketing</a></li><li><a href="/leistungen/logo-design">Logo Design</a></li><li><a href="/leistungen/print-design">Print Design</a></li><li><a href="/leistungen/merch">Merch-Produktion</a></li><li><a href="/leistungen/visualisierung">Räume &amp; Visualisierung</a></li><li><a href="/leistungen/individuelle-auftraege">Individuelle Aufträge</a></li></ul></nav>
+    <nav aria-label="Studio"><p class="epf-h">Studio</p><ul><li><a href="/">Start</a></li><li><a href="/prozess">Prozess</a></li><li><a href="/faq">FAQ</a></li><li><a href="/#finder">Potenzialfinder</a></li><li><a href="/branchen">Branchen</a></li><li><a href="/referenzen/">Referenzen</a></li><li><a href="/webdesign-ratingen">Webdesign Ratingen</a></li><li><a href="/webdesign-duesseldorf">Webdesign Düsseldorf</a></li><li><a href="/ki-agentur">KI-Agentur</a></li><li><a href="/website-kosten">Website-Kosten</a></li><li><a href="/kontakt">Kontakt</a></li></ul></nav>
+    <nav aria-label="Rechtliches"><p class="epf-h">Rechtliches</p><ul><li><a href="/impressum">Impressum</a></li><li><a href="/datenschutz">Datenschutz</a></li><li><a href="/rechtliches#cookies">Cookie-Policy</a></li><li><a href="/rechtliches#agb">AGB</a></li><li><a href="/rechtliches#barrierefreiheit">Barrierefreiheit</a></li><li><a href="/rechtliches#ki-hinweis">KI-Hinweis</a></li><li><a id="cookie-einstellungen" href="#cookie-einstellungen" class="cc-settings-link" data-cc="show-preferencesModal">Cookie-Einstellungen</a></li></ul></nav>
+  </div>
+  <div class="epf-mark" aria-hidden="true"><span>PROJEKT</span><b>EX</b></div>
+  <p class="epf-legal"><span>© 2026 PROJEKT EX · Gothaerstr. 31 · 40880 Ratingen</span><span>Agentur aus Ratingen für Unternehmen in Düsseldorf und NRW.</span><span>Vom ersten Gedanken. Zum fertigen Ergebnis.</span></p>
+</footer>
+<script src="/assets/check-tool.js" defer></script>
+<script src="/assets/liquid-glass.js" defer></script>
+<script src="/assets/nav.js" defer></script>
+<script src="/assets/vendor/cookieconsent/cookieconsent.umd.js" defer></script>
+<script src="/assets/consent.js" defer></script>
+<script src="/assets/ep-fx.js" defer></script>
+</body>
+</html>

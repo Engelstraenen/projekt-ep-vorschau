@@ -1,0 +1,20 @@
+/* V1: hell, ruhiges Formular und Punktering */
+.v1-in { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+.v1-hero { padding: clamp(32px, 7vh, 84px) 0 clamp(36px, 6vh, 72px); background: radial-gradient(1100px 520px at 12% -12%, #E6F1FF 0%, rgba(255,255,255,0) 62%), #fff; }
+.v1-hero .v1-in { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 5vw, 84px); align-items: center; }
+.v1-hero h1 { font-size: clamp(40px, 5.2vw, 82px); line-height: .99; letter-spacing: -.058em; font-weight: 650; }
+.v1-hero h1 .mute { color: var(--ink-2); }
+.v1-mock { background: #fff; border-radius: 30px; padding: clamp(20px, 2.6vw, 32px); box-shadow: 0 0 0 1px #E5E5EA, 0 60px 120px -60px rgba(0, 40, 100, .35); pointer-events: none; user-select: none; }
+.v1-mock-k { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #5B5B60; font-weight: 650; display: flex; justify-content: space-between; }
+.v1-mock-k span:last-child { background: #FFF4E5; color: #5C3300; padding: 2px 10px; border-radius: 999px; letter-spacing: .04em; text-transform: none; }
+.v1-mock .ct-kopf { margin-top: 14px; gap: 18px; } .v1-mock .ct-ring { width: 108px; } .v1-mock .ct-ring-zahl b { font-size: 34px; }
+.v1-mock-liste { list-style: none; margin-top: 14px; display: grid; gap: 8px; }
+.v1-mock-liste li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px; background: var(--bg-2); border-radius: 14px; font-size: 14.5px; font-weight: 550; }
+.v1-erg { background: var(--bg-2); padding: clamp(32px, 6vh, 64px) 0; }
+.v1-erg[hidden] { display: none; }
+.v1-erg .ct-ergebnis { max-width: 980px; margin: 0 auto; }
+.v1-erg .ct-kopf { background: #fff; border-radius: 30px; padding: clamp(22px, 3vw, 40px); box-shadow: 0 0 0 1px #E5E5EA; }
+.v1-sek { padding: clamp(52px, 9vh, 108px) 0; }
+.v1-grau { background: var(--bg-2); }
+.v1-schmal { max-width: 980px; }
+@media (max-width: 1000px) { .v1-hero .v1-in { grid-template-columns: 1fr; } .v1-mock { display: none; } }

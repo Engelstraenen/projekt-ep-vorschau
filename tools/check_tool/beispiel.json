@@ -1,0 +1,195 @@
+{
+    "ok": true,
+    "beispiel": true,
+    "url": "https://www.beispiel-betrieb.de/",
+    "host": "www.beispiel-betrieb.de",
+    "weiterleitungen": 0,
+    "status": 200,
+    "dauer_ms": 0,
+    "score": 60,
+    "urteil": "Ausbaufähig",
+    "hebel": [
+        "alt",
+        "beschreibung",
+        "weiterleitung"
+    ],
+    "punkte": [
+        {
+            "id": "https",
+            "gruppe": "Sicherheit",
+            "titel": "Verschlüsselte Verbindung (HTTPS)",
+            "soll": "Immer HTTPS mit gültigem Zertifikat",
+            "punkte": 12,
+            "max": 12,
+            "status": "gruen",
+            "ist": "Die Seite läuft über HTTPS.",
+            "bedeutung": "Besucher sehen das Schloss-Symbol statt einer Warnung. Google bevorzugt gesicherte Seiten."
+        },
+        {
+            "id": "weiterleitung",
+            "gruppe": "Sicherheit",
+            "titel": "Weiterleitung von http auf https",
+            "soll": "http:// leitet automatisch auf https:// um",
+            "punkte": 0,
+            "max": 5,
+            "status": "rot",
+            "ist": "Unter http:// wird die Seite ohne Weiterleitung ausgeliefert.",
+            "bedeutung": "Alte Links und Eingaben ohne https landen auf einer ungesicherten Version. Google sieht zwei Fassungen derselben Seite."
+        },
+        {
+            "id": "ladezeit",
+            "gruppe": "Geschwindigkeit",
+            "titel": "Antwortzeit der Seite",
+            "soll": "Unter 1 Sekunde bis die Seite beim Besucher ankommt",
+            "punkte": 5,
+            "max": 9,
+            "status": "gelb",
+            "ist": "Die Seite kam nach 2,1 s an (erste Antwort nach 1,6 s). Gemessen wurde nur der Seitentext, Bilder und Videos kommen noch dazu.",
+            "bedeutung": "Das geht schneller. Jede zusätzliche Sekunde kostet Besucher, besonders am Handy."
+        },
+        {
+            "id": "groesse",
+            "gruppe": "Geschwindigkeit",
+            "titel": "Größe der Seite (HTML)",
+            "soll": "Unter 500 KB",
+            "punkte": 2,
+            "max": 4,
+            "status": "gelb",
+            "ist": "Der Seitentext ist 625 KB groß (ohne Bilder und Videos).",
+            "bedeutung": "Etwas schwer. Bei schlechtem Empfang dauert der Aufbau spürbar."
+        },
+        {
+            "id": "kompression",
+            "gruppe": "Geschwindigkeit",
+            "titel": "Komprimierte Übertragung",
+            "soll": "gzip oder Brotli eingeschaltet",
+            "punkte": 4,
+            "max": 4,
+            "status": "gruen",
+            "ist": "Die Seite wird komprimiert (gzip) übertragen.",
+            "bedeutung": "Weniger Daten, schnellere Anzeige, besonders im Mobilfunknetz."
+        },
+        {
+            "id": "caching",
+            "gruppe": "Geschwindigkeit",
+            "titel": "Zwischenspeicher (Caching)",
+            "soll": "Cache-Control mit Laufzeit gesetzt",
+            "punkte": 2,
+            "max": 3,
+            "status": "gelb",
+            "ist": "Es gibt nur Prüfmarken (ETag oder Datum), keine feste Cache-Dauer.",
+            "bedeutung": "Wiederkehrende Besucher laden jedes Mal alles neu. Das ist unnötig langsam."
+        },
+        {
+            "id": "viewport",
+            "gruppe": "Handy",
+            "titel": "Darstellung auf dem Handy",
+            "soll": "Viewport-Angabe mit width=device-width",
+            "punkte": 10,
+            "max": 10,
+            "status": "gruen",
+            "ist": "Die Seite meldet sich als handytauglich an (Viewport gesetzt).",
+            "bedeutung": "Auf Smartphones wird die Seite in passender Größe angezeigt, nicht als winziges Desktop-Bild."
+        },
+        {
+            "id": "titel",
+            "gruppe": "Gefunden werden",
+            "titel": "Seitentitel",
+            "soll": "15 bis 65 Zeichen, mit Leistung und Ort",
+            "punkte": 3,
+            "max": 6,
+            "status": "gelb",
+            "ist": "Titel: „Willkommen“ (10 Zeichen).",
+            "bedeutung": "Der Titel ist sehr kurz. Er sagt Google und Besuchern zu wenig über Ihren Betrieb."
+        },
+        {
+            "id": "beschreibung",
+            "gruppe": "Gefunden werden",
+            "titel": "Beschreibung für Google",
+            "soll": "70 bis 160 Zeichen",
+            "punkte": 0,
+            "max": 6,
+            "status": "rot",
+            "ist": "Es gibt keine Meta-Beschreibung.",
+            "bedeutung": "Google zeigt irgendeinen Textschnipsel unter Ihrem Eintrag. Eine gute Beschreibung bringt mehr Klicks."
+        },
+        {
+            "id": "h1",
+            "gruppe": "Gefunden werden",
+            "titel": "Hauptüberschrift (H1)",
+            "soll": "Genau eine H1 mit dem Kernthema",
+            "punkte": 2.5,
+            "max": 5,
+            "status": "gelb",
+            "ist": "Es gibt 2 Hauptüberschriften.",
+            "bedeutung": "Das Thema der Seite wird unklar. Eine klare Hauptüberschrift hilft Google und Besuchern."
+        },
+        {
+            "id": "alt",
+            "gruppe": "Gefunden werden",
+            "titel": "Bilder mit Alternativtext",
+            "soll": "Jedes Bild hat einen alt-Text",
+            "punkte": 0,
+            "max": 7,
+            "status": "rot",
+            "ist": "9 von 14 Bildern haben keinen alt-Text.",
+            "bedeutung": "Google und Screenreader können diese Bilder nicht deuten. Sie verschenken Sichtbarkeit in der Bildersuche und sind weniger barrierefrei."
+        },
+        {
+            "id": "impressum",
+            "gruppe": "Vertrauen",
+            "titel": "Link zum Impressum",
+            "soll": "Impressum von jeder Seite erreichbar",
+            "punkte": 6,
+            "max": 6,
+            "status": "gruen",
+            "ist": "Ein Impressum-Link ist vorhanden.",
+            "bedeutung": "Die Anbieterkennzeichnung ist auffindbar, das schafft Vertrauen."
+        },
+        {
+            "id": "datenschutz",
+            "gruppe": "Vertrauen",
+            "titel": "Link zur Datenschutzerklärung",
+            "soll": "Datenschutzerklärung von jeder Seite erreichbar",
+            "punkte": 6,
+            "max": 6,
+            "status": "gruen",
+            "ist": "Ein Link zur Datenschutzerklärung ist vorhanden.",
+            "bedeutung": "Besucher finden die Angaben zum Datenschutz auf einen Klick."
+        },
+        {
+            "id": "kontakt",
+            "gruppe": "Vertrauen",
+            "titel": "Kontaktmöglichkeit",
+            "soll": "Mindestens zwei Wege: Telefon, E-Mail oder Formular",
+            "punkte": 5,
+            "max": 8,
+            "status": "gelb",
+            "ist": "Gefunden: Telefon-Link.",
+            "bedeutung": "Es gibt einen Weg. Ein zweiter Kanal holt zusätzliche Anfragen, weil nicht jeder anrufen oder schreiben mag."
+        },
+        {
+            "id": "opengraph",
+            "gruppe": "Auftritt",
+            "titel": "Vorschau beim Teilen (Open Graph)",
+            "soll": "og:title, og:description und og:image gesetzt",
+            "punkte": 2,
+            "max": 4,
+            "status": "gelb",
+            "ist": "Die Vorschau ist unvollständig (1 von 3 Angaben).",
+            "bedeutung": "Beim Teilen per WhatsApp oder auf Facebook erscheint eine unschöne oder leere Vorschau. Das wirkt weniger vertrauenswürdig."
+        },
+        {
+            "id": "schema",
+            "gruppe": "Auftritt",
+            "titel": "Strukturierte Daten (schema.org)",
+            "soll": "LocalBusiness mit Adresse, Telefon und Öffnungszeiten",
+            "punkte": 0,
+            "max": 5,
+            "status": "rot",
+            "ist": "Es wurden keine strukturierten Daten gefunden.",
+            "bedeutung": "Google muss Adresse und Öffnungszeiten aus dem Fließtext raten. Mit strukturierten Daten erscheinen Sie eher mit allen Angaben bei lokalen Suchen."
+        }
+    ],
+    "hinweise": []
+}

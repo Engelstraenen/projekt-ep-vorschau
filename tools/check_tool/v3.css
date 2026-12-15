@@ -1,0 +1,42 @@
+/* V3: hellblau, Vergleich "Ihre Seite" gegen gute Praxis */
+.check-v3 { --ct-tint: #E4EFFC; }
+.v3-in { max-width: 1040px; margin: 0 auto; padding: 0 var(--gutter); }
+.v3-hero { text-align: center; padding: clamp(40px, 9vh, 104px) 0 clamp(36px, 7vh, 80px); background: linear-gradient(#EEF5FF, #fff); }
+.v3-hero h1 { font-size: clamp(38px, 6vw, 76px); line-height: 1; letter-spacing: -.055em; font-weight: 650; max-width: 13em; margin: 0 auto; }
+.v3-hero .c-lead { margin-left: auto; margin-right: auto; }
+.v3-hero .ct-form { margin-left: auto; margin-right: auto; text-align: left; }
+.v3-vs { list-style: none; margin: clamp(28px, 5vh, 48px) auto 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 640px; }
+.v3-vs li { background: #fff; border-radius: 20px; padding: 16px 10px; box-shadow: 0 0 0 1px #DCE8F8; display: grid; gap: 4px; }
+.v3-vs b { font-size: clamp(22px, 3vw, 32px); letter-spacing: -.045em; font-weight: 650; color: var(--blue-ink); font-variant-numeric: tabular-nums; }
+.v3-vs span { font-size: 13.5px; color: #515154; line-height: 1.3; }
+.v3-erg { padding: clamp(28px, 5vh, 56px) 0 clamp(36px, 6vh, 64px); background: #fff; }
+.v3-erg .ct-kopf-v3 { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; padding: clamp(20px, 3vw, 34px); border-radius: 28px; background: #EEF5FF; }
+.ct-balken { display: grid; gap: 14px; width: 100%; justify-self: stretch; }
+.ct-b-zeile { display: grid; grid-template-columns: 96px minmax(0, 1fr) 44px; gap: 12px; align-items: center; font-size: 15px; }
+.ct-b-name { font-weight: 600; }
+.ct-b-spur { height: 14px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #D2E3F8; overflow: hidden; }
+.ct-b-spur i { display: block; height: 100%; width: var(--w); border-radius: 999px; background: var(--ct-gd); transform-origin: left; }
+.ct-b-spur i.ct-gelb { background: var(--ct-yd); } .ct-b-spur i.ct-rot { background: var(--ct-rd); } .ct-b-spur i.ct-b-soll { background: #7FA6D6; }
+.ct-b-wert { font-variant-numeric: tabular-nums; text-align: right; }
+@media (prefers-reduced-motion: no-preference) { .ct-b-spur i { animation: ct-fuell .9s var(--ease-out) both; animation-delay: .15s; } @keyframes ct-fuell { from { transform: scaleX(0); } } }
+.ct-vergleich { margin-top: clamp(24px, 4vh, 40px); }
+.ct-v-kopf { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.5fr) minmax(0, 1.2fr) 150px; gap: 16px; padding: 0 22px 10px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ct-mute); font-weight: 650; }
+.ct-vergleich .ct-gruppe { margin-top: 22px; }
+.ct-vz { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.5fr) minmax(0, 1.2fr) 150px; gap: 8px 16px; align-items: start; background: var(--ct-card); border-radius: 20px; padding: 16px 22px 18px; box-shadow: 0 0 0 1px var(--ct-line); border-left: 5px solid transparent; }
+.ct-vz small { display: none; font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ct-mute); font-weight: 650; }
+.ct-vz p { font-size: 15.5px; overflow-wrap: anywhere; }
+.ct-vz-soll p { color: var(--ct-mute); }
+.ct-vz-amp { justify-self: end; }
+.ct-vz-bed { grid-column: 1 / -1; margin-top: 4px; padding-top: 10px; border-top: 1px solid var(--ct-line); }
+.v3-sek { padding: clamp(44px, 8vh, 96px) 0; }
+.v3-tint { background: #EEF5FF; }
+@media (max-width: 860px) {
+  .ct-v-kopf { display: none; }
+  .ct-vz { grid-template-columns: 1fr 1fr; }
+  .ct-vz-t { grid-column: 1 / -1; }
+  .ct-vz small { display: block; margin-bottom: 2px; }
+  .ct-vz-amp { grid-column: 1 / -1; justify-self: start; order: -1; }
+  .v3-erg .ct-kopf-v3 { grid-template-columns: 1fr; justify-items: stretch; }
+}
+@media (max-width: 520px) { .ct-vz { grid-template-columns: 1fr; } .ct-b-zeile { grid-template-columns: 82px minmax(0, 1fr) 40px; } }
+.ct-vz.ct-z-gruen { border-left-color: var(--ct-gd); } .ct-vz.ct-z-gelb { border-left-color: var(--ct-yd); } .ct-vz.ct-z-rot { border-left-color: var(--ct-rd); } .ct-vz.ct-z-info { border-left-color: var(--ct-line); }
