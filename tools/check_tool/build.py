@@ -274,3 +274,6 @@ if __name__ == '__main__':
     schreibe('check/index.html', teile[EMPFOHLEN])
     print('Projekte:', len(PROJEKTE), [p['name'] for p in PROJEKTE])
     print('check/index.html =', EMPFOHLEN)
+    # Das Repo prüft CSP-Hashes und Kopfzeile mit tools/csp.py (Deploy-Workflow: git diff --exit-code): gleich mitziehen
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'csp.py')], check=True, stdout=subprocess.DEVNULL)

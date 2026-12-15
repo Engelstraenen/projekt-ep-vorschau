@@ -40,13 +40,22 @@ jobs:
           python3 tools/csp.py > /dev/null && git diff --exit-code -- '*.html' .htaccess
           # Menü darf den Eintrag Arbeiten nicht enthalten
           python3 tools/check-menu-arbeiten.py
+          # Website-Check (/check/): Prüfprogramm und Seite müssen vorhanden und fehlerfrei sein
+          for f in check-api.php inc/site-check.php check/index.html assets/check-tool.js; do test -f "$f" || { echo "Fehlt: $f"; exit 1; }; done
+          php -l check-api.php
+          php -l inc/site-check.php
+          grep -q 'name="robots" content="noindex' check/index.html || { echo "check/index.html ohne noindex"; exit 1; }
+          grep -q 'id="website-check"' datenschutz.html || { echo "datenschutz.html ohne Abschnitt website-check"; exit 1; }
           # Offene Platzhalter (span.ph) und ENTWURF-Hinweise meldet tools/launch_build.py als WARNUNG
 
       - name: Paket bauen (nur öffentliche Dateien, Launch-Umstellung, Prüfungen)
         if: ${{ !inputs.kontakt_smtp_only }}
         # tools/launch_build.py: noindex raus, robots.txt Launch-Version, Vorschau-Pfade raus,
         # Rechtstexte ohne nicht genutzte Dienste (Chat, Tracking). Bricht bei Fehlern ab.
-        run: python3 tools/launch_build.py --out "$RUNNER_TEMP/dist"
+        run: |
+          python3 tools/launch_build.py --out "$RUNNER_TEMP/dist"
+          # Das Paket muss das Prüfprogramm des Website-Checks enthalten (wird per lftp mirror mit hochgeladen)
+          for f in check-api.php inc/site-check.php check/index.html assets/check-tool.js; do test -f "$RUNNER_TEMP/dist/$f" || { echo "Im Paket fehlt: $f"; exit 1; }; done
 
       - name: Upload per SFTP (lftp mirror)
         if: ${{ !inputs.kontakt_smtp_only }}
