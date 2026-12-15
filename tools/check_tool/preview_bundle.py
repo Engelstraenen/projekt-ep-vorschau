@@ -83,6 +83,11 @@ for p in sorted(benoetigt):
         t = re.sub(r'url\(\s*(["\']?)(/[^)"\'\s]+)', lambda m: 'url(%s%s%s' % (m.group(1), prefix, m.group(2)), t)
         open(ziel, 'w', encoding='utf-8').write(t)
 os.makedirs(os.path.join(out, 'assets'), exist_ok=True)
+# Vorschau: der Knopf 'Angebot anfragen' wird per Skript erzeugt; sein relativer Link muss auf die Live-Seite zeigen
+_js = os.path.join(out, 'assets', 'check-tool.js')
+if os.path.isfile(_js):
+    _t = open(_js, encoding='utf-8').read().replace("a.href = '/kontakt'", "a.href = '%s/kontakt'" % LIVE)
+    open(_js, 'w', encoding='utf-8').write(_t)
 open(os.path.join(out, 'assets', 'check-tool-demo.js'), 'w', encoding='utf-8').write(demo)
 
 index = '''<!doctype html>
