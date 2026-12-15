@@ -40,6 +40,7 @@ EXCLUDE_SUFFIX = ('.md', '.py', '.sh', '.log', '.bak', '.orig')
 ROBOTS = """User-agent: *
 Allow: /
 Disallow: /kontakt.php
+Disallow: /check-api.php
 
 Sitemap: https://projektex.de/sitemap.xml
 """

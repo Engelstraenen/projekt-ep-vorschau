@@ -22,7 +22,7 @@ DirectoryIndex index.html
 
   # 2) Interne Dateien nie ausliefern (Repo-Reste, Werkzeuge, Doku, Vorschauen)
   RewriteRule (^|/)\.(?!well-known/) - [F,L]
-  RewriteRule ^(tools|docs|tests|node_modules|steak-seite|hq-showcase|agentur|\.github)(/|$) - [R=404,L]
+  RewriteRule ^(inc|tools|docs|tests|node_modules|steak-seite|hq-showcase|agentur|\.github)(/|$) - [R=404,L]
   RewriteRule ^vorschau/(rechtspruefung|projektex-bestellprozess|cursory|jonas-tempo|stimmen-frau|agenturfilm-social|orbit)(/|$) - [R=404,L]
   RewriteRule ^vorschau/(.+\.html|[^/]+/?)$ - [R=404,L]
   RewriteRule \.(md|py|map|lock|log|sh|yml|yaml|bak|orig|swp|sql|env|ini|dist)$ - [R=404,L]
@@ -115,6 +115,12 @@ ErrorDocument 404 /404.html
 
 # Kontaktformular: nur POST erlaubt (Prüfung zusätzlich in kontakt.php)
 <Files "kontakt.php">
+  <LimitExcept POST>
+    Require all denied
+  </LimitExcept>
+</Files>
+# Website-Check (/check/): Schnittstelle nur per POST (Prüfung zusätzlich in check-api.php)
+<Files "check-api.php">
   <LimitExcept POST>
     Require all denied
   </LimitExcept>
