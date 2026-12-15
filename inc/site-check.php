@@ -560,7 +560,7 @@ function sc_rate(string $art, string $ip, int $max, int &$warten = 0): bool {
 
 /** Tageszähler ohne Personenbezug: nur Anzahl und Punktebereich. */
 function sc_zaehle(int $score): void {
-  $f = sc_state_dir() . '/tool-zaehler-' . date('Y-m') . '.json';
+  $f = sc_state_dir() . '/zaehler-' . date('Y-m') . '.json';
   $fh = @fopen($f, 'c+');
   if ($fh === false) return;
   flock($fh, LOCK_EX);
