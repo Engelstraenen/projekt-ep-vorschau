@@ -40,7 +40,11 @@ const BW_BEREICHE = [
   'logistik' => 'Logistik', 'lager-buero-verkauf' => 'Lager/Büro/Verkauf', 'helfer' => 'Helfer/allgemein',
 ];
 const BW_ERFAHRUNG = ['0' => 'noch keine / unter 1 Jahr', '1' => '1 bis 2 Jahre', '3' => '3 bis 5 Jahre', '6' => '6 bis 10 Jahre', '11' => 'mehr als 10 Jahre'];
-const BW_UMKREIS = ['10', '20', '30', '50', '100'];
+const BW_UMKREIS = ['10', '20', '30', '50', '100', 'bundesweit'];
+const BW_GEWERKE = [
+  'shk' => 'SHK/Anlagenmechaniker', 'elektroniker' => 'Elektroniker', 'kfz' => 'Kfz-Mechatroniker',
+  'dachdecker' => 'Dachdecker', 'maler' => 'Maler', 'maurer' => 'Maurer', 'anderes' => 'anderes Gewerk',
+];
 const BW_VERFUEGBAR = ['sofort', '2-wochen', '1-monat', '3-monate', 'datum'];
 
 ini_set('display_errors', '0');
@@ -198,12 +202,13 @@ $name     = bw_clean(bw_field('name'), 100);
 $kontakt  = bw_clean(bw_field('kontakt'), 200);
 $bereich  = bw_clean(bw_field('bereich'), 40);
 $ort      = bw_clean(bw_field('ort'), 80);
-$umkreis  = bw_clean(bw_field('umkreis'), 5);
+$umkreis  = bw_clean(bw_field('umkreis'), 12);
 $erfahrung = bw_clean(bw_field('erfahrung'), 5);
 $verf     = bw_clean(bw_field('verfuegbar'), 20);
 $verfDatum = bw_clean(bw_field('verfuegbar_datum'), 10);
 $gehalt   = bw_clean(bw_field('gehalt'), 20);
 $sonst    = bw_clean(bw_field('sonstiges'), 1500, true);
+$gewerk   = bw_clean(bw_field('gewerk'), 20);
 $einw     = bw_field('einwilligung');
 $version  = bw_clean(bw_field('einwilligung_version'), 80);
 
@@ -216,6 +221,8 @@ elseif (!$istMail && !$istTel) $fehler['kontakt'] = 'Das sieht nicht nach einer 
 if (!isset(BW_BEREICHE[$bereich])) $fehler['bereich'] = 'Bitte wählen Sie einen Wunschbereich.';
 if (mb_strlen($ort) < 2) $fehler['ort'] = 'Bitte geben Sie einen Ort ein.';
 if ($umkreis !== '' && !in_array($umkreis, BW_UMKREIS, true)) $umkreis = '';
+// Gewerk zählt nur bei Handwerk; unbekannte Werte werden verworfen
+if ($gewerk !== '' && ($bereich !== 'handwerk' || !isset(BW_GEWERKE[$gewerk]))) $gewerk = '';
 if ($erfahrung !== '' && !isset(BW_ERFAHRUNG[$erfahrung])) $erfahrung = '';
 if ($verf !== '' && !in_array($verf, BW_VERFUEGBAR, true)) $verf = '';
 $verfuegbarAb = '';
@@ -261,6 +268,7 @@ $zeile['einwilligung_weitergabe_an_arbeitgeber'] = 'nein';
 $zeile['quelle'] = 'eigene Bewerbung ueber Landingpage /bewerben';
 $zeile['status'] = 'neu';
 $zeile['bereich'] = $bereich;
+$zeile['beruf'] = $gewerk !== '' ? BW_GEWERKE[$gewerk] : '';
 $zeile['berufserfahrung_jahre'] = $erfahrung;
 $zeile['pruefstatus'] = 'offen';
 $zeile['sonstiges'] = $sonst;
@@ -289,7 +297,8 @@ if (is_array($cfg)) {
     . "Kontakt: $kontakt\n"
     . "Wunschbereich: " . BW_BEREICHE[$bereich] . " ($bereich)\n"
     . "Ort: $ort\n"
-    . "Umkreis: " . ($umkreis !== '' ? "bis $umkreis km" : 'keine Angabe') . "\n"
+    . "Umkreis: " . ($umkreis === '' ? 'keine Angabe' : ($umkreis === 'bundesweit' ? 'bundesweit' : "bis $umkreis km")) . "\n"
+    . "Gewerk: " . ($gewerk !== '' ? BW_GEWERKE[$gewerk] : 'keine Angabe') . "\n"
     . "Berufserfahrung: " . ($erfahrung !== '' ? BW_ERFAHRUNG[$erfahrung] : 'keine Angabe') . "\n"
     . "Verfügbar ab: " . ($verfuegbarAb !== '' ? $verfuegbarAb : 'keine Angabe') . "\n"
     . "Gehaltswunsch (brutto/Jahr): " . ($gehaltZahl !== '' ? $gehaltZahl : 'keine Angabe') . "\n"

@@ -66,7 +66,9 @@
     var erstes = feld(namen[0]);
     var schritt = erstes && erstes.closest ? erstes.closest('[data-schritt]') : null;
     if (schritt && window.bwSchritt) window.bwSchritt(Number(schritt.getAttribute('data-schritt')));
-    if (erstes && erstes.focus) erstes.focus({ preventScroll: false });
+    if (erstes && erstes.focus) erstes.focus({ preventScroll: true });
+    var ziel = sammler.hidden ? erstes : sammler;
+    if (ziel && ziel.scrollIntoView) ziel.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
 
   function erfolg() {

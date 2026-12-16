@@ -6,13 +6,13 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bewerben: neue Stelle direkt beim Arbeitgeber | PROJEKT EX</title>
+<title>Handwerk: neue Stelle direkt beim Arbeitgeber | PROJEKT EX</title>
 <meta name="description" content="Bei PROJEKT EX in den Kandidatenpool eintragen: kostenlos für Bewerber, keine Zeitarbeit, direkte Festanstellung beim Arbeitgeber. Steuerkanzleien, Handwerk/Bau, Pflege, Logistik, Lager/Büro/Verkauf, Helfer.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PROJEKT EX">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://projektex.de/bewerben/">
-<meta property="og:title" content="Bewerben: neue Stelle direkt beim Arbeitgeber | PROJEKT EX">
+<meta property="og:title" content="Handwerk: neue Stelle direkt beim Arbeitgeber | PROJEKT EX">
 <meta property="og:description" content="Bei PROJEKT EX in den Kandidatenpool eintragen: kostenlos für Bewerber, keine Zeitarbeit, direkte Festanstellung beim Arbeitgeber. Steuerkanzleien, Handwerk/Bau, Pflege, Logistik, Lager/Büro/Verkauf, Helfer.">
 <link rel="canonical" href="https://projektex.de/bewerben/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2714%27 fill=%27none%27 stroke=%27%230071E3%27 stroke-width=%273%27/%3E%3C/svg%3E"><style>
@@ -178,6 +178,44 @@ header.top .btn.small.bw-kopf-cta::before, header.top .btn.small.bw-kopf-cta::af
 .v1-mobil-cta { margin-top: 26px; }
 @media (min-width: 980px) { .v1-mobil-cta { display: none; } }
 
+/* V4: Kombination aus V1 (hell, Formular im Einstieg) und V3 (Kacheln, 3 Schritte), Schwerpunkt Handwerk */
+.v4-hero { padding: clamp(28px, 5vh, 64px) 0 clamp(36px, 6vh, 72px); background: linear-gradient(180deg, #F5F5F7 0%, #FFFFFF 100%); }
+.v4-raster { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; grid-template-areas: "text" "karte" "kacheln"; }
+.v4-text { grid-area: text; }
+.v4-karte { grid-area: karte; }
+.v4-kacheln-block { grid-area: kacheln; }
+@media (min-width: 980px) {
+  .v4-raster { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(40px, 5vw, 80px); row-gap: 36px; grid-template-areas: "text karte" "kacheln karte"; }
+}
+.v4 h1 { font-size: clamp(34px, 4.6vw, 58px); line-height: 1.04; font-weight: 650; letter-spacing: -.04em; }
+.v4-lead { margin-top: 18px; font-size: clamp(17px, 1.5vw, 21px); line-height: 1.45; color: #3A3A3C; max-width: 32em; }
+.v4 .v1-fakten { margin-top: 24px; }
+.v4-region { margin-top: 18px; font-size: 15.5px; color: #515154; max-width: 34em; }
+.v4-mobil-cta { margin-top: 22px; }
+@media (min-width: 980px) { .v4-mobil-cta { display: none; } }
+.v4-karte { background: #fff; border-radius: 28px; padding: clamp(20px, 2.6vw, 36px); box-shadow: 0 0 0 1px #E5E5EA, 0 18px 48px -28px rgba(0,0,0,.25); scroll-margin-top: 76px; }
+.v4-karte h2 { font-size: clamp(23px, 2.2vw, 30px); font-weight: 650; line-height: 1.1; }
+.v4-karte-sub { color: #515154; margin: 6px 0 20px; font-size: 16px; }
+.v4-k-h { font-size: clamp(20px, 1.8vw, 24px); font-weight: 650; letter-spacing: -.02em; }
+.v4-k-h--klein { margin-top: 26px; font-size: 18px; }
+.v4-kacheln { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+@media (min-width: 980px) { .v4-kacheln { grid-template-columns: 1fr 1fr; } }
+.v4-kachel { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 64px; padding: 12px 14px; border: 0; border-radius: 18px; background: #fff; box-shadow: 0 0 0 1px #E5E5EA; color: var(--ink); font: inherit; text-align: left; cursor: pointer; transition: background-color .18s ease, transform .16s var(--ease-out), box-shadow .18s ease; }
+.v4-kachel b { font-size: clamp(15px, 1.3vw, 17px); font-weight: 650; letter-spacing: -.015em; line-height: 1.2; }
+.v4-kachel svg { flex: none; color: var(--blue); transition: transform .2s var(--ease-out); }
+.v4-kachel:active { transform: scale(.98); }
+.v4-kachel[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--blue); background: #EEF5FF; }
+@media (hover: hover) and (pointer: fine) { .v4-kachel:hover { background: #E8F1FC; } .v4-kachel:hover svg { transform: translateX(3px); } }
+.v4-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.v4-chip { font: inherit; font-size: 15px; font-weight: 550; color: var(--ink); background: #fff; border: 1px solid #D2D2D7; border-radius: 999px; padding: 9px 15px; min-height: 42px; cursor: pointer; transition: background-color .18s ease, border-color .18s ease, transform .16s var(--ease-out); }
+.v4-chip:active { transform: scale(.97); }
+.v4-chip[aria-pressed="true"] { border-color: var(--blue); background: #EEF5FF; color: #004A99; }
+@media (hover: hover) and (pointer: fine) { .v4-chip:hover { background: #F5F5F7; } }
+.v4-k-hinweis { margin-top: 12px; font-size: 14px; color: #5B5B60; }
+.v4 .v1-ablauf h2 { font-size: clamp(28px, 3.4vw, 44px); font-weight: 650; line-height: 1.08; }
+/* Fokussierte Felder und Fehlermeldung bleiben unter dem klebenden Kopf sichtbar */
+#bw-form input, #bw-form select, #bw-form textarea, #bw-form button, #bw-fehler, #bw-danke { scroll-margin-top: 84px; scroll-margin-bottom: 24px; }
+
 /* Kopfzeile mit Menü wie auf den Unterseiten (Funktionscheck 30.11.: Burger-Menü fehlte) */
 header.top nav.links { display: flex; gap: clamp(22px, 2.4vw, 36px); font-size: 13.5px; letter-spacing: -.005em; align-items: center; }
 header.top nav.links a { color: var(--ink); opacity: .72; transition: opacity .2s ease; }
@@ -195,7 +233,7 @@ header.top .btn.small:hover { text-decoration: none; }
 <link rel="stylesheet" href="/assets/ep-fx.css?v=20261130">
 <link rel="stylesheet" href="/assets/liquid-glass.css">
 </head>
-<body class="bw v1">
+<body class="bw v4">
 <a class="skip" href="#main">Direkt zum Inhalt</a>
 <header class="top">
   <a class="brand" href="/">PROJEKT <b>EX</b><i aria-hidden="true"></i></a>
@@ -226,23 +264,25 @@ header.top .btn.small:hover { text-decoration: none; }
   </div>
 
 <main id="main">
-<section class="v1-hero" aria-labelledby="v1-h1">
-  <div class="bw-in">
-    <div class="v1-text">
-      <h1 id="v1-h1">Neue Stelle gesucht? Wir vermitteln Sie direkt.</h1>
-      <p class="v1-lead">PROJEKT EX bringt Arbeitsuchende und Arbeitgeber zusammen. Sie tragen sich mit wenigen Angaben ein, wir melden uns, wenn eine Stelle passt.</p>
-      <a class="bw-btn v1-mobil-cta" href="#bewerbung">Jetzt eintragen</a>
+<section class="v4-hero" aria-labelledby="v4-h1">
+  <div class="bw-in v4-raster">
+    <div class="v4-text">
+      <h1 id="v4-h1">Handwerk sucht neue Stelle? Wir vermitteln Sie direkt.</h1>
+      <p class="v4-lead">PROJEKT EX bringt Arbeitsuchende und Arbeitgeber zusammen, im Handwerk und in weiteren Bereichen. Eintragen dauert nur ein paar Minuten.</p>
+      <a class="bw-btn v4-mobil-cta" href="#bewerbung">Jetzt eintragen</a>
       <ul class="v1-fakten">
         <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Kostenlos für Bewerber</b><span>Sie zahlen nichts. Die Vermittlung bezahlt der Arbeitgeber.</span></div></li>
         <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Keine Zeitarbeit</b><span>Sie arbeiten nicht bei uns, sondern beim Arbeitgeber selbst.</span></div></li>
         <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Direkte Festanstellung</b><span>Ihr Arbeitsvertrag entsteht direkt mit dem Arbeitgeber.</span></div></li>
       </ul>
-      <p class="v1-region">Für Stellen in Deutschland, Österreich und der Schweiz. Fachkräfte aus der EU können sich für Stellen in Deutschland eintragen.</p>
+      <p class="v4-region">Schwerpunkt Handwerk, bundesweit in Deutschland. Auch für Stellen in Österreich und der Schweiz. Fachkräfte aus der EU können sich für Stellen in Deutschland eintragen.</p>
     </div>
-    <div class="v1-karte" id="bewerbung">
-      <div data-bw-formkopf><h2>In den Kandidatenpool eintragen</h2><p class="v1-karte-sub">Dauert nur ein paar Minuten. Ein Lebenslauf ist freiwillig.</p></div>
+    <div class="v4-karte" id="bewerbung">
+      <div data-bw-formkopf><h2>In drei Schritten eintragen</h2><p class="v4-karte-sub">Ein Lebenslauf ist freiwillig.</p></div>
       <form class="bw-form" id="bw-form" action="/bewerbung.php" method="post" enctype="multipart/form-data" novalidate>
   <div class="bw-fehler" id="bw-fehler" role="alert" tabindex="-1" hidden></div>
+  <ol class="bw-schritte" id="bw-schrittliste" aria-label="Fortschritt"><li>Kontakt</li><li>Stelle und Erfahrung</li><li>Einwilligung</li></ol>
+  <fieldset class="v3-teil" data-schritt="1"><legend class="visually-hidden">Schritt 1: Kontakt</legend><h3>Schritt 1: Kontakt</h3>
   <div class="bw-grid">
     <div class="bw-feld">
       <label for="bw-name">Name <span class="bw-pflicht" aria-hidden="true">*</span></label>
@@ -259,14 +299,28 @@ header.top .btn.small:hover { text-decoration: none; }
       <label for="bw-bereich">Wunschbereich <span class="bw-pflicht" aria-hidden="true">*</span></label>
       <select id="bw-bereich" name="bereich" required>
         <option value="">Bitte wählen</option>
-        <option value="steuer">Steuerkanzleien</option>
         <option value="handwerk">Handwerk/Bau</option>
+        <option value="steuer">Steuerkanzleien</option>
         <option value="pflege">Pflege</option>
         <option value="logistik">Logistik</option>
         <option value="lager-buero-verkauf">Lager/Büro/Verkauf</option>
         <option value="helfer">Helfer/allgemein</option>
       </select>
       <p class="bw-msg" id="bw-bereich-msg" hidden></p>
+    </div>
+    <div class="bw-feld bw-feld--voll" id="bw-gewerk-feld" hidden>
+      <label for="bw-gewerk">Gewerk <span class="bw-opt">(optional)</span></label>
+      <select id="bw-gewerk" name="gewerk">
+        <option value="">keine Angabe</option>
+        <option value="shk">SHK/Anlagenmechaniker</option>
+        <option value="elektroniker">Elektroniker</option>
+        <option value="kfz">Kfz-Mechatroniker</option>
+        <option value="dachdecker">Dachdecker</option>
+        <option value="maler">Maler</option>
+        <option value="maurer">Maurer</option>
+        <option value="anderes">anderes Gewerk</option>
+      </select>
+      <p class="bw-msg" id="bw-gewerk-msg" hidden></p>
     </div>
     <div class="bw-feld">
       <label for="bw-ort">Wohnort oder gewünschter Arbeitsort <span class="bw-pflicht" aria-hidden="true">*</span></label>
@@ -282,8 +336,13 @@ header.top .btn.small:hover { text-decoration: none; }
         <option value="30">bis 30 km</option>
         <option value="50">bis 50 km</option>
         <option value="100">bis 100 km</option>
+        <option value="bundesweit">bundesweit</option>
       </select>
     </div>
+  </div>
+  </fieldset>
+  <fieldset class="v3-teil" data-schritt="2"><legend class="visually-hidden">Schritt 2: Stelle und Erfahrung</legend><h3>Schritt 2: Stelle und Erfahrung</h3>
+  <div class="bw-grid">
     <div class="bw-feld">
       <label for="bw-erfahrung">Berufserfahrung</label>
       <select id="bw-erfahrung" name="erfahrung">
@@ -327,7 +386,8 @@ header.top .btn.small:hover { text-decoration: none; }
       <p class="bw-msg" id="bw-cv-msg" hidden></p>
     </div>
   </div>
-
+  </fieldset>
+  <fieldset class="v3-teil" data-schritt="3"><legend class="visually-hidden">Schritt 3: Einwilligung</legend><h3>Schritt 3: Einwilligung</h3>
   <div class="bw-hp" aria-hidden="true">
     <label for="bw-website">Website</label>
     <input id="bw-website" name="website" type="text" tabindex="-1" autocomplete="off">
@@ -344,10 +404,10 @@ header.top .btn.small:hover { text-decoration: none; }
   </div>
 
   <details class="bw-ds" id="datenschutz-bewerbung">
-    <summary>Datenschutzhinweise zur Bewerbung <span class="ph">[rechtlich gegenlesen]</span></summary>
+    <summary>Datenschutzhinweise zur Bewerbung</summary>
     <div class="bw-ds-text">
       <p><strong>Verantwortlich:</strong> Engelstränen UG (haftungsbeschränkt) i. G., Marke PROJEKT EX, Gothaerstr. 31, 40880 Ratingen. Kontakt: <a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a>.</p>
-      <p><strong>Welche Daten:</strong> Name, Kontakt (E-Mail oder Telefon), Wunschbereich, Ort und Umkreis, Berufserfahrung, Verfügbarkeit, Gehaltswunsch, Ihre Angaben unter „Sonstiges“ und, falls hochgeladen, Ihr Lebenslauf. Bitte geben Sie keine besonderen Daten an, etwa zu Gesundheit oder Religion, wenn das nicht nötig ist.</p>
+      <p><strong>Welche Daten:</strong> Name, Kontakt (E-Mail oder Telefon), Wunschbereich und Gewerk, Ort und Umkreis, Berufserfahrung, Verfügbarkeit, Gehaltswunsch, Ihre Angaben unter „Sonstiges“ und, falls hochgeladen, Ihr Lebenslauf. Bitte geben Sie keine besonderen Daten an, etwa zu Gesundheit oder Religion, wenn das nicht nötig ist.</p>
       <p><strong>Zweck:</strong> Aufnahme in den Kandidatenpool, Abgleich mit offenen Stellen von Arbeitgebern und Kontakt mit Ihnen zu passenden Stellen. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die Einwilligung wird mit Datum, Uhrzeit, Weg (Formular) und Textversion protokolliert.</p>
       <p><strong>Weitergabe:</strong> An Arbeitgeber geben wir Ihre Daten erst weiter, wenn wir Sie vorher gefragt und Ihnen den Namen des Arbeitgebers genannt haben und Sie zugestimmt haben.</p>
       <p><strong>Speicherdauer:</strong> höchstens 12 Monate ab Ihrer Einwilligung oder ab dem letzten Kontakt. Danach fragen wir, ob Sie im Pool bleiben möchten. Ohne Antwort löschen wir Ihre Daten. Bei Widerruf löschen wir sie früher.</p>
@@ -356,8 +416,9 @@ header.top .btn.small:hover { text-decoration: none; }
       <p class="bw-kosten">Für Sie ist die Vermittlung kostenlos. Von Arbeitsuchenden verlangen oder nehmen wir keine Vergütung an.</p>
     </div>
   </details>
-
-  <div class="bw-senden">
+  </fieldset>
+  <div class="bw-nav"><button class="bw-btn bw-btn--leise" type="button" id="bw-zurueck">Zurück</button><button class="bw-btn" type="button" id="bw-weiter">Weiter</button></div>
+  <div class="bw-senden" id="bw-senden-wrap">
     <button class="bw-btn" type="submit">Bewerbung senden</button>
     <p class="bw-pflicht-hinweis"><span aria-hidden="true">*</span> Pflichtfeld</p>
   </div>
@@ -371,27 +432,33 @@ header.top .btn.small:hover { text-decoration: none; }
 </section>
 
     </div>
+    <div class="v4-kacheln-block">
+      <h2 id="v4-k-h" class="v4-k-h">Ihr Gewerk im Handwerk</h2>
+      <div class="v4-kacheln" role="group" aria-labelledby="v4-k-h">
+        <button type="button" class="v4-kachel" data-bw-bereich="handwerk" data-bw-gewerk="shk"><span><b>SHK/Anlagenmechaniker</b></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="v4-kachel" data-bw-bereich="handwerk" data-bw-gewerk="elektroniker"><span><b>Elektroniker</b></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="v4-kachel" data-bw-bereich="handwerk" data-bw-gewerk="kfz"><span><b>Kfz-Mechatroniker</b></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="v4-kachel" data-bw-bereich="handwerk" data-bw-gewerk="dachdecker"><span><b>Dachdecker</b></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="v4-kachel" data-bw-bereich="handwerk" data-bw-gewerk="maler"><span><b>Maler</b></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="v4-kachel" data-bw-bereich="handwerk" data-bw-gewerk="maurer"><span><b>Maurer</b></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <h2 id="v4-w-h" class="v4-k-h v4-k-h--klein">Weitere Bereiche</h2>
+      <div class="v4-chips" role="group" aria-labelledby="v4-w-h">
+        <button type="button" class="v4-chip" data-bw-bereich="handwerk">Handwerk/Bau, anderes Gewerk</button>
+        <button type="button" class="v4-chip" data-bw-bereich="steuer">Steuerkanzleien</button>
+        <button type="button" class="v4-chip" data-bw-bereich="pflege">Pflege</button>
+        <button type="button" class="v4-chip" data-bw-bereich="logistik">Logistik</button>
+        <button type="button" class="v4-chip" data-bw-bereich="lager-buero-verkauf">Lager/Büro/Verkauf</button>
+        <button type="button" class="v4-chip" data-bw-bereich="helfer">Helfer/allgemein</button>
+      </div>
+      <p class="v4-k-hinweis">Antippen trägt den Bereich im Formular ein.</p>
+    </div>
   </div>
 </section>
 
-<section class="v1-bereiche" aria-labelledby="v1-b-h">
+<section class="v1-ablauf" aria-labelledby="v4-a-h">
   <div class="bw-in">
-    <h2 id="v1-b-h">Bereiche</h2>
-    <p class="v1-sub">Wählen Sie einen Bereich, er wird dann im Formular eingetragen.</p>
-    <ul class="v1-bliste">
-      <li><button type="button" data-bw-bereich="steuer"><span><b>Steuerkanzleien</b><small>Steuerfachangestellte, Buchhaltung, Lohnabrechnung</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
-      <li><button type="button" data-bw-bereich="handwerk"><span><b>Handwerk/Bau</b><small>Gesellen, Fachkräfte und Helfer auf dem Bau</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
-      <li><button type="button" data-bw-bereich="pflege"><span><b>Pflege</b><small>Pflegefachkräfte und Pflegehelfer</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
-      <li><button type="button" data-bw-bereich="logistik"><span><b>Logistik</b><small>Fahrer, Disposition, Spedition</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
-      <li><button type="button" data-bw-bereich="lager-buero-verkauf"><span><b>Lager/Büro/Verkauf</b><small>Lager, Verwaltung, Einzelhandel</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
-      <li><button type="button" data-bw-bereich="helfer"><span><b>Helfer/allgemein</b><small>Helfertätigkeiten ohne bestimmten Bereich</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
-    </ul>
-  </div>
-</section>
-
-<section class="v1-ablauf" aria-labelledby="v1-a-h">
-  <div class="bw-in">
-    <h2 id="v1-a-h">So läuft es ab</h2>
+    <h2 id="v4-a-h">So läuft es ab</h2>
     <ol class="v1-schritte">
       <li><b>Eintragen</b><p>Sie füllen das Formular aus und willigen ein, dass wir Ihre Angaben speichern.</p></li>
       <li><b>Wir melden uns</b><p>Passt eine Stelle zu Ihnen, nehmen wir Kontakt mit Ihnen auf.</p></li>
@@ -419,6 +486,8 @@ header.top .btn.small:hover { text-decoration: none; }
   <p class="epf-legal"><span>© 2026 PROJEKT EX · Gothaerstr. 31 · 40880 Ratingen</span><span>Agentur aus Ratingen für Unternehmen in Düsseldorf und NRW.</span><span>Vom ersten Gedanken. Zum fertigen Ergebnis.</span></p>
 </footer>
 <script src="/assets/bewerben.js" defer></script>
+<script src="/assets/bewerben-schritte.js" defer></script>
+<script src="/assets/bewerben-v4.js" defer></script>
 <script src="/assets/liquid-glass.js" defer></script>
 <script src="/assets/nav.js" defer></script>
 <script src="/assets/vendor/cookieconsent/cookieconsent.umd.js" defer></script>
