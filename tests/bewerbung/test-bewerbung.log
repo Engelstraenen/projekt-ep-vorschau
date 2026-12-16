@@ -1,0 +1,31 @@
+== Schutz ==
+OK    GET abgewiesen -> 405 
+OK    fremde Herkunft -> 403 {"ok":false,"meldung":"Ungültige Herkunft."}
+OK    Honeypot: neutrale Erfolgsmeldung -> 200 {"ok":true}
+OK    Zeitfalle: neutrale Erfolgsmeldung -> 200 {"ok":true}
+   Zeilen in kandidaten_eingang.csv nach Honeypot/Zeitfalle: 0; neue Mails: 0
+== Validierung ==
+OK    Pflichtfelder fehlen -> 422 {"ok":false,"fehler":{"name":"Bitte geben Sie Ihren Namen ein.","kontakt":"Das sieht nicht nach einer E-Mail-Adresse oder Telefonnummer aus. Bitte prüfen.","bereich":"Bitte wählen Sie einen Wunschbereich.","ort":"Bitte geben Sie einen Ort ein.","gehalt":"Bitte nur eine Zahl in Euro pro Jahr eingeben, zum Beispiel 42000.","einwilligung":"Ohne Ihre Einwilligung können wir Sie nicht in den Kandidatenpool aufnehmen."},"meldung":"Bitte prüfen Sie Ihre Angaben."}
+{"ok":false,"fehler":{"name":"Bitte geben Sie Ihren Namen ein.","kontakt":"Das sieht nicht nach einer E-Mail-Adresse oder Telefonnummer aus. Bitte prüfen.","bereich":"Bitte wählen Sie einen Wunschbereich.","ort":"Bitte geben Sie einen Ort ein.","gehalt":"Bitte nur eine Zahl in Euro pro Jahr eingeben, zum Beispiel 42000.","einwilligung":"Ohne Ihre Einwilligung können wir Sie nicht in den Kandidatenpool aufnehmen."},"meldung":"Bitte prüfen Sie Ihre Angaben."}
+OK    ohne Einwilligung -> 422 {"ok":false,"fehler":{"einwilligung":"Ohne Ihre Einwilligung können wir Sie nicht in den Kandidatenpool aufnehmen."},"meldung":"Bitte prüfen Sie Ihre Angaben."}
+OK    PDF-Endung, aber kein PDF -> 422 {"ok":false,"fehler":{"lebenslauf":"Bitte laden Sie eine PDF- oder Word-Datei hoch (PDF, DOC, DOCX)."},"meldung":"Bitte prüfen Sie Ihre Angaben."}
+OK    falsche Endung .exe -> 422 {"ok":false,"fehler":{"lebenslauf":"Bitte laden Sie eine PDF- oder Word-Datei hoch (PDF, DOC, DOCX)."},"meldung":"Bitte prüfen Sie Ihre Angaben."}
+OK    DOCX-Endung, aber kein DOCX -> 422 {"ok":false,"fehler":{"lebenslauf":"Bitte laden Sie eine PDF- oder Word-Datei hoch (PDF, DOC, DOCX)."},"meldung":"Bitte prüfen Sie Ihre Angaben."}
+OK    Lebenslauf über 5 MB -> 422 {"ok":false,"fehler":{"lebenslauf":"Die Datei ist größer als 5 MB. Bitte eine kleinere Datei wählen."},"meldung":"Bitte prüfen Sie Ihre Angaben."}
+== Gültige Einsendungen ==
+OK    gültig mit PDF -> 200 {"ok":true}
+OK    gültig mit DOCX, Telefon, Formel-Text -> 200 {"ok":true}
+OK    gültig mit DOC, ohne Lebenslauf-Pflicht -> 200 {"ok":true}
+   neue Mails im Fake-SMTP: 3
+== Rate-Limit (5 je Stunde) ==
+   Versuch 1: 200
+   Versuch 2: 200
+   Versuch 3: 200
+   Versuch 4: 200
+   Versuch 5: 200
+   Versuch 6: 429
+OK    6. Einsendung derselben IP gesperrt -> 429 {"ok":false,"meldung":"Zu viele Einsendungen. Bitte versuchen Sie es in einer Stunde noch einmal."}
+== Ohne Accept: application/json (Weiterleitung) ==
+   Status 303, Ziel http://127.0.0.1:8141/bewerben/?ok=1
+
+Ergebnis: 14 OK, 0 FEHL

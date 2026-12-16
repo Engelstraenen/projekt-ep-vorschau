@@ -1,0 +1,32 @@
+/* V3: ruhiger Einstieg mit Bereichs-Kacheln, Formular in drei Schritten auf hellblauem Grund */
+.v3-hero { background: #fff; padding: clamp(40px, 7vh, 88px) 0 clamp(36px, 6vh, 64px); text-align: center; }
+.v3-hero h1 { font-size: clamp(36px, 5.6vw, 72px); line-height: 1.02; font-weight: 650; letter-spacing: -.04em; max-width: 16ch; margin: 0 auto; }
+.v3-lead { margin: 20px auto 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; color: #3A3A3C; max-width: 36em; }
+.v3-fakten { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; margin-top: 26px; font-size: 16px; font-weight: 550; }
+.v3-fakten li { display: inline-flex; align-items: center; gap: 8px; }
+.v3-fakten svg { color: #1B7F3B; }
+.v3-kacheln { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 34px auto 0; max-width: 860px; text-align: left; }
+@media (min-width: 820px) { .v3-kacheln { grid-template-columns: repeat(3, 1fr); gap: 14px; } }
+.v3-kachel { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; min-height: 118px; padding: 18px; border-radius: 20px; background: #F5F5F7; color: var(--ink); transition: background-color .18s ease, transform .16s var(--ease-out); }
+.v3-kachel:hover { text-decoration: none; }
+.v3-kachel:active { transform: scale(.98); }
+.v3-kachel b { font-size: clamp(17px, 1.6vw, 20px); font-weight: 650; letter-spacing: -.02em; line-height: 1.15; }
+.v3-kachel small { color: #515154; font-size: 14px; margin-top: 4px; display: block; }
+.v3-kachel svg { color: var(--blue); align-self: flex-end; }
+@media (hover: hover) and (pointer: fine) { .v3-kachel:hover { background: #E8F1FC; } }
+.v3-region { margin: 22px auto 0; color: #515154; font-size: 15px; max-width: 40em; }
+.v3-form { background: #EEF5FF; padding: clamp(44px, 7vh, 88px) 0; scroll-margin-top: 60px; }
+.v3-karte { max-width: 760px; margin: 0 auto; background: #fff; border-radius: 28px; padding: clamp(22px, 3.4vw, 44px); box-shadow: 0 0 0 1px #DCE8F7, 0 20px 50px -32px rgba(11,37,69,.35); }
+.v3-karte h2 { font-size: clamp(24px, 2.6vw, 34px); font-weight: 650; line-height: 1.1; margin-bottom: 22px; }
+.v3-teil h3 { font-size: 20px; font-weight: 650; margin-bottom: 18px; letter-spacing: -.02em; }
+.v3-teil h3:focus { outline: none; }
+.v3-teil + .v3-teil { margin-top: 0; }
+.bw-mit-schritten .v3-teil[hidden] { display: none !important; }
+.v3-ablauf { padding: clamp(48px, 7vh, 88px) 0; }
+.v3-ablauf h2 { font-size: clamp(26px, 3vw, 40px); font-weight: 650; }
+.v3-weg { list-style: none; margin-top: 28px; display: grid; gap: 0; max-width: 760px; }
+.v3-weg li { display: grid; grid-template-columns: 36px 1fr; gap: 14px; padding: 16px 0; border-top: 1px solid #E5E5EA; }
+.v3-weg li:last-child { border-bottom: 1px solid #E5E5EA; }
+.v3-weg span.n { font-weight: 650; color: var(--blue); font-variant-numeric: tabular-nums; }
+.v3-weg b { display: block; font-size: 18px; }
+.v3-weg p { color: #515154; margin-top: 3px; }

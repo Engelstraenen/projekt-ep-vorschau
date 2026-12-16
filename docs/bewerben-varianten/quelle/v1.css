@@ -1,0 +1,36 @@
+/* V1 (empfohlen): hell wie projektex.de, Einstieg links, Formular rechts direkt sichtbar */
+.v1-hero { padding: clamp(36px, 7vh, 84px) 0 clamp(40px, 7vh, 80px); }
+.v1-hero .bw-in { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
+@media (min-width: 980px) { .v1-hero .bw-in { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(40px, 5vw, 80px); } .v1-text { position: sticky; top: 92px; } }
+.v1 h1 { font-size: clamp(38px, 5.4vw, 68px); line-height: 1.02; font-weight: 650; letter-spacing: -.04em; }
+.v1-lead { margin-top: 20px; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; color: #3A3A3C; max-width: 30em; }
+.v1-fakten { list-style: none; margin-top: 30px; display: grid; gap: 0; border-top: 1px solid #E5E5EA; }
+.v1-fakten li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid #E5E5EA; }
+.v1-fakten svg { color: var(--blue); margin-top: 3px; }
+.v1-fakten b { display: block; font-size: 17px; font-weight: 650; }
+.v1-fakten span { display: block; color: #515154; font-size: 15.5px; margin-top: 2px; }
+.v1-region { margin-top: 22px; font-size: 15.5px; color: #515154; max-width: 34em; }
+.v1-karte { background: #fff; border-radius: 28px; padding: clamp(22px, 3vw, 40px); box-shadow: 0 0 0 1px #E5E5EA, 0 18px 48px -28px rgba(0,0,0,.25); scroll-margin-top: 76px; }
+.v1-karte h2 { font-size: clamp(24px, 2.4vw, 32px); font-weight: 650; line-height: 1.1; }
+.v1-karte .v1-karte-sub { color: #515154; margin: 8px 0 24px; font-size: 16px; }
+.v1-hero { background: linear-gradient(180deg, #F5F5F7 0%, #FFFFFF 100%); }
+.v1-bereiche { padding: clamp(52px, 8vh, 100px) 0; }
+.v1-bereiche h2, .v1-ablauf h2 { font-size: clamp(28px, 3.4vw, 44px); font-weight: 650; line-height: 1.08; }
+.v1-sub { color: #515154; margin-top: 12px; max-width: 40em; font-size: clamp(16px, 1.3vw, 19px); }
+.v1-bliste { list-style: none; margin-top: 32px; display: grid; grid-template-columns: 1fr; border-top: 1px solid #D2D2D7; }
+@media (min-width: 720px) { .v1-bliste { grid-template-columns: 1fr 1fr; column-gap: 48px; } }
+.v1-bliste button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; background: none; border: 0; border-bottom: 1px solid #D2D2D7; padding: 20px 4px; font: inherit; color: inherit; cursor: pointer; transition: color .18s ease; }
+.v1-bliste b { display: block; font-size: clamp(19px, 1.8vw, 24px); font-weight: 600; letter-spacing: -.02em; }
+.v1-bliste small { display: block; color: #515154; font-size: 15px; margin-top: 3px; }
+.v1-bliste svg { flex: none; color: var(--blue); transition: transform .2s var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .v1-bliste button:hover { color: var(--blue-ink); } .v1-bliste button:hover svg { transform: translateX(4px); } }
+.v1-ablauf { background: var(--bg-2); padding: clamp(52px, 8vh, 100px) 0; }
+.v1-schritte { list-style: none; margin-top: 32px; display: grid; gap: 24px; counter-reset: s; }
+@media (min-width: 820px) { .v1-schritte { grid-template-columns: repeat(3, 1fr); gap: 40px; } }
+.v1-schritte li { counter-increment: s; padding-top: 18px; border-top: 2px solid var(--ink); }
+.v1-schritte li::before { content: counter(s); display: block; font-size: 15px; font-weight: 650; color: var(--blue); margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+.v1-schritte b { display: block; font-size: 20px; font-weight: 650; letter-spacing: -.02em; }
+.v1-schritte p { color: #515154; margin-top: 6px; font-size: 16px; }
+
+.v1-mobil-cta { margin-top: 26px; }
+@media (min-width: 980px) { .v1-mobil-cta { display: none; } }

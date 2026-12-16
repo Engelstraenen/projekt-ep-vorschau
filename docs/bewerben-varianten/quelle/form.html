@@ -1,0 +1,130 @@
+<form class="bw-form" id="bw-form" action="/bewerbung.php" method="post" enctype="multipart/form-data" novalidate data-demo="1">
+  <div class="bw-fehler" id="bw-fehler" role="alert" tabindex="-1" hidden></div>
+  <div class="bw-grid">
+    <div class="bw-feld">
+      <label for="bw-name">Name <span class="bw-pflicht" aria-hidden="true">*</span></label>
+      <input id="bw-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+      <p class="bw-msg" id="bw-name-msg" hidden></p>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-kontakt">E-Mail oder Telefon <span class="bw-pflicht" aria-hidden="true">*</span></label>
+      <input id="bw-kontakt" name="kontakt" type="text" autocomplete="email" maxlength="200" required aria-describedby="bw-kontakt-hilfe">
+      <p class="bw-hilfe" id="bw-kontakt-hilfe">Damit wir Sie zu passenden Stellen erreichen.</p>
+      <p class="bw-msg" id="bw-kontakt-msg" hidden></p>
+    </div>
+    <div class="bw-feld bw-feld--voll">
+      <label for="bw-bereich">Wunschbereich <span class="bw-pflicht" aria-hidden="true">*</span></label>
+      <select id="bw-bereich" name="bereich" required>
+        <option value="">Bitte wählen</option>
+        <option value="steuer">Steuerkanzleien</option>
+        <option value="handwerk">Handwerk/Bau</option>
+        <option value="pflege">Pflege</option>
+        <option value="logistik">Logistik</option>
+        <option value="lager-buero-verkauf">Lager/Büro/Verkauf</option>
+        <option value="helfer">Helfer/allgemein</option>
+      </select>
+      <p class="bw-msg" id="bw-bereich-msg" hidden></p>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-ort">Wohnort oder gewünschter Arbeitsort <span class="bw-pflicht" aria-hidden="true">*</span></label>
+      <input id="bw-ort" name="ort" type="text" autocomplete="address-level2" maxlength="80" required>
+      <p class="bw-msg" id="bw-ort-msg" hidden></p>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-umkreis">Umkreis</label>
+      <select id="bw-umkreis" name="umkreis">
+        <option value="">egal</option>
+        <option value="10">bis 10 km</option>
+        <option value="20">bis 20 km</option>
+        <option value="30">bis 30 km</option>
+        <option value="50">bis 50 km</option>
+        <option value="100">bis 100 km</option>
+      </select>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-erfahrung">Berufserfahrung</label>
+      <select id="bw-erfahrung" name="erfahrung">
+        <option value="">keine Angabe</option>
+        <option value="0">noch keine / unter 1 Jahr</option>
+        <option value="1">1 bis 2 Jahre</option>
+        <option value="3">3 bis 5 Jahre</option>
+        <option value="6">6 bis 10 Jahre</option>
+        <option value="11">mehr als 10 Jahre</option>
+      </select>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-verfuegbar">Verfügbar ab</label>
+      <select id="bw-verfuegbar" name="verfuegbar">
+        <option value="">keine Angabe</option>
+        <option value="sofort">sofort</option>
+        <option value="2-wochen">in 2 Wochen</option>
+        <option value="1-monat">in 1 Monat</option>
+        <option value="3-monate">in 3 Monaten</option>
+        <option value="datum">zu einem bestimmten Datum</option>
+      </select>
+    </div>
+    <div class="bw-feld" id="bw-datum-feld" hidden>
+      <label for="bw-datum">Datum</label>
+      <input id="bw-datum" name="verfuegbar_datum" type="date">
+    </div>
+    <div class="bw-feld">
+      <label for="bw-gehalt">Gehaltswunsch brutto pro Jahr <span class="bw-opt">(optional)</span></label>
+      <input id="bw-gehalt" name="gehalt" type="text" inputmode="numeric" maxlength="20" placeholder="z. B. 42000" aria-describedby="bw-gehalt-hilfe">
+      <p class="bw-hilfe" id="bw-gehalt-hilfe">In Euro, nur Zahl.</p>
+      <p class="bw-msg" id="bw-gehalt-msg" hidden></p>
+    </div>
+    <div class="bw-feld bw-feld--voll">
+      <label for="bw-sonstiges">Sonstiges <span class="bw-opt">(optional)</span></label>
+      <textarea id="bw-sonstiges" name="sonstiges" rows="4" maxlength="1500" placeholder="Zum Beispiel Kenntnisse, Arbeitszeit, Führerschein, Sprachen oder Fragen an uns."></textarea>
+    </div>
+    <div class="bw-feld bw-feld--voll">
+      <label for="bw-cv">Lebenslauf <span class="bw-opt">(optional)</span></label>
+      <input id="bw-cv" name="lebenslauf" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" aria-describedby="bw-cv-hilfe">
+      <p class="bw-hilfe" id="bw-cv-hilfe">PDF oder Word (DOC, DOCX), höchstens 5 MB.</p>
+      <p class="bw-msg" id="bw-cv-msg" hidden></p>
+    </div>
+  </div>
+
+  <div class="bw-hp" aria-hidden="true">
+    <label for="bw-website">Website</label>
+    <input id="bw-website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+  <input type="hidden" name="ts" id="bw-ts" value="">
+  <input type="hidden" name="einwilligung_version" value="kandidaten-einwilligung-entwurf-2026-12-16">
+
+  <div class="bw-einw">
+    <label class="bw-check" for="bw-einwilligung">
+      <input id="bw-einwilligung" name="einwilligung" type="checkbox" value="ja" required>
+      <span>Ich habe die Hinweise gelesen und willige ein, dass PROJEKT EX meine Angaben und meinen Lebenslauf im Kandidatenpool speichert, mit offenen Stellen von Arbeitgebern abgleicht und mich zu passenden Stellen kontaktiert. An einen Arbeitgeber werden meine Daten erst weitergegeben, wenn ich für genau diesen Arbeitgeber zugestimmt habe. Die Einwilligung kann ich jederzeit widerrufen. <span class="bw-pflicht" aria-hidden="true">*</span></span>
+    </label>
+    <p class="bw-msg" id="bw-einwilligung-msg" hidden></p>
+  </div>
+
+  <details class="bw-ds" id="datenschutz-bewerbung">
+    <summary>Datenschutzhinweise zur Bewerbung <span class="ph">[rechtlich gegenlesen]</span></summary>
+    <div class="bw-ds-text">
+      <p><strong>Verantwortlich:</strong> Engelstränen UG (haftungsbeschränkt) i. G., Marke PROJEKT EX, Gothaerstr. 31, 40880 Ratingen. Kontakt: <a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a>.</p>
+      <p><strong>Welche Daten:</strong> Name, Kontakt (E-Mail oder Telefon), Wunschbereich, Ort und Umkreis, Berufserfahrung, Verfügbarkeit, Gehaltswunsch, Ihre Angaben unter „Sonstiges“ und, falls hochgeladen, Ihr Lebenslauf. Bitte geben Sie keine besonderen Daten an, etwa zu Gesundheit oder Religion, wenn das nicht nötig ist.</p>
+      <p><strong>Zweck:</strong> Aufnahme in den Kandidatenpool, Abgleich mit offenen Stellen von Arbeitgebern und Kontakt mit Ihnen zu passenden Stellen. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die Einwilligung wird mit Datum, Uhrzeit, Weg (Formular) und Textversion protokolliert.</p>
+      <p><strong>Weitergabe:</strong> An Arbeitgeber geben wir Ihre Daten erst weiter, wenn wir Sie vorher gefragt und Ihnen den Namen des Arbeitgebers genannt haben und Sie zugestimmt haben.</p>
+      <p><strong>Speicherdauer:</strong> höchstens 12 Monate ab Ihrer Einwilligung oder ab dem letzten Kontakt. Danach fragen wir, ob Sie im Pool bleiben möchten. Ohne Antwort löschen wir Ihre Daten. Bei Widerruf löschen wir sie früher.</p>
+      <p><strong>Missbrauchsschutz:</strong> Zur Begrenzung der Einsendungen speichern wir kurzzeitig einen nicht umkehrbaren Prüfwert Ihrer IP-Adresse.</p>
+      <p><strong>Ihre Rechte:</strong> Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerruf. Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Mehr in der <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+      <p class="bw-kosten">Für Sie ist die Vermittlung kostenlos. Von Arbeitsuchenden verlangen oder nehmen wir keine Vergütung an.</p>
+    </div>
+  </details>
+
+  <div class="bw-senden">
+    <button class="bw-btn" type="submit">Bewerbung senden</button>
+    <p class="bw-pflicht-hinweis"><span aria-hidden="true">*</span> Pflichtfeld</p>
+  </div>
+  <p class="bw-demo-hinweis">Vorschau (Demo-Modus): Das Formular sendet nichts und speichert nichts. Nach dem Absenden sehen Sie nur die Danke-Ansicht.</p>
+</form>
+
+<section class="bw-danke" id="bw-danke" tabindex="-1" hidden aria-labelledby="bw-danke-h">
+  <div class="bw-danke-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 24.5l6.5 6.5L34 17.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <h2 id="bw-danke-h">Danke, <span data-bw-name>Ihre Angaben</span>.</h2>
+  <p>Wir sehen uns Ihre Angaben an und melden uns bei Ihnen, wenn eine passende Stelle dabei ist. Bevor wir etwas an einen Arbeitgeber weitergeben, fragen wir Sie und nennen Ihnen den Namen des Arbeitgebers.</p>
+  <p class="bw-demo-hinweis">Vorschau (Demo-Modus): Es wurde nichts gesendet und nichts gespeichert.</p>
+  <button class="bw-btn bw-btn--leise" type="button" id="bw-nochmal">Formular noch einmal ansehen</button>
+</section>

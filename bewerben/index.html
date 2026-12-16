@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bewerben: neue Stelle direkt beim Arbeitgeber | PROJEKT EX</title>
+<meta name="description" content="Bei PROJEKT EX in den Kandidatenpool eintragen: kostenlos für Bewerber, keine Zeitarbeit, direkte Festanstellung beim Arbeitgeber. Steuerkanzleien, Handwerk/Bau, Pflege, Logistik, Lager/Büro/Verkauf, Helfer.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PROJEKT EX">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://projektex.de/bewerben/">
+<meta property="og:title" content="Bewerben: neue Stelle direkt beim Arbeitgeber | PROJEKT EX">
+<meta property="og:description" content="Bei PROJEKT EX in den Kandidatenpool eintragen: kostenlos für Bewerber, keine Zeitarbeit, direkte Festanstellung beim Arbeitgeber. Steuerkanzleien, Handwerk/Bau, Pflege, Logistik, Lager/Büro/Verkauf, Helfer.">
+<link rel="canonical" href="https://projektex.de/bewerben/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2714%27 fill=%27none%27 stroke=%27%230071E3%27 stroke-width=%273%27/%3E%3C/svg%3E"><style>
+:root {
+    --bg: #FFFFFF; --bg-2: #F5F5F7; --ink: #1D1D1F; --ink-2: #6E6E73; --line: #D2D2D7;
+    --blue: #0071E3; --blue-ink: #0066CC; --amber: #A34A00; --amber-bg: #FFF4E5;
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Segoe UI", Inter, Arial, sans-serif;
+    --gutter: clamp(20px, 6vw, 88px);
+  }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { font-family: var(--font); color: var(--ink); font-size: 17px; line-height: 1.55; letter-spacing: -.01em; -webkit-font-smoothing: antialiased; }
+a { color: var(--blue-ink); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 12px; z-index: 60; border-radius: 8px; }
+.skip:focus { left: 8px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+header.top { position: sticky; top: 0; z-index: 30; height: 60px; display: flex; align-items: center; justify-content: space-between; padding: 0 var(--gutter);
+    background: rgba(255,255,255,.82); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(210,210,215,.6); }
+.brand { font-size: 17px; font-weight: 500; color: var(--ink); display: flex; align-items: center; gap: 10px; }
+.brand:hover { text-decoration: none; }
+.brand b { color: var(--blue); font-weight: 650; }
+.brand i { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--blue); position: relative; }
+.brand i::after { content: '···'; position: absolute; inset: 0; display: grid; place-items: center; color: var(--blue); font-style: normal; font-size: 10px; }
+footer { background: var(--bg-2); padding: 34px var(--gutter) 60px; display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 13px; color: var(--ink-2); }
+footer span:first-child { margin-right: auto; }
+footer a { color: var(--ink-2); }
+/* Bewerberseite /bewerben: gemeinsame Bausteine aller Versionen */
+:root { --ease-out: cubic-bezier(.23, 1, .32, 1); --bw-fehler: #B3261E; }
+.bw main { display: block; }
+.bw h1, .bw h2, .bw h3 { text-wrap: balance; letter-spacing: -.035em; }
+.bw p, .bw li { text-wrap: pretty; }
+.bw [hidden] { display: none !important; }
+.bw-in { width: 100%; max-width: 1180px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
+.ph { display: inline-block; font-size: .78em; font-weight: 600; letter-spacing: 0; color: #7A3E00; background: #FFF1DC; border-radius: 6px; padding: 1px 7px; vertical-align: middle; }
+::selection { background: #CFE3FA; color: #0B2545; }
+input, select, textarea { caret-color: var(--blue); }
+
+/* Sprachumschalter: Platzhalter, weitere Sprachen sind noch nicht übersetzt */
+.bw-lang { position: relative; }
+.bw-lang summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--ink); }
+.bw-lang summary::-webkit-details-marker { display: none; }
+.bw-lang:not([open]) ul { display: none; }
+.bw-lang ul { position: absolute; right: 0; top: calc(100% + 8px); min-width: 210px; background: #fff; border: 1px solid #E5E5EA; border-radius: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.10); padding: 8px; list-style: none; z-index: 40; font-size: 14px; }
+.bw-lang li { padding: 7px 10px; border-radius: 8px; color: var(--ink); display: flex; justify-content: space-between; gap: 12px; }
+.bw-lang li[aria-current] { font-weight: 600; }
+.bw-lang li span { color: #6E6E73; font-size: 12.5px; }
+.bw-lang .bw-lang-note { color: #515154; font-size: 12.5px; border-top: 1px solid #E5E5EA; margin-top: 4px; padding-top: 9px; display: block; }
+
+/* Knöpfe */
+.bw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 54px; padding: 0 28px; border-radius: 999px; border: 1px solid transparent; font: inherit; font-size: 17px; font-weight: 600; letter-spacing: -.01em; cursor: pointer; background: var(--blue); color: #fff; text-decoration: none;
+  transition: transform .16s var(--ease-out), background-color .2s ease, border-color .2s ease; }
+.bw-btn:hover { text-decoration: none; }
+.bw-btn:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .bw-btn:hover { background: #0066CC; } }
+.bw-btn--leise { background: transparent; color: var(--blue-ink); border-color: var(--line); }
+@media (hover: hover) and (pointer: fine) { .bw-btn--leise:hover { background: var(--bg-2); } }
+.bw-btn--hell { background: #fff; color: #0B2545; }
+@media (hover: hover) and (pointer: fine) { .bw-btn--hell:hover { background: #EEF3F9; } }
+
+/* Formular */
+.bw-form { display: block; }
+.bw-grid { display: grid; grid-template-columns: 1fr; gap: 18px 16px; }
+@media (min-width: 640px) { .bw-grid { grid-template-columns: 1fr 1fr; } .bw-feld--voll { grid-column: 1 / -1; } }
+.bw-feld { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.bw-feld label { font-size: 15px; font-weight: 600; }
+.bw-pflicht { color: var(--bw-fehler); }
+.bw-opt { font-weight: 400; color: #5B5B60; }
+.bw-feld input[type=text], .bw-feld input[type=date], .bw-feld select, .bw-feld textarea { font: inherit; font-size: 17px; color: inherit; width: 100%; min-height: 52px; padding: 12px 16px; border-radius: 14px; border: 1px solid #C7C7CC; background: #fff;
+  transition: border-color .18s ease, box-shadow .18s ease; appearance: none; -webkit-appearance: none; }
+.bw-feld select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23515154' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px 8px; padding-right: 42px; }
+.bw-feld textarea { resize: vertical; min-height: 112px; line-height: 1.5; }
+.bw-feld input::placeholder, .bw-feld textarea::placeholder { color: #6E6E73; opacity: 1; }
+.bw-feld input:focus, .bw-feld select:focus, .bw-feld textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0,113,227,.22); }
+.bw-feld [aria-invalid="true"] { border-color: var(--bw-fehler); }
+.bw-feld input[type=file] { font: inherit; font-size: 15px; padding: 12px 14px; border: 1px dashed #A1A1A6; border-radius: 14px; background: #FAFAFC; width: 100%; }
+.bw-feld input[type=file]::file-selector-button { font: inherit; font-size: 15px; font-weight: 600; color: var(--blue-ink); background: #EEF5FF; border: 0; border-radius: 999px; padding: 8px 14px; margin-right: 12px; cursor: pointer; }
+.bw-hilfe { font-size: 13.5px; color: #5B5B60; }
+.bw-msg { font-size: 14px; color: var(--bw-fehler); font-weight: 500; }
+.bw-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.bw-fehler { margin-bottom: 18px; padding: 14px 16px; border-radius: 14px; background: #FDECEA; color: #8C1D18; font-size: 15px; }
+.bw-fehler:focus { outline: 2px solid var(--bw-fehler); outline-offset: 2px; }
+
+.bw-einw { margin-top: 24px; }
+.bw-check { display: grid; grid-template-columns: 26px 1fr; gap: 12px; align-items: start; cursor: pointer; font-size: 15px; line-height: 1.5; }
+.bw-check input { width: 24px; height: 24px; margin: 1px 0 0; accent-color: var(--blue); cursor: pointer; }
+.bw-einw .bw-msg { margin: 8px 0 0 38px; }
+
+.bw-ds { margin-top: 18px; border-top: 1px solid #E5E5EA; border-bottom: 1px solid #E5E5EA; }
+.bw-ds summary { cursor: pointer; padding: 14px 0; font-size: 15px; font-weight: 600; list-style: none; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.bw-ds summary::-webkit-details-marker { display: none; }
+.bw-ds summary::before { content: ""; width: 8px; height: 8px; border-right: 1.8px solid currentColor; border-bottom: 1.8px solid currentColor; transform: rotate(-45deg); transition: transform .2s var(--ease-out); margin: 0 4px 0 2px; }
+.bw-ds[open] summary::before { transform: rotate(45deg); }
+.bw-ds-text { padding: 0 0 18px; font-size: 14.5px; line-height: 1.55; color: #3A3A3C; display: grid; gap: 10px; max-width: 70ch; }
+.bw-ds-text a { text-decoration: underline; text-underline-offset: 2px; }
+
+.bw-senden { margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.bw-pflicht-hinweis { font-size: 13.5px; color: #5B5B60; }
+.bw-demo-hinweis { margin-top: 16px; font-size: 13.5px; color: #5B5B60; }
+
+/* Danke-Ansicht */
+.bw-danke { text-align: left; padding: 8px 0; }
+.bw-danke-icon { color: #1B7F3B; margin-bottom: 16px; }
+.bw-danke h2 { font-size: clamp(26px, 3vw, 36px); line-height: 1.1; font-weight: 650; }
+.bw-danke p { margin-top: 14px; max-width: 52ch; }
+.bw-danke .bw-btn { margin-top: 22px; }
+@media (prefers-reduced-motion: no-preference) {
+  .bw-danke:not([hidden]) { animation: bw-rein .32s var(--ease-out) both; }
+  @keyframes bw-rein { from { opacity: 0; transform: translateY(8px); filter: blur(2px); } to { opacity: 1; transform: none; filter: none; } }
+}
+
+/* Schritte (V3) */
+.bw-schritte { list-style: none; display: flex; gap: 8px; margin: 0 0 22px; padding: 0; }
+.bw-schritte li { flex: 1; font-size: 13.5px; color: #5B5B60; padding-top: 10px; border-top: 3px solid #E5E5EA; transition: border-color .2s ease, color .2s ease; }
+.bw-schritte li[aria-current="step"] { color: var(--ink); font-weight: 600; border-top-color: var(--blue); }
+.bw-schritte li.bw-fertig { border-top-color: #8BB8EE; }
+.bw-nav { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+.bw-nav .bw-btn { flex: 1 1 160px; }
+
+.bw fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+/* Kopfzeile: statt "Angebot anfragen" der Sprung zum Formular */
+header.top .btn.small.bw-kopf-cta { background: var(--blue); }
+/* Kopf-Knopf ohne Glas-Effekt: deckendes Blau, damit die weiße Schrift sicher Kontrast hat */
+header.top .btn.small.bw-kopf-cta { background: #0062C4 !important; box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; color: #fff !important; }
+header.top .btn.small.bw-kopf-cta::before, header.top .btn.small.bw-kopf-cta::after { display: none !important; }
+
+/* V1 (empfohlen): hell wie projektex.de, Einstieg links, Formular rechts direkt sichtbar */
+.v1-hero { padding: clamp(36px, 7vh, 84px) 0 clamp(40px, 7vh, 80px); }
+.v1-hero .bw-in { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
+@media (min-width: 980px) { .v1-hero .bw-in { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(40px, 5vw, 80px); } .v1-text { position: sticky; top: 92px; } }
+.v1 h1 { font-size: clamp(38px, 5.4vw, 68px); line-height: 1.02; font-weight: 650; letter-spacing: -.04em; }
+.v1-lead { margin-top: 20px; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; color: #3A3A3C; max-width: 30em; }
+.v1-fakten { list-style: none; margin-top: 30px; display: grid; gap: 0; border-top: 1px solid #E5E5EA; }
+.v1-fakten li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid #E5E5EA; }
+.v1-fakten svg { color: var(--blue); margin-top: 3px; }
+.v1-fakten b { display: block; font-size: 17px; font-weight: 650; }
+.v1-fakten span { display: block; color: #515154; font-size: 15.5px; margin-top: 2px; }
+.v1-region { margin-top: 22px; font-size: 15.5px; color: #515154; max-width: 34em; }
+.v1-karte { background: #fff; border-radius: 28px; padding: clamp(22px, 3vw, 40px); box-shadow: 0 0 0 1px #E5E5EA, 0 18px 48px -28px rgba(0,0,0,.25); scroll-margin-top: 76px; }
+.v1-karte h2 { font-size: clamp(24px, 2.4vw, 32px); font-weight: 650; line-height: 1.1; }
+.v1-karte .v1-karte-sub { color: #515154; margin: 8px 0 24px; font-size: 16px; }
+.v1-hero { background: linear-gradient(180deg, #F5F5F7 0%, #FFFFFF 100%); }
+.v1-bereiche { padding: clamp(52px, 8vh, 100px) 0; }
+.v1-bereiche h2, .v1-ablauf h2 { font-size: clamp(28px, 3.4vw, 44px); font-weight: 650; line-height: 1.08; }
+.v1-sub { color: #515154; margin-top: 12px; max-width: 40em; font-size: clamp(16px, 1.3vw, 19px); }
+.v1-bliste { list-style: none; margin-top: 32px; display: grid; grid-template-columns: 1fr; border-top: 1px solid #D2D2D7; }
+@media (min-width: 720px) { .v1-bliste { grid-template-columns: 1fr 1fr; column-gap: 48px; } }
+.v1-bliste button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; background: none; border: 0; border-bottom: 1px solid #D2D2D7; padding: 20px 4px; font: inherit; color: inherit; cursor: pointer; transition: color .18s ease; }
+.v1-bliste b { display: block; font-size: clamp(19px, 1.8vw, 24px); font-weight: 600; letter-spacing: -.02em; }
+.v1-bliste small { display: block; color: #515154; font-size: 15px; margin-top: 3px; }
+.v1-bliste svg { flex: none; color: var(--blue); transition: transform .2s var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .v1-bliste button:hover { color: var(--blue-ink); } .v1-bliste button:hover svg { transform: translateX(4px); } }
+.v1-ablauf { background: var(--bg-2); padding: clamp(52px, 8vh, 100px) 0; }
+.v1-schritte { list-style: none; margin-top: 32px; display: grid; gap: 24px; counter-reset: s; }
+@media (min-width: 820px) { .v1-schritte { grid-template-columns: repeat(3, 1fr); gap: 40px; } }
+.v1-schritte li { counter-increment: s; padding-top: 18px; border-top: 2px solid var(--ink); }
+.v1-schritte li::before { content: counter(s); display: block; font-size: 15px; font-weight: 650; color: var(--blue); margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+.v1-schritte b { display: block; font-size: 20px; font-weight: 650; letter-spacing: -.02em; }
+.v1-schritte p { color: #515154; margin-top: 6px; font-size: 16px; }
+
+.v1-mobil-cta { margin-top: 26px; }
+@media (min-width: 980px) { .v1-mobil-cta { display: none; } }
+
+/* Kopfzeile mit Menü wie auf den Unterseiten (Funktionscheck 30.11.: Burger-Menü fehlte) */
+header.top nav.links { display: flex; gap: clamp(22px, 2.4vw, 36px); font-size: 13.5px; letter-spacing: -.005em; align-items: center; }
+header.top nav.links a { color: var(--ink); opacity: .72; transition: opacity .2s ease; }
+header.top nav.links a:hover { opacity: 1; text-decoration: none; }
+header.top .right { display: flex; align-items: center; gap: 12px; }
+header.top .btn.small { display: inline-flex; align-items: center; height: 36px; padding: 0 17px; border-radius: 999px; font-size: 14px; font-weight: 500; color: #fff; background: var(--blue); }
+header.top .btn.small:hover { text-decoration: none; }
+@media (max-width: 860px) { header.top nav.links { display: none; } header.top .btn.small { height: 34px; padding: 0 14px; font-size: 13px; } }
+@media (max-width: 430px) { header.top .brand i { display: none; } header.top .menu-mobile { font-size: 0; gap: 0; } }
+
+</style>
+<link rel="stylesheet" href="/assets/nav.css">
+<link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
+<link rel="stylesheet" href="/assets/consent-theme.css">
+<link rel="stylesheet" href="/assets/ep-fx.css?v=20261130">
+<link rel="stylesheet" href="/assets/liquid-glass.css">
+</head>
+<body class="bw v1">
+<a class="skip" href="#main">Direkt zum Inhalt</a>
+<header class="top">
+  <a class="brand" href="/">PROJEKT <b>EX</b><i aria-hidden="true"></i></a>
+  <nav class="links" aria-label="Hauptnavigation"><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mega">Leistungen <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a href="/#finder">Potenzialfinder</a><a href="/prozess">Prozess</a><a href="/branchen">Branchen</a><a href="/faq">FAQ</a><a href="/preise">Preise</a></nav>
+  <div class="right"><details class="bw-lang"><summary lang="de" aria-label="Sprache: Deutsch. Weitere Sprachen folgen.">DE <svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><ul><li aria-current="true">Deutsch</li><li lang="en">English <span>folgt</span></li><li lang="pl">Polski <span>folgt</span></li><li lang="ro">Română <span>folgt</span></li><li class="bw-lang-note">Weitere Sprachen sind geplant.</li></ul></details><button class="menu-mobile" type="button" aria-expanded="false" aria-controls="mega" aria-label="Menü öffnen"><i aria-hidden="true"></i>Menü</button><a class="btn small bw-kopf-cta" href="#bewerbung">Eintragen</a></div>
+</header>
+<div class="scrollbar" aria-hidden="true"><span id="scrollbar"></span></div>
+<div class="mega" id="mega" data-lenis-prevent role="region" aria-label="Unsere Leistungen">
+    <div class="mega-head"><p>Alle 15 Leistungen<span class="menu-scroll-hint"> · Wischen / scrollen für weitere Punkte</span></p><a href="/#websites">Als Geschichte erleben ›</a></div>
+    <div class="mega-grid">
+      <a class="tile" href="/leistungen/websites"><span class="thumb" aria-hidden="true"><img src="/lab/digital-design-320.webp" alt="Symbolbild Websites" loading="lazy" decoding="async" width="320" height="213"></span><span><small>01 · Design</small><b>Websites</b><span>Design, Entwicklung, Hosting &amp; Betreuung</span></span></a>
+      <a class="tile" href="/leistungen/seo"><span class="thumb" aria-hidden="true"><img src="/lab/seo-320.webp" alt="Symbolbild SEO &amp; Sichtbarkeit" loading="lazy" decoding="async" width="320" height="213"></span><span><small>02 · Find</small><b>SEO &amp; Sichtbarkeit</b><span>Audit, On-page, Content</span></span></a>
+      <a class="tile" href="/leistungen/systeme"><span class="thumb" aria-hidden="true"><img src="/lab/dashboards-320.webp" alt="Symbolbild Systeme &amp; Dashboards" loading="lazy" decoding="async" width="320" height="213"></span><span><small>03 · Manage</small><b>Systeme &amp; Dashboards</b><span>Warenwirtschaft, Personal, Dashboards</span></span></a>
+      <a class="tile" href="/leistungen/automatisierung-chatbots"><span class="thumb" aria-hidden="true"><img src="/lab/workflow-320.webp" alt="Symbolbild Automatisierung &amp; KI-Agenten" loading="lazy" decoding="async" width="320" height="213"></span><span><small>04 · Connect</small><b>Automatisierung &amp; KI-Agenten</b><span>Agenten, Integrationen, Abläufe</span></span></a>
+      <a class="tile" href="/leistungen/apps"><span class="thumb" aria-hidden="true"><img src="/lab/app-design-320.webp" alt="Symbolbild App Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>05 · Develop</small><b>App Design</b><span>UX, UI, Prototyp, Entwicklung</span></span></a>
+      <a class="tile" href="/leistungen/bewertungs-loeschservice"><span class="thumb" aria-hidden="true"><img src="/vorschau/projektex-loeschservice/assets/bewertungen-640.webp" alt="Symbolbild Bewertungs-Löschservice" loading="lazy" decoding="async" width="640" height="427"></span><span><small>06 · Protect</small><b>Bewertungs-Löschservice</b><span>Prüfen, melden, Fallstatus</span></span></a>
+      <a class="tile" href="/leistungen/werbeclips"><span class="thumb" aria-hidden="true"><img src="/lab/campaign-320.webp" alt="Symbolbild Werbeclips" loading="lazy" decoding="async" width="320" height="213"></span><span><small>07 · Create</small><b>Werbeclips</b><span>Werbefilme, Motion Design, Social Ads</span></span></a>
+      <a class="tile" href="/leistungen/ads-management"><span class="thumb" aria-hidden="true"><img src="/lab/ads-320.webp" alt="Symbolbild Ads-Management" loading="lazy" decoding="async" width="320" height="213"></span><span><small>08 · Run</small><b>Ads-Management</b><span>Meta, TikTok, Google, laufend betreut</span></span></a>
+      <a class="tile" href="/leistungen/newsletter-marketing"><span class="thumb"></span><span><small>09</small><b>Newsletter-Marketing</b><span>Aufbau, Texte, Versand</span></span></a>
+      <a class="tile" href="/leistungen/leadgenerierung"><span class="thumb" aria-hidden="true"><img src="/lab/plan-board-320.webp" alt="Symbolbild Leadgenerierung" loading="lazy" decoding="async" width="320" height="213"></span><span><small>Leads</small><b>Leadgenerierung</b><span>Firmenlisten, Bewertungs-Signale</span></span></a>
+      <a class="tile" href="/leistungen/logo-design"><span class="thumb" aria-hidden="true"><img src="/lab/logo-design-320.webp" alt="Symbolbild Logo Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>10 · Brand</small><b>Logo Design</b><span>Logo, Farben, Schrift, Brand Guide</span></span></a>
+      <a class="tile" href="/leistungen/print-design"><span class="thumb" aria-hidden="true"><img src="/lab/print-320.webp" alt="Symbolbild Print Design" loading="lazy" decoding="async" width="320" height="213"></span><span><small>11 · Craft</small><b>Print Design</b><span>Textil, Objekte, Packaging</span></span></a>
+      <a class="tile" href="/leistungen/merch"><span class="thumb" aria-hidden="true"><img src="/lab/merch-320.webp" alt="Symbolbild Merch-Produktion" loading="lazy" decoding="async" width="320" height="213"></span><span><small>12 · Produce</small><b>Merch-Produktion</b><span>Jersey, Denim, Strick, Kollektionen</span></span></a>
+      <a class="tile" href="/leistungen/visualisierung"><span class="thumb" aria-hidden="true"><img src="/lab/spaces-320.webp" alt="Symbolbild Räume &amp; Visualisierung" loading="lazy" decoding="async" width="320" height="213"></span><span><small>13 · Envision</small><b>Räume &amp; Visualisierung</b><span>Garten, Interior, Architektur</span></span></a>
+      <a class="tile" href="/leistungen/individuelle-auftraege"><span class="thumb" aria-hidden="true"><img src="/lab/produkt-320.webp" alt="Symbolbild Individuelle Aufträge" loading="lazy" decoding="async" width="320" height="213"></span><span><small>Mehr</small><b>Individuelle Aufträge</b><span>Wenn deine Idee in kein Raster passt</span></span></a>
+    </div>
+    <nav class="mega-extra" aria-label="Weitere Seiten"><a href="/#finder">Potenzialfinder</a><a href="/prozess">Prozess</a><a href="/branchen">Branchen</a><a href="/faq">FAQ</a><a href="/#kontakt">Projekt starten</a><a href="/preise">Preise</a></nav>
+  </div>
+
+<main id="main">
+<section class="v1-hero" aria-labelledby="v1-h1">
+  <div class="bw-in">
+    <div class="v1-text">
+      <h1 id="v1-h1">Neue Stelle gesucht? Wir vermitteln Sie direkt.</h1>
+      <p class="v1-lead">PROJEKT EX bringt Arbeitsuchende und Arbeitgeber zusammen. Sie tragen sich mit wenigen Angaben ein, wir melden uns, wenn eine Stelle passt.</p>
+      <a class="bw-btn v1-mobil-cta" href="#bewerbung">Jetzt eintragen</a>
+      <ul class="v1-fakten">
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Kostenlos für Bewerber</b><span>Sie zahlen nichts. Die Vermittlung bezahlt der Arbeitgeber.</span></div></li>
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Keine Zeitarbeit</b><span>Sie arbeiten nicht bei uns, sondern beim Arbeitgeber selbst.</span></div></li>
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Direkte Festanstellung</b><span>Ihr Arbeitsvertrag entsteht direkt mit dem Arbeitgeber.</span></div></li>
+      </ul>
+      <p class="v1-region">Für Stellen in Deutschland, Österreich und der Schweiz. Fachkräfte aus der EU können sich für Stellen in Deutschland eintragen.</p>
+    </div>
+    <div class="v1-karte" id="bewerbung">
+      <div data-bw-formkopf><h2>In den Kandidatenpool eintragen</h2><p class="v1-karte-sub">Dauert nur ein paar Minuten. Ein Lebenslauf ist freiwillig.</p></div>
+      <form class="bw-form" id="bw-form" action="/bewerbung.php" method="post" enctype="multipart/form-data" novalidate>
+  <div class="bw-fehler" id="bw-fehler" role="alert" tabindex="-1" hidden></div>
+  <div class="bw-grid">
+    <div class="bw-feld">
+      <label for="bw-name">Name <span class="bw-pflicht" aria-hidden="true">*</span></label>
+      <input id="bw-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+      <p class="bw-msg" id="bw-name-msg" hidden></p>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-kontakt">E-Mail oder Telefon <span class="bw-pflicht" aria-hidden="true">*</span></label>
+      <input id="bw-kontakt" name="kontakt" type="text" autocomplete="email" maxlength="200" required aria-describedby="bw-kontakt-hilfe">
+      <p class="bw-hilfe" id="bw-kontakt-hilfe">Damit wir Sie zu passenden Stellen erreichen.</p>
+      <p class="bw-msg" id="bw-kontakt-msg" hidden></p>
+    </div>
+    <div class="bw-feld bw-feld--voll">
+      <label for="bw-bereich">Wunschbereich <span class="bw-pflicht" aria-hidden="true">*</span></label>
+      <select id="bw-bereich" name="bereich" required>
+        <option value="">Bitte wählen</option>
+        <option value="steuer">Steuerkanzleien</option>
+        <option value="handwerk">Handwerk/Bau</option>
+        <option value="pflege">Pflege</option>
+        <option value="logistik">Logistik</option>
+        <option value="lager-buero-verkauf">Lager/Büro/Verkauf</option>
+        <option value="helfer">Helfer/allgemein</option>
+      </select>
+      <p class="bw-msg" id="bw-bereich-msg" hidden></p>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-ort">Wohnort oder gewünschter Arbeitsort <span class="bw-pflicht" aria-hidden="true">*</span></label>
+      <input id="bw-ort" name="ort" type="text" autocomplete="address-level2" maxlength="80" required>
+      <p class="bw-msg" id="bw-ort-msg" hidden></p>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-umkreis">Umkreis</label>
+      <select id="bw-umkreis" name="umkreis">
+        <option value="">egal</option>
+        <option value="10">bis 10 km</option>
+        <option value="20">bis 20 km</option>
+        <option value="30">bis 30 km</option>
+        <option value="50">bis 50 km</option>
+        <option value="100">bis 100 km</option>
+      </select>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-erfahrung">Berufserfahrung</label>
+      <select id="bw-erfahrung" name="erfahrung">
+        <option value="">keine Angabe</option>
+        <option value="0">noch keine / unter 1 Jahr</option>
+        <option value="1">1 bis 2 Jahre</option>
+        <option value="3">3 bis 5 Jahre</option>
+        <option value="6">6 bis 10 Jahre</option>
+        <option value="11">mehr als 10 Jahre</option>
+      </select>
+    </div>
+    <div class="bw-feld">
+      <label for="bw-verfuegbar">Verfügbar ab</label>
+      <select id="bw-verfuegbar" name="verfuegbar">
+        <option value="">keine Angabe</option>
+        <option value="sofort">sofort</option>
+        <option value="2-wochen">in 2 Wochen</option>
+        <option value="1-monat">in 1 Monat</option>
+        <option value="3-monate">in 3 Monaten</option>
+        <option value="datum">zu einem bestimmten Datum</option>
+      </select>
+    </div>
+    <div class="bw-feld" id="bw-datum-feld" hidden>
+      <label for="bw-datum">Datum</label>
+      <input id="bw-datum" name="verfuegbar_datum" type="date">
+    </div>
+    <div class="bw-feld">
+      <label for="bw-gehalt">Gehaltswunsch brutto pro Jahr <span class="bw-opt">(optional)</span></label>
+      <input id="bw-gehalt" name="gehalt" type="text" inputmode="numeric" maxlength="20" placeholder="z. B. 42000" aria-describedby="bw-gehalt-hilfe">
+      <p class="bw-hilfe" id="bw-gehalt-hilfe">In Euro, nur Zahl.</p>
+      <p class="bw-msg" id="bw-gehalt-msg" hidden></p>
+    </div>
+    <div class="bw-feld bw-feld--voll">
+      <label for="bw-sonstiges">Sonstiges <span class="bw-opt">(optional)</span></label>
+      <textarea id="bw-sonstiges" name="sonstiges" rows="4" maxlength="1500" placeholder="Zum Beispiel Kenntnisse, Arbeitszeit, Führerschein, Sprachen oder Fragen an uns."></textarea>
+    </div>
+    <div class="bw-feld bw-feld--voll">
+      <label for="bw-cv">Lebenslauf <span class="bw-opt">(optional)</span></label>
+      <input id="bw-cv" name="lebenslauf" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" aria-describedby="bw-cv-hilfe">
+      <p class="bw-hilfe" id="bw-cv-hilfe">PDF oder Word (DOC, DOCX), höchstens 5 MB.</p>
+      <p class="bw-msg" id="bw-cv-msg" hidden></p>
+    </div>
+  </div>
+
+  <div class="bw-hp" aria-hidden="true">
+    <label for="bw-website">Website</label>
+    <input id="bw-website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+  <input type="hidden" name="ts" id="bw-ts" value="">
+  <input type="hidden" name="einwilligung_version" value="kandidaten-einwilligung-entwurf-2026-12-16">
+
+  <div class="bw-einw">
+    <label class="bw-check" for="bw-einwilligung">
+      <input id="bw-einwilligung" name="einwilligung" type="checkbox" value="ja" required>
+      <span>Ich habe die Hinweise gelesen und willige ein, dass PROJEKT EX meine Angaben und meinen Lebenslauf im Kandidatenpool speichert, mit offenen Stellen von Arbeitgebern abgleicht und mich zu passenden Stellen kontaktiert. An einen Arbeitgeber werden meine Daten erst weitergegeben, wenn ich für genau diesen Arbeitgeber zugestimmt habe. Die Einwilligung kann ich jederzeit widerrufen. <span class="bw-pflicht" aria-hidden="true">*</span></span>
+    </label>
+    <p class="bw-msg" id="bw-einwilligung-msg" hidden></p>
+  </div>
+
+  <details class="bw-ds" id="datenschutz-bewerbung">
+    <summary>Datenschutzhinweise zur Bewerbung <span class="ph">[rechtlich gegenlesen]</span></summary>
+    <div class="bw-ds-text">
+      <p><strong>Verantwortlich:</strong> Engelstränen UG (haftungsbeschränkt) i. G., Marke PROJEKT EX, Gothaerstr. 31, 40880 Ratingen. Kontakt: <a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a>.</p>
+      <p><strong>Welche Daten:</strong> Name, Kontakt (E-Mail oder Telefon), Wunschbereich, Ort und Umkreis, Berufserfahrung, Verfügbarkeit, Gehaltswunsch, Ihre Angaben unter „Sonstiges“ und, falls hochgeladen, Ihr Lebenslauf. Bitte geben Sie keine besonderen Daten an, etwa zu Gesundheit oder Religion, wenn das nicht nötig ist.</p>
+      <p><strong>Zweck:</strong> Aufnahme in den Kandidatenpool, Abgleich mit offenen Stellen von Arbeitgebern und Kontakt mit Ihnen zu passenden Stellen. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die Einwilligung wird mit Datum, Uhrzeit, Weg (Formular) und Textversion protokolliert.</p>
+      <p><strong>Weitergabe:</strong> An Arbeitgeber geben wir Ihre Daten erst weiter, wenn wir Sie vorher gefragt und Ihnen den Namen des Arbeitgebers genannt haben und Sie zugestimmt haben.</p>
+      <p><strong>Speicherdauer:</strong> höchstens 12 Monate ab Ihrer Einwilligung oder ab dem letzten Kontakt. Danach fragen wir, ob Sie im Pool bleiben möchten. Ohne Antwort löschen wir Ihre Daten. Bei Widerruf löschen wir sie früher.</p>
+      <p><strong>Missbrauchsschutz:</strong> Zur Begrenzung der Einsendungen speichern wir kurzzeitig einen nicht umkehrbaren Prüfwert Ihrer IP-Adresse.</p>
+      <p><strong>Ihre Rechte:</strong> Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerruf. Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Mehr in der <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+      <p class="bw-kosten">Für Sie ist die Vermittlung kostenlos. Von Arbeitsuchenden verlangen oder nehmen wir keine Vergütung an.</p>
+    </div>
+  </details>
+
+  <div class="bw-senden">
+    <button class="bw-btn" type="submit">Bewerbung senden</button>
+    <p class="bw-pflicht-hinweis"><span aria-hidden="true">*</span> Pflichtfeld</p>
+  </div>
+</form>
+
+<section class="bw-danke" id="bw-danke" tabindex="-1" hidden aria-labelledby="bw-danke-h">
+  <div class="bw-danke-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 24.5l6.5 6.5L34 17.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <h2 id="bw-danke-h">Danke, <span data-bw-name>Ihre Angaben</span>.</h2>
+  <p>Wir sehen uns Ihre Angaben an und melden uns bei Ihnen, wenn eine passende Stelle dabei ist. Bevor wir etwas an einen Arbeitgeber weitergeben, fragen wir Sie und nennen Ihnen den Namen des Arbeitgebers.</p>
+  <button class="bw-btn bw-btn--leise" type="button" id="bw-nochmal">Formular noch einmal ansehen</button>
+</section>
+
+    </div>
+  </div>
+</section>
+
+<section class="v1-bereiche" aria-labelledby="v1-b-h">
+  <div class="bw-in">
+    <h2 id="v1-b-h">Bereiche</h2>
+    <p class="v1-sub">Wählen Sie einen Bereich, er wird dann im Formular eingetragen.</p>
+    <ul class="v1-bliste">
+      <li><button type="button" data-bw-bereich="steuer"><span><b>Steuerkanzleien</b><small>Steuerfachangestellte, Buchhaltung, Lohnabrechnung</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+      <li><button type="button" data-bw-bereich="handwerk"><span><b>Handwerk/Bau</b><small>Gesellen, Fachkräfte und Helfer auf dem Bau</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+      <li><button type="button" data-bw-bereich="pflege"><span><b>Pflege</b><small>Pflegefachkräfte und Pflegehelfer</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+      <li><button type="button" data-bw-bereich="logistik"><span><b>Logistik</b><small>Fahrer, Disposition, Spedition</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+      <li><button type="button" data-bw-bereich="lager-buero-verkauf"><span><b>Lager/Büro/Verkauf</b><small>Lager, Verwaltung, Einzelhandel</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+      <li><button type="button" data-bw-bereich="helfer"><span><b>Helfer/allgemein</b><small>Helfertätigkeiten ohne bestimmten Bereich</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="v1-ablauf" aria-labelledby="v1-a-h">
+  <div class="bw-in">
+    <h2 id="v1-a-h">So läuft es ab</h2>
+    <ol class="v1-schritte">
+      <li><b>Eintragen</b><p>Sie füllen das Formular aus und willigen ein, dass wir Ihre Angaben speichern.</p></li>
+      <li><b>Wir melden uns</b><p>Passt eine Stelle zu Ihnen, nehmen wir Kontakt mit Ihnen auf.</p></li>
+      <li><b>Sie entscheiden</b><p>Vor jeder Weitergabe nennen wir Ihnen den Arbeitgeber. Ohne Ihre Zustimmung geht nichts raus.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="epf" id="epf" role="contentinfo">
+  <div class="epf-cta">
+    <p class="epf-kicker">Projekt starten</p>
+    <p class="epf-big"><a href="/kontakt">Erzähl uns von deiner Idee. <span>Wir machen sie sichtbar.</span><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></p>
+    <p class="epf-mail"><a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a></p>
+    <p class="epf-phone"><span class="wa-ki-wrap"><a href="tel:+4915204388945" aria-describedby="tel-ki-2">+49 1520 4388945</a><small class="wa-ki" id="tel-ki-2">Hier antwortet unser KI-Assistent</small></span></p>
+    <p class="epf-hours">Mo–So, 24 Stunden erreichbar</p>
+    <p class="epf-wa"><span class="wa-ki-wrap"><a class="btn small" href="https://wa.me/4915204388945" aria-describedby="wa-ki-2">WhatsApp</a><small class="wa-ki" id="wa-ki-2">Hier antwortet unser KI-Assistent</small></span></p>
+    <p class="epf-social"><a class="btn small" href="https://www.instagram.com/projektex.de_/" target="_blank" rel="me noopener" aria-label="PROJEKT EX auf Instagram, @projektex.de_"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="16" height="16"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.25 6.2a1.05 1.05 0 1 1-1.05 1.05A1.05 1.05 0 0 1 17.25 6.2z"/></svg><span>Instagram</span></a> <a class="btn small" href="https://www.tiktok.com/@projektex" target="_blank" rel="me noopener" aria-label="PROJEKT EX auf TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="16" height="16"><path fill="currentColor" d="M14.4 3c.25 2.55 1.6 4.2 4.1 4.55v2.35c-1.38.03-2.65-.4-3.85-1.2v6.55A6.15 6.15 0 0 1 8.4 21.5 6.15 6.15 0 0 1 2.25 15.35 6.15 6.15 0 0 1 8.4 9.2c.4 0 .8.04 1.18.12v2.52a3.7 3.7 0 0 0-1.18-.18 3.65 3.65 0 0 0-3.65 3.69A3.65 3.65 0 0 0 8.4 19.05a3.65 3.65 0 0 0 3.65-3.7V3h2.35z"/></svg><span>TikTok</span></a></p>
+  </div>
+  <div class="epf-cols">
+    <nav aria-label="Leistungen"><p class="epf-h">Leistungen</p><ul><li><a href="/leistungen/websites">Websites</a></li><li><a href="/leistungen/seo">SEO &amp; Sichtbarkeit</a></li><li><a href="/leistungen/systeme">Systeme &amp; Dashboards</a></li><li><a href="/leistungen/automatisierung-chatbots">Automatisierung &amp; KI-Agenten</a></li><li><a href="/leistungen/ki-telefonassistent">KI-Telefonassistent</a></li><li><a href="/leistungen/apps">App Design</a></li><li><a href="/leistungen/bewertungs-loeschservice">Bewertungs-Löschservice</a></li><li><a href="/leistungen/werbeclips">Werbeclips</a></li><li><a href="/leistungen/ads-management">Ads-Management</a></li><li><a href="/leistungen/newsletter-marketing">Newsletter-Marketing</a></li><li><a href="/leistungen/logo-design">Logo Design</a></li><li><a href="/leistungen/print-design">Print Design</a></li><li><a href="/leistungen/merch">Merch-Produktion</a></li><li><a href="/leistungen/visualisierung">Räume &amp; Visualisierung</a></li><li><a href="/leistungen/individuelle-auftraege">Individuelle Aufträge</a></li></ul></nav>
+    <nav aria-label="Studio"><p class="epf-h">Studio</p><ul><li><a href="/">Start</a></li><li><a href="/prozess">Prozess</a></li><li><a href="/faq">FAQ</a></li><li><a href="/#finder">Potenzialfinder</a></li><li><a href="/branchen">Branchen</a></li><li><a href="/referenzen/">Referenzen</a></li><li><a href="/webdesign-ratingen">Webdesign Ratingen</a></li><li><a href="/webdesign-duesseldorf">Webdesign Düsseldorf</a></li><li><a href="/ki-agentur">KI-Agentur</a></li><li><a href="/website-kosten">Website-Kosten</a></li><li><a href="/kontakt">Kontakt</a></li></ul></nav>
+    <nav aria-label="Rechtliches"><p class="epf-h">Rechtliches</p><ul><li><a href="/impressum">Impressum</a></li><li><a href="/datenschutz">Datenschutz</a></li><li><a href="/rechtliches#cookies">Cookie-Policy</a></li><li><a href="/rechtliches#agb">AGB</a></li><li><a href="/rechtliches#barrierefreiheit">Barrierefreiheit</a></li><li><a href="/rechtliches#ki-hinweis">KI-Hinweis</a></li><li><a id="cookie-einstellungen" href="#cookie-einstellungen" class="cc-settings-link" data-cc="show-preferencesModal">Cookie-Einstellungen</a></li></ul></nav>
+  </div>
+  <div class="epf-mark" aria-hidden="true"><span>PROJEKT</span><b>EX</b></div>
+  <p class="epf-legal"><span>© 2026 PROJEKT EX · Gothaerstr. 31 · 40880 Ratingen</span><span>Agentur aus Ratingen für Unternehmen in Düsseldorf und NRW.</span><span>Vom ersten Gedanken. Zum fertigen Ergebnis.</span></p>
+</footer>
+<script src="/assets/bewerben.js" defer></script>
+<script src="/assets/liquid-glass.js" defer></script>
+<script src="/assets/nav.js" defer></script>
+<script src="/assets/vendor/cookieconsent/cookieconsent.umd.js" defer></script>
+<script src="/assets/consent.js" defer></script>
+<script src="/assets/ep-fx.js" defer></script>
+</body>
+</html>
+

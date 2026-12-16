@@ -1,0 +1,98 @@
+/* Bewerberseite /bewerben: gemeinsame Bausteine aller Versionen */
+:root { --ease-out: cubic-bezier(.23, 1, .32, 1); --bw-fehler: #B3261E; }
+.bw main { display: block; }
+.bw h1, .bw h2, .bw h3 { text-wrap: balance; letter-spacing: -.035em; }
+.bw p, .bw li { text-wrap: pretty; }
+.bw [hidden] { display: none !important; }
+.bw-in { width: 100%; max-width: 1180px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
+.ph { display: inline-block; font-size: .78em; font-weight: 600; letter-spacing: 0; color: #7A3E00; background: #FFF1DC; border-radius: 6px; padding: 1px 7px; vertical-align: middle; }
+::selection { background: #CFE3FA; color: #0B2545; }
+input, select, textarea { caret-color: var(--blue); }
+
+/* Sprachumschalter: Platzhalter, weitere Sprachen sind noch nicht übersetzt */
+.bw-lang { position: relative; }
+.bw-lang summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--ink); }
+.bw-lang summary::-webkit-details-marker { display: none; }
+.bw-lang:not([open]) ul { display: none; }
+.bw-lang ul { position: absolute; right: 0; top: calc(100% + 8px); min-width: 210px; background: #fff; border: 1px solid #E5E5EA; border-radius: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.10); padding: 8px; list-style: none; z-index: 40; font-size: 14px; }
+.bw-lang li { padding: 7px 10px; border-radius: 8px; color: var(--ink); display: flex; justify-content: space-between; gap: 12px; }
+.bw-lang li[aria-current] { font-weight: 600; }
+.bw-lang li span { color: #6E6E73; font-size: 12.5px; }
+.bw-lang .bw-lang-note { color: #515154; font-size: 12.5px; border-top: 1px solid #E5E5EA; margin-top: 4px; padding-top: 9px; display: block; }
+
+/* Knöpfe */
+.bw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 54px; padding: 0 28px; border-radius: 999px; border: 1px solid transparent; font: inherit; font-size: 17px; font-weight: 600; letter-spacing: -.01em; cursor: pointer; background: var(--blue); color: #fff; text-decoration: none;
+  transition: transform .16s var(--ease-out), background-color .2s ease, border-color .2s ease; }
+.bw-btn:hover { text-decoration: none; }
+.bw-btn:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .bw-btn:hover { background: #0066CC; } }
+.bw-btn--leise { background: transparent; color: var(--blue-ink); border-color: var(--line); }
+@media (hover: hover) and (pointer: fine) { .bw-btn--leise:hover { background: var(--bg-2); } }
+.bw-btn--hell { background: #fff; color: #0B2545; }
+@media (hover: hover) and (pointer: fine) { .bw-btn--hell:hover { background: #EEF3F9; } }
+
+/* Formular */
+.bw-form { display: block; }
+.bw-grid { display: grid; grid-template-columns: 1fr; gap: 18px 16px; }
+@media (min-width: 640px) { .bw-grid { grid-template-columns: 1fr 1fr; } .bw-feld--voll { grid-column: 1 / -1; } }
+.bw-feld { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.bw-feld label { font-size: 15px; font-weight: 600; }
+.bw-pflicht { color: var(--bw-fehler); }
+.bw-opt { font-weight: 400; color: #5B5B60; }
+.bw-feld input[type=text], .bw-feld input[type=date], .bw-feld select, .bw-feld textarea { font: inherit; font-size: 17px; color: inherit; width: 100%; min-height: 52px; padding: 12px 16px; border-radius: 14px; border: 1px solid #C7C7CC; background: #fff;
+  transition: border-color .18s ease, box-shadow .18s ease; appearance: none; -webkit-appearance: none; }
+.bw-feld select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23515154' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px 8px; padding-right: 42px; }
+.bw-feld textarea { resize: vertical; min-height: 112px; line-height: 1.5; }
+.bw-feld input::placeholder, .bw-feld textarea::placeholder { color: #6E6E73; opacity: 1; }
+.bw-feld input:focus, .bw-feld select:focus, .bw-feld textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0,113,227,.22); }
+.bw-feld [aria-invalid="true"] { border-color: var(--bw-fehler); }
+.bw-feld input[type=file] { font: inherit; font-size: 15px; padding: 12px 14px; border: 1px dashed #A1A1A6; border-radius: 14px; background: #FAFAFC; width: 100%; }
+.bw-feld input[type=file]::file-selector-button { font: inherit; font-size: 15px; font-weight: 600; color: var(--blue-ink); background: #EEF5FF; border: 0; border-radius: 999px; padding: 8px 14px; margin-right: 12px; cursor: pointer; }
+.bw-hilfe { font-size: 13.5px; color: #5B5B60; }
+.bw-msg { font-size: 14px; color: var(--bw-fehler); font-weight: 500; }
+.bw-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.bw-fehler { margin-bottom: 18px; padding: 14px 16px; border-radius: 14px; background: #FDECEA; color: #8C1D18; font-size: 15px; }
+.bw-fehler:focus { outline: 2px solid var(--bw-fehler); outline-offset: 2px; }
+
+.bw-einw { margin-top: 24px; }
+.bw-check { display: grid; grid-template-columns: 26px 1fr; gap: 12px; align-items: start; cursor: pointer; font-size: 15px; line-height: 1.5; }
+.bw-check input { width: 24px; height: 24px; margin: 1px 0 0; accent-color: var(--blue); cursor: pointer; }
+.bw-einw .bw-msg { margin: 8px 0 0 38px; }
+
+.bw-ds { margin-top: 18px; border-top: 1px solid #E5E5EA; border-bottom: 1px solid #E5E5EA; }
+.bw-ds summary { cursor: pointer; padding: 14px 0; font-size: 15px; font-weight: 600; list-style: none; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.bw-ds summary::-webkit-details-marker { display: none; }
+.bw-ds summary::before { content: ""; width: 8px; height: 8px; border-right: 1.8px solid currentColor; border-bottom: 1.8px solid currentColor; transform: rotate(-45deg); transition: transform .2s var(--ease-out); margin: 0 4px 0 2px; }
+.bw-ds[open] summary::before { transform: rotate(45deg); }
+.bw-ds-text { padding: 0 0 18px; font-size: 14.5px; line-height: 1.55; color: #3A3A3C; display: grid; gap: 10px; max-width: 70ch; }
+.bw-ds-text a { text-decoration: underline; text-underline-offset: 2px; }
+
+.bw-senden { margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.bw-pflicht-hinweis { font-size: 13.5px; color: #5B5B60; }
+.bw-demo-hinweis { margin-top: 16px; font-size: 13.5px; color: #5B5B60; }
+
+/* Danke-Ansicht */
+.bw-danke { text-align: left; padding: 8px 0; }
+.bw-danke-icon { color: #1B7F3B; margin-bottom: 16px; }
+.bw-danke h2 { font-size: clamp(26px, 3vw, 36px); line-height: 1.1; font-weight: 650; }
+.bw-danke p { margin-top: 14px; max-width: 52ch; }
+.bw-danke .bw-btn { margin-top: 22px; }
+@media (prefers-reduced-motion: no-preference) {
+  .bw-danke:not([hidden]) { animation: bw-rein .32s var(--ease-out) both; }
+  @keyframes bw-rein { from { opacity: 0; transform: translateY(8px); filter: blur(2px); } to { opacity: 1; transform: none; filter: none; } }
+}
+
+/* Schritte (V3) */
+.bw-schritte { list-style: none; display: flex; gap: 8px; margin: 0 0 22px; padding: 0; }
+.bw-schritte li { flex: 1; font-size: 13.5px; color: #5B5B60; padding-top: 10px; border-top: 3px solid #E5E5EA; transition: border-color .2s ease, color .2s ease; }
+.bw-schritte li[aria-current="step"] { color: var(--ink); font-weight: 600; border-top-color: var(--blue); }
+.bw-schritte li.bw-fertig { border-top-color: #8BB8EE; }
+.bw-nav { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+.bw-nav .bw-btn { flex: 1 1 160px; }
+
+.bw fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+/* Kopfzeile: statt "Angebot anfragen" der Sprung zum Formular */
+header.top .btn.small.bw-kopf-cta { background: var(--blue); }
+/* Kopf-Knopf ohne Glas-Effekt: deckendes Blau, damit die weiße Schrift sicher Kontrast hat */
+header.top .btn.small.bw-kopf-cta { background: #0062C4 !important; box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; color: #fff !important; }
+header.top .btn.small.bw-kopf-cta::before, header.top .btn.small.bw-kopf-cta::after { display: none !important; }
