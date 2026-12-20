@@ -2,11 +2,11 @@
 <html lang="ru" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Контакты: обсудить проект | PROJEKT EX</title>
+<title>Контакты: обсудить проект, Ратинген | PROJEKT EX</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PROJEKT EX">
 <meta property="og:locale" content="ru_RU">
@@ -41,7 +41,7 @@
 <link rel="alternate" hreflang="nl" href="https://projektex.de/nl/contact">
 <link rel="alternate" hreflang="fr" href="https://projektex.de/fr/contact">
 <link rel="alternate" hreflang="x-default" href="https://projektex.de/kontakt">
-<meta name="description" content="Обсудите проект с PROJEKT EX: форма или kontakt@projektex.de. На связи пн–вс, 24 часа. Консультация на вашем языке. Первая консультация бесплатно.">
+<meta name="description" content="Обсудите проект с PROJEKT EX: форма или kontakt@projektex.de. На связи пн–вс, 24 часа. Первая консультация бесплатно.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2714%27 fill=%27none%27 stroke=%27%230071E3%27 stroke-width=%273%27/%3E%3C/svg%3E">
 <style>
   :root {
@@ -155,6 +155,8 @@
   @media (max-width: 700px) { .k-photo img { aspect-ratio: 4 / 3; } .k-photo figcaption { font-size: 12.5px; right: 14px; } }
   @media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .k-photo img { animation: k-par linear both; animation-timeline: view(); } } }
   @keyframes k-par { from { transform: scale(1.12) translateY(-3%); } to { transform: scale(1.12) translateY(3%); } }
+
+.k-subh{font-size:15px;font-weight:650;letter-spacing:-.01em;color:var(--ink,#1d1d1f);margin:24px 0 8px}
 </style>
 <link rel="stylesheet" href="/assets/nav.css">
 <style>/* Kopfzeile mit Menü wie auf den Unterseiten (Funktionscheck 30.11.: Burger-Menü fehlte) */
@@ -211,11 +213,13 @@ header.top .btn.small:hover { text-decoration: none; }
   <div class="k-intro">
   <p class="kicker">PROJEKT EX / Контакты</p>
   <h1 data-hw><span class="hw"><span style="--i:0">Начните</span></span> <span class="hw"><span style="--i:1">свой</span></span> <span class="hw"><span style="--i:2">проект</span></span></h1>
+  <h2 class="k-subh">Как проходит обращение</h2>
   <ol class="k-steps">
     <li><i>1</i><b>Вы пишете нам</b><span>Достаточно пары предложений. Цель, сроки, что уже есть.</span></li>
     <li><i>2</i><b>Короткий созвон</b><span>Лично и без жаргона. После него вы знаете, что имеет смысл.</span></li>
     <li><i>3</i><b>2–3 мудборда</b><span>Вы выбираете лучший, потом мы делаем.</span></li>
   </ol>
+  <h2 class="k-subh">Свяжитесь с нами напрямую</h2>
   <div class="k-direct">
     <span class="k-faces" aria-hidden="true"><img src="/img/team/eugen-kelberer-320.webp" alt="Eugen Kelberer, PROJEKT EX" width="320" height="320"><b>P<em>H</em></b></span>
     <div>
@@ -227,7 +231,7 @@ header.top .btn.small:hover { text-decoration: none; }
   </div>
 
   <section class="legal" aria-labelledby="h-form">
-    <h2 id="h-form">Консультация на вашем языке</h2>
+    <h2 id="h-form">Отправьте запрос</h2>
     <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
     <form class="contact" id="contact-form" data-i18n="{&quot;mailto_btn&quot;: &quot;Отправить запрос по e-mail&quot;, &quot;ok&quot;: &quot;Спасибо! Ваш запрос получен. Обычно мы отвечаем в течение двух рабочих дней.&quot;, &quot;err&quot;: &quot;Не получилось. Проверьте данные или напишите напрямую на kontakt@projektex.de.&quot;, &quot;name&quot;: &quot;Укажите имя.&quot;, &quot;email&quot;: &quot;Укажите корректный e-mail.&quot;, &quot;nachricht&quot;: &quot;Напишите хотя бы несколько слов (от 10 символов).&quot;, &quot;felder&quot;: &quot;Проверьте отмеченные поля.&quot;, &quot;mailto_status&quot;: &quot;Откроется почтовая программа с готовым запросом. Там достаточно нажать «Отправить». Если ничего не происходит, напишите напрямую на kontakt@projektex.de.&quot;}" action="/kontakt.php" method="post" accept-charset="utf-8" novalidate>
       <div class="field"><label for="f-name">Имя <span aria-hidden="true">*</span></label>
@@ -384,7 +388,7 @@ header.top .btn.small:hover { text-decoration: none; }
         <textarea id="f-nachricht" name="nachricht" rows="6" required minlength="10" maxlength="5000" aria-describedby="e-nachricht"></textarea><span class="err" id="e-nachricht"></span></div>
       <div class="hp" aria-hidden="true"><label for="f-website">Сайт (оставьте пустым)</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
       <input type="hidden" name="ts" id="f-ts" value="">
-      <p class="privacy-hint">В этом предпросмотре на GitHub Pages форма открывает готовое письмо в вашей почтовой программе; запрос уйдёт, только когда вы отправите его там. Отправка через сервер настроена на projektex.de, но здесь не активна. Вводите только тестовые данные. Чтобы ответить, нам нужны имя, e-mail и сообщение; остальные поля необязательны. Это не согласие на рекламу. Подробнее в <a href="/datenschutz#kontakt">политике конфиденциальности (на немецком)</a>. Обязательные поля отмечены *. Запрос ещё не заказ; первая консультация бесплатно. Предложение только для компаний; все цены нетто, без НДС (MwSt.). Перед заказом вы получаете наше коммерческое предложение с <a href="/rechtliches#agb">общими условиями (на немецком)</a>.</p>
+      <p class="privacy-hint">Чтобы ответить, нам нужны имя, e-mail и сообщение; остальные поля необязательны. Это не согласие на рекламу. Подробнее в <a href="/datenschutz#kontakt">политике конфиденциальности (на немецком)</a>. Обязательные поля отмечены *. Запрос ещё не заказ; первая консультация бесплатно. Предложение только для компаний; все цены нетто, без НДС (MwSt.). Перед заказом вы получаете наше коммерческое предложение с <a href="/rechtliches#agb">общими условиями (на немецком)</a>.</p>
       <button class="send" type="submit">Отправить запрос</button>
     </form>
   </section>

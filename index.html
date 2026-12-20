@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-PWXVAAqrXnYu8fAmPjxgNsIf4ZviE5hUWFZshDRYcWo=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-vs9+pzqcNrXcb8XBunFuIivrkBFsUu9w8vDWUYtMvDY=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-PWXVAAqrXnYu8fAmPjxgNsIf4ZviE5hUWFZshDRYcWo=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>window.__errs = []; addEventListener("error", (e) => window.__errs.push(String(e.message || e.target?.src || e))); addEventListener("unhandledrejection", (e) => window.__errs.push("Promise: " + (e.reason?.message || e.reason))); { const ce = console.error; console.error = (...a) => { window.__errs.push("Konsole: " + a.join(" ").slice(0, 300)); ce.apply(console, a); }; }</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -539,6 +539,16 @@
     .kr-badge { font-size: 10px; padding: 2px 7px; top: 7px; left: 7px; }
   }
   @media (prefers-reduced-motion: reduce) { .kr-img img, .kr-link { transition: none; } .kr-link:hover .kr-img img { transform: none; } }
+
+.seo-faq{max-width:1040px;margin:0 auto;padding:72px var(--gutter,clamp(20px,4vw,48px)) 80px}
+.seo-faq h2{font-size:clamp(28px,3.2vw,42px);font-weight:650;letter-spacing:-.035em;line-height:1.08;margin:0 0 28px;color:var(--ink,#1d1d1f)}
+.seo-faq-list{display:grid;gap:12px}
+.seo-faq details{background:var(--bg-2,#f5f5f7);border:1px solid var(--line,rgba(0,0,0,.08));border-radius:18px;padding:0 22px}
+.seo-faq summary{cursor:pointer;list-style:none;padding:18px 0;font-size:17px;font-weight:600;color:var(--ink,#1d1d1f);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.seo-faq summary::-webkit-details-marker{display:none}
+.seo-faq summary::after{content:"+";font-size:22px;font-weight:400;color:var(--ink-2,#6e6e73);flex-shrink:0}
+.seo-faq details[open] summary::after{content:"−"}
+.seo-faq details p{margin:0 0 18px;font-size:15.5px;line-height:1.65;color:var(--ink-2,#424245)}
 </style>
 <link rel="stylesheet" href="/assets/nav.css">
 <link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
@@ -559,6 +569,55 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://projektex.de/#organisation","name":"PROJEKT EX","legalName":"Engelstränen UG (haftungsbeschränkt) i. G.","url":"https://projektex.de/","image":"https://projektex.de/assets/og/start.jpg","description":"Agentur aus Ratingen für Websites, KI-Chatbots, KI-Telefonassistenten, Automatisierung und Design für Unternehmen in Düsseldorf, NRW und dem deutschsprachigen Raum.","telephone":"+49 1520 4388945","email":"kontakt@projektex.de","address":{"@type":"PostalAddress","streetAddress":"Gothaerstr. 31","postalCode":"40880","addressLocality":"Ratingen","addressRegion":"NRW","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"Ratingen"},{"@type":"City","name":"Düsseldorf"},{"@type":"AdministrativeArea","name":"Kreis Mettmann"},{"@type":"State","name":"Nordrhein-Westfalen"},{"@type":"Country","name":"Deutschland"},{"@type":"Country","name":"Österreich"},{"@type":"Country","name":"Schweiz"}],"employee":[{"@type":"Person","name":"Jessica Kruse","jobTitle":"Geschäftsführerin"},{"@type":"Person","name":"Eugen Kelberer","jobTitle":"Head of Operations & Business Development"},{"@type":"Person","name":"Paul Haase","jobTitle":"Head of Sales & Partnerships"},{"@type":"Person","name":"Abas Pourmasiha"}],"knowsAbout":["Webdesign","Website erstellen","Online-Shops","Suchmaschinenoptimierung","KI-Chatbots","KI-Telefonassistent","Prozessautomatisierung","App Design","Werbeclips","Ads-Management","Logo Design","Print Design","Dashboards"],"brand":{"@type":"Brand","name":"PROJEKT EX"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}],"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","telephone":"+49 1520 4388945","email":"kontakt@projektex.de","areaServed":"DE","availableLanguage":["de"],"hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}],"sameAs":["https://www.instagram.com/projektex.de_/","https://www.tiktok.com/@projektex"],"logo":"https://projektex.de/img/marke/wordmark-horizontal-positiv.png"},{"@type":"WebSite","@id":"https://projektex.de/#website","url":"https://projektex.de/","name":"PROJEKT EX","inLanguage":"de-DE","publisher":{"@id":"https://projektex.de/#organisation"}}]}</script>
 <link rel="stylesheet" href="/assets/i18n.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was macht PROJEKT EX?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PROJEKT EX ist eine Webdesign-Agentur aus Ratingen. Wir bauen Websites, Apps, Dashboards und Systeme, setzen KI-Chatbots und KI-Telefonassistenten ein und machen Werbeclips, Logos, Print und Merch. Dazu kommen SEO, Anzeigen-Betreuung und Newsletter-Marketing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Für wen arbeitet PROJEKT EX?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Für Unternehmen. Das Angebot richtet sich ausschließlich an Unternehmen, alle Preise gelten netto zuzüglich gesetzlicher Umsatzsteuer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie läuft ein Projekt ab?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Am Anfang steht ein kostenloses Erstgespräch. Danach bekommt ihr zwei bis drei Moodboards und wählt euren Favoriten, anschließend setzen wir alles um. Über einen persönlichen Tracking-Link seht ihr jederzeit den Stand bis zum Livegang."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wo sitzt PROJEKT EX, und gibt es Termine vor Ort?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PROJEKT EX sitzt in Ratingen und arbeitet für Unternehmen aus Ratingen, dem Kreis Mettmann, Düsseldorf und ganz NRW. Termine vor Ort bieten wir derzeit nicht an. Erstgespräch, Abstimmung und Freigaben laufen telefonisch oder online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie funktioniert der Bewertungs-Löschservice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wir prüfen einzelne Bewertungen auf konkrete Regelverstöße. Sachliche Kritik bleibt erlaubt. Bezahlt wird nur bei erfolgreicher Löschung: 10 € netto pro gelöschter Bewertung, keine Vorkasse."
+      }
+    }
+  ]
+}
+<\/script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Direkt zum Inhalt</a>
@@ -603,7 +662,7 @@
         <p class="eyebrow"><span class="lang">Unabhängige Kreativagentur · </span>Strategie · Gestaltung · Entwicklung</p>
         <h1>Webdesign-Agentur <span class="blue">aus Ratingen.</span> Websites und KI für Unternehmen.</h1>
         <p class="lead">Wir machen Ideen sichtbar und auffindbar: mit Werbeclips, Logo Design, Print, Merch und SEO. Und erlebbar als Websites, Apps, Dashboards und Abläufe, die von selbst laufen. Mehr zur <a href="/webdesign-ratingen">Webdesign-Agentur in Ratingen</a>.</p>
-        <button class="vthumb" type="button" aria-haspopup="dialog" aria-label="Agentur-Film ansehen, mit Ton"><span class="vposter" aria-hidden="true"><b>E<span>X</span></b><img src="/video/agenturfilm/agenturfilm-poster-640.webp?v=post640" srcset="/video/agenturfilm/agenturfilm-poster-640.webp?v=post640 640w, /video/agenturfilm/agenturfilm-poster.webp?v=postv2 1920w" sizes="(max-width: 860px) 80vw, 480px" width="640" height="360" alt="Standbild aus dem Agenturfilm von PROJEKT EX" loading="lazy" decoding="async" data-remove-on-error><video class="vthumb-vid" muted loop playsinline preload="none" data-src="/video/agenturfilm/agenturfilm-startseite-v2.mp4?v=startv2" aria-hidden="true" tabindex="-1" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none"></video></span><span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="vlabel"><span><strong>Agentur-Film</strong><small>Unsere Leistungen im Film</small></span><em class="vthumb-dur">🔊 Ton an · Film ansehen</em></span></button>
+        <button class="vthumb" type="button" aria-haspopup="dialog" aria-label="Agentur-Film ansehen, mit Ton"><span class="vposter" aria-hidden="true"><b>E<span>X</span></b><img src="/video/agenturfilm/agenturfilm-poster-640.webp?v=post640" srcset="/video/agenturfilm/agenturfilm-poster-640.webp?v=post640 640w, /video/agenturfilm/agenturfilm-poster.webp?v=postv2 1920w" sizes="(max-width: 860px) 80vw, 480px" width="640" height="360" alt="Standbild aus dem Agenturfilm von PROJEKT EX" loading="lazy" decoding="async" data-remove-on-error><video class="vthumb-vid" muted loop playsinline preload="none" data-src="/video/agenturfilm/agenturfilm-startseite-v2.mp4?v=20261220" aria-hidden="true" tabindex="-1" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none"></video></span><span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="vlabel"><span><strong>Agentur-Film</strong><small>Unsere Leistungen im Film</small></span><em class="vthumb-dur">🔊 Ton an · Film ansehen</em></span></button>
       </div>
     </div>
   </section>
@@ -817,7 +876,7 @@
 
   <section class="block film-full" id="erklaervideo" data-key="ep" data-name="Video">
     <div class="film-stage">
-      <video id="erkl" data-ton muted loop playsinline preload="metadata" poster="/video/motion-swarm-poster.jpg" aria-label="Motion-Video: Haben wir euer Interesse geweckt? PROJEKT EX"><source media="(max-width: 800px)" src="/video/motion-swarm-mobil.mp4?v=43c62e04" type="video/mp4"><source src="/video/motion-swarm.mp4?v=4906d752" type="video/mp4"></video>
+      <video id="erkl" data-ton muted loop playsinline preload="metadata" poster="/video/motion-swarm-poster.jpg" aria-label="Motion-Video: Haben wir euer Interesse geweckt? PROJEKT EX"><source media="(max-width: 800px)" src="/video/motion-swarm-mobil.mp4?v=20261220" type="video/mp4"><source src="/video/motion-swarm.mp4?v=20261220" type="video/mp4"></video>
       <div class="film-cap"><p class="kicker">Zum Schluss</p><h2>Euer Projekt ist das nächste. <span class="mute">Lasst uns reden.</span></h2></div>
       <a class="film-cta" href="#kontakt">Projekt starten ↗</a>
     </div>
@@ -838,7 +897,7 @@
           <li class="person"><div class="person-foto person-foto--initialen" aria-hidden="true"><span>J<b>K</b></span></div><div class="person-txt"><h3>Jessica Kruse</h3><p class="person-rolle">Geschäftsführerin</p><p class="person-info">Geschäftsführerin der Engelstränen UG (haftungsbeschränkt).</p></div></li>
           <li class="person"><div class="person-foto"><picture><source type="image/avif" srcset="/img/team/eugen-kelberer-320.avif 320w, /img/team/eugen-kelberer-640.avif 640w" sizes="(max-width: 860px) 160px, 400px"><source type="image/webp" srcset="/img/team/eugen-kelberer-320.webp 320w, /img/team/eugen-kelberer-640.webp 640w" sizes="(max-width: 860px) 160px, 400px"><img src="/img/team/eugen-kelberer-640.webp" width="640" height="640" alt="Porträt von Eugen Kelberer, Head of Operations &amp; Business Development von PROJEKT EX" loading="lazy" decoding="async"></picture></div><div class="person-txt"><h3>Eugen Kelberer</h3><p class="person-rolle">Head of Operations &amp; Business Development</p></div></li>
           <li class="person"><div class="person-foto person-foto--mono" aria-hidden="true"><span>P<b>H</b></span></div><div class="person-txt"><h3>Paul Haase</h3><p class="person-rolle">Head of Sales &amp; Partnerships</p></div></li>
-          <li class="person"><div class="person-foto person-foto--mono" aria-hidden="true"><span>A<b>P</b></span></div><div class="person-txt"><h3>Abas Pourmasiha</h3></div></li>
+          <li class="person"><div class="person-foto"><picture><source type="image/avif" srcset="/img/team/abas-pourmasiha-320.avif 320w, /img/team/abas-pourmasiha-640.avif 640w" sizes="(max-width: 860px) 160px, 400px"><source type="image/webp" srcset="/img/team/abas-pourmasiha-320.webp 320w, /img/team/abas-pourmasiha-640.webp 640w" sizes="(max-width: 860px) 160px, 400px"><img src="/img/team/abas-pourmasiha-640.webp" width="640" height="640" alt="Porträt von Abas Pourmasiha, PROJEKT EX" loading="lazy" decoding="async"></picture></div><div class="person-txt"><h3>Abas Pourmasiha</h3></div></li>
         </ul>
       </div>
     </section>
@@ -856,7 +915,18 @@
         </ul>
       </div>
     </section>
-    <footer class="epf" id="epf" role="contentinfo">
+    
+<section class="seo-faq" id="haeufige-fragen" aria-labelledby="seo-faq-h">
+  <h2 id="seo-faq-h">Häufige Fragen</h2>
+  <div class="seo-faq-list">
+    <details><summary>Was macht PROJEKT EX?</summary><p>PROJEKT EX ist eine Webdesign-Agentur aus Ratingen. Wir bauen Websites, Apps, Dashboards und Systeme, setzen KI-Chatbots und KI-Telefonassistenten ein und machen Werbeclips, Logos, Print und Merch. Dazu kommen SEO, Anzeigen-Betreuung und Newsletter-Marketing.</p></details>
+    <details><summary>Für wen arbeitet PROJEKT EX?</summary><p>Für Unternehmen. Das Angebot richtet sich ausschließlich an Unternehmen, alle Preise gelten netto zuzüglich gesetzlicher Umsatzsteuer.</p></details>
+    <details><summary>Wie läuft ein Projekt ab?</summary><p>Am Anfang steht ein kostenloses Erstgespräch. Danach bekommt ihr zwei bis drei Moodboards und wählt euren Favoriten, anschließend setzen wir alles um. Über einen persönlichen Tracking-Link seht ihr jederzeit den Stand bis zum Livegang.</p></details>
+    <details><summary>Wo sitzt PROJEKT EX, und gibt es Termine vor Ort?</summary><p>PROJEKT EX sitzt in Ratingen und arbeitet für Unternehmen aus Ratingen, dem Kreis Mettmann, Düsseldorf und ganz NRW. Termine vor Ort bieten wir derzeit nicht an. Erstgespräch, Abstimmung und Freigaben laufen telefonisch oder online.</p></details>
+    <details><summary>Wie funktioniert der Bewertungs-Löschservice?</summary><p>Wir prüfen einzelne Bewertungen auf konkrete Regelverstöße. Sachliche Kritik bleibt erlaubt. Bezahlt wird nur bei erfolgreicher Löschung: 10 € netto pro gelöschter Bewertung, keine Vorkasse.</p></details>
+  </div>
+</section>
+<footer class="epf" id="epf" role="contentinfo">
   <div class="epf-cta">
     <p class="epf-kicker">Projekt starten</p>
     <p class="epf-big"><a href="/kontakt">Erzähl uns von deiner Idee. <span>Wir machen sie sichtbar.</span><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></p>
@@ -1829,7 +1899,7 @@ show('zeit');
   });
 })();
 </script>
-<div class="kino" role="dialog" aria-modal="true" aria-label="Agentur-Film" inert><button class="close" type="button" aria-label="Video schließen">×</button><div class="vplayer empty"><video data-no-auto playsinline preload="metadata" aria-label="Agentur-Film PROJEKT EX, mit Ton"><track kind="subtitles" srclang="de" label="Deutsch" src="/video/agenturfilm/agenturfilm.vtt?v=fb16681b"></video><div class="vposter" aria-hidden="true"><b>E<span>X</span></b></div><button class="vplay" type="button" aria-label="Agentur-Film abspielen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></button><div class="vmeta"><span><strong>Was PROJEKT EX für euch macht</strong><span class="vstate">Video wird gerade fertiggestellt</span></span><span class="vdur"></span></div></div></div>
+<div class="kino" role="dialog" aria-modal="true" aria-label="Agentur-Film" inert><button class="close" type="button" aria-label="Video schließen">×</button><div class="vplayer empty"><video data-no-auto playsinline preload="none" aria-label="Agentur-Film PROJEKT EX, mit Ton"><track kind="subtitles" srclang="de" label="Deutsch" src="/video/agenturfilm/agenturfilm.vtt?v=fb16681b"></video><div class="vposter" aria-hidden="true"><b>E<span>X</span></b></div><button class="vplay" type="button" aria-label="Agentur-Film abspielen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></button><div class="vmeta"><span><strong>Was PROJEKT EX für euch macht</strong><span class="vstate">Video wird gerade fertiggestellt</span></span><span class="vdur"></span></div></div></div>
 
 <script>
   // Agentur-Film: lädt video/agenturfilm/agenturfilm-startseite-v2.mp4?v=startv2 (Untertitel: agenturfilm.vtt). Solange die Datei fehlt, bleibt der Platzhalter stehen.

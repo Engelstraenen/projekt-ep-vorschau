@@ -2,11 +2,11 @@
 <html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Contact : demander un projet | PROJEKT EX</title>
+<title>Contact : demander un projet à Ratingen | PROJEKT EX</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PROJEKT EX">
 <meta property="og:locale" content="fr_FR">
@@ -41,7 +41,7 @@
 <link rel="alternate" hreflang="nl" href="https://projektex.de/nl/contact">
 <link rel="alternate" hreflang="fr" href="https://projektex.de/fr/contact">
 <link rel="alternate" hreflang="x-default" href="https://projektex.de/kontakt">
-<meta name="description" content="Demandez votre projet à PROJEKT EX : formulaire ou e-mail à kontakt@projektex.de. Joignables 7j/7, 24h/24. Conseil dans votre langue.">
+<meta name="description" content="Demandez votre projet à PROJEKT EX : formulaire ou e-mail à kontakt@projektex.de. Joignables 7j/7, 24h/24. Premier échange gratuit.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2714%27 fill=%27none%27 stroke=%27%230071E3%27 stroke-width=%273%27/%3E%3C/svg%3E">
 <style>
   :root {
@@ -155,6 +155,8 @@
   @media (max-width: 700px) { .k-photo img { aspect-ratio: 4 / 3; } .k-photo figcaption { font-size: 12.5px; right: 14px; } }
   @media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .k-photo img { animation: k-par linear both; animation-timeline: view(); } } }
   @keyframes k-par { from { transform: scale(1.12) translateY(-3%); } to { transform: scale(1.12) translateY(3%); } }
+
+.k-subh{font-size:15px;font-weight:650;letter-spacing:-.01em;color:var(--ink,#1d1d1f);margin:24px 0 8px}
 </style>
 <link rel="stylesheet" href="/assets/nav.css">
 <style>/* Kopfzeile mit Menü wie auf den Unterseiten (Funktionscheck 30.11.: Burger-Menü fehlte) */
@@ -211,11 +213,13 @@ header.top .btn.small:hover { text-decoration: none; }
   <div class="k-intro">
   <p class="kicker">PROJEKT EX / Contact</p>
   <h1 data-hw><span class="hw"><span style="--i:0">Lancez</span></span> <span class="hw"><span style="--i:1">votre</span></span> <span class="hw"><span style="--i:2">projet</span></span></h1>
+  <h2 class="k-subh">Comment se déroule votre demande</h2>
   <ol class="k-steps">
     <li><i>1</i><b>Vous nous écrivez</b><span>Quelques phrases suffisent : objectif, délai, ce qui existe déjà.</span></li>
     <li><i>2</i><b>Nous échangeons brièvement</b><span>En personne, sans jargon. Ensuite, vous savez ce qui a du sens.</span></li>
     <li><i>3</i><b>2 à 3 moodboards</b><span>Vous choisissez votre favori, puis nous construisons.</span></li>
   </ol>
+  <h2 class="k-subh">Nous joindre directement</h2>
   <div class="k-direct">
     <span class="k-faces" aria-hidden="true"><img src="/img/team/eugen-kelberer-320.webp" alt="Eugen Kelberer, PROJEKT EX" width="320" height="320"><b>P<em>H</em></b></span>
     <div>
@@ -227,7 +231,7 @@ header.top .btn.small:hover { text-decoration: none; }
   </div>
 
   <section class="legal" aria-labelledby="h-form">
-    <h2 id="h-form">Conseil dans votre langue</h2>
+    <h2 id="h-form">Envoyer votre demande</h2>
     <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
     <form class="contact" id="contact-form" data-i18n="{&quot;mailto_btn&quot;: &quot;Envoyer la demande par e-mail&quot;, &quot;ok&quot;: &quot;Merci ! Votre demande est bien arrivée. Nous répondons en général sous deux jours ouvrés.&quot;, &quot;err&quot;: &quot;Cela n’a pas fonctionné. Vérifiez vos informations ou écrivez directement à kontakt@projektex.de.&quot;, &quot;name&quot;: &quot;Indiquez votre nom.&quot;, &quot;email&quot;: &quot;Indiquez une adresse e-mail valide.&quot;, &quot;nachricht&quot;: &quot;Écrivez-nous au moins quelques mots (10 caractères).&quot;, &quot;felder&quot;: &quot;Vérifiez les champs signalés.&quot;, &quot;mailto_status&quot;: &quot;Votre messagerie s’ouvre avec la demande préparée. Il ne reste qu’à appuyer sur Envoyer. Si rien ne se passe, écrivez directement à kontakt@projektex.de.&quot;}" action="/kontakt.php" method="post" accept-charset="utf-8" novalidate>
       <div class="field"><label for="f-name">Nom <span aria-hidden="true">*</span></label>
@@ -384,7 +388,7 @@ header.top .btn.small:hover { text-decoration: none; }
         <textarea id="f-nachricht" name="nachricht" rows="6" required minlength="10" maxlength="5000" aria-describedby="e-nachricht"></textarea><span class="err" id="e-nachricht"></span></div>
       <div class="hp" aria-hidden="true"><label for="f-website">Site web (laisser vide)</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
       <input type="hidden" name="ts" id="f-ts" value="">
-      <p class="privacy-hint">Dans cet aperçu GitHub Pages, le formulaire ouvre un e-mail préparé dans votre messagerie ; la demande n’est envoyée que lorsque vous l’y envoyez. Sur projektex.de, l’envoi par serveur est prévu, mais il n’est pas actif ici. Saisissez uniquement des données de test. Le nom, l’e-mail et le message sont nécessaires pour vous répondre ; les autres champs sont facultatifs. Ceci n’est pas un consentement publicitaire. Plus d’informations dans la <a href="/datenschutz#kontakt">déclaration de confidentialité (en allemand)</a>. Les champs obligatoires sont marqués d’un *. Une demande n’est pas encore une commande ; le premier échange est gratuit. Notre offre s’adresse exclusivement aux entreprises ; tous les prix sont HT, TVA légale en sus. Avant la commande, vous recevez notre offre avec les <a href="/rechtliches#agb">CGV (en allemand)</a>.</p>
+      <p class="privacy-hint">Le nom, l’e-mail et le message sont nécessaires pour vous répondre ; les autres champs sont facultatifs. Ceci n’est pas un consentement publicitaire. Plus d’informations dans la <a href="/datenschutz#kontakt">déclaration de confidentialité (en allemand)</a>. Les champs obligatoires sont marqués d’un *. Une demande n’est pas encore une commande ; le premier échange est gratuit. Notre offre s’adresse exclusivement aux entreprises ; tous les prix sont HT, TVA légale en sus. Avant la commande, vous recevez notre offre avec les <a href="/rechtliches#agb">CGV (en allemand)</a>.</p>
       <button class="send" type="submit">Envoyer la demande</button>
     </form>
   </section>

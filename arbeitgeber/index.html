@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offene Stelle melden – Personalvermittlung für Arbeitgeber | PROJEKT EX</title>
+  <meta name="description" content="Offene Stelle direkt bei PROJEKT EX melden. 10 % Erfolgsprovision vom Bruttojahresgehalt zzgl. MwSt., nur bei Einstellung, keine Zeitarbeit, alle Branchen.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://projektex.de/arbeitgeber/">
+  <style>
+    :root {
+      --bg: #FAF9F6; --card: #FFFFFF; --ink: #14171A; --muted: #565E66;
+      --line: #E6E3DC; --brand: #134E4A; --brand-2: #0F3D3A; --brand-soft: #E8F3F1;
+      --ok: #166534; --ok-bg: #ECFDF3; --err: #991B1B; --err-bg: #FEF2F2;
+      --radius: 14px; --shadow: 0 8px 28px rgba(19, 32, 30, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
+    a { color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: var(--brand-2); }
+    .skip-link { position: absolute; left: -9999px; top: 0; background: var(--brand); color: #fff; padding: 10px 14px; z-index: 100; }
+    .skip-link:focus { left: 12px; top: 12px; border-radius: 8px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    .head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; flex-wrap: wrap; }
+    .brand { font-weight: 800; letter-spacing: 0.04em; color: var(--brand); font-size: 18px; text-decoration: none; }
+    .nav { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; font-size: 14px; }
+    .nav a { text-decoration: none; color: var(--ink); font-weight: 600; }
+    .nav a:hover { color: var(--brand); }
+    .nav .pill { background: var(--brand-soft); color: var(--brand); padding: 6px 12px; border-radius: 999px; }
+    .hero { padding: 38px 0 42px; }
+    .grid { display: grid; grid-template-columns: 0.95fr 1.25fr; gap: 36px; align-items: start; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    .eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--brand); background: var(--brand-soft); padding: 5px 11px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { font-size: clamp(26px, 3.6vw, 40px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .lead { font-size: 17px; color: var(--muted); margin: 0 0 20px; }
+    .facts { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 10px; }
+    .facts li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; }
+    .facts svg { flex: 0 0 20px; color: var(--brand); margin-top: 2px; }
+    .region-note { font-size: 14px; color: var(--muted); background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 0; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); }
+    .sec-title { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--brand); margin: 20px 0 12px; padding-top: 14px; border-top: 1px solid var(--line); }
+    .sec-title:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+    .field { margin-bottom: 14px; }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 560px) { .row2 { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 5px; }
+    .opt { font-weight: 400; color: var(--muted); font-size: 12px; }
+    input[type="text"], input[type="number"], select, textarea {
+      width: 100%; padding: 11px 12px; border: 1px solid #CFCBC2; border-radius: 10px;
+      font: inherit; font-size: 15px; background: #fff; color: var(--ink);
+    }
+    input:focus, select:focus, textarea:focus { outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand); }
+    textarea { min-height: 76px; resize: vertical; }
+    .check { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--ink); background: #F8F8F5; border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+    .check input { width: 18px; height: 18px; margin-top: 2px; flex: 0 0 18px; accent-color: var(--brand); }
+    .actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; flex-wrap: wrap; }
+    .btn { appearance: none; border: 0; border-radius: 10px; padding: 12px 20px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; background: var(--brand); color: #fff; }
+    .btn:hover { background: var(--brand-2); }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .btn.sec { background: #EFECE6; color: var(--ink); }
+    .btn.sec:hover { background: #E4E0D8; }
+    .msg { border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; font-size: 14px; }
+    .msg.err { background: var(--err-bg); color: var(--err); border: 1px solid #FECACA; }
+    .msg.ok { background: var(--ok-bg); color: var(--ok); border: 1px solid #BBF7D0; }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    footer { border-top: 1px solid var(--line); background: #fff; padding: 24px 0; font-size: 13px; color: var(--muted); }
+    .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .foot-links { display: flex; gap: 16px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#formular">Zum Formular springen</a>
+  <header>
+    <div class="wrap head">
+      <a class="brand" href="/arbeitgeber/">PROJEKT EX Jobs</a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="/bewerben/" class="pill">Für Bewerber: Stelle finden</a>
+        <a href="/impressum">Impressum</a>
+        <a href="/datenschutz">Datenschutz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="formular">
+    <section class="hero">
+      <div class="wrap grid">
+        <div>
+          <span class="eyebrow">Für Arbeitgeber · Alle Branchen</span>
+          <h1>Offene Stelle besetzen? Wir liefern passende Fach- und Führungskräfte.</h1>
+          <p class="lead">Melden Sie uns Ihren Bedarf über den Stellen-Steckbrief. Sie erhalten zuerst anonymisierte Kurzprofile passender Kandidaten – direkt für Festanstellung, ohne Zeitarbeit.</p>
+          <ul class="facts">
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Transparente 10 % Erfolgsprovision:</strong> 10 % des Bruttojahresgehalts zzgl. gesetzl. MwSt., fällig erst bei Unterzeichnung des Arbeitsvertrags (14 Tage Zahlungsziel).</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Kein Risiko vorab:</strong> Keine laufenden Gebühren, keine Zeitarbeit, reine Direktvermittlung in Festanstellung.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Strukturierter Ablauf:</strong> Anonymes Kurzprofil zuerst; vollständige Unterlagen nach Provisionsbestätigung und Kandidatenfreigabe.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Alle Branchen:</strong> Ärzte, Pflege, Steuerberatung, Führung, Recht, Handwerk, Technik, Büro, Logistik und Verkauf.</span>
+            </li>
+          </ul>
+          <p class="region-note">Hinweis zum AGG &amp; Datenschutz: Bitte machen Sie keine Angaben zu Alter, Geschlecht, Herkunft oder Religion. Bei Rückfragen erreichen Sie uns unter <a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a>.</p>
+        </div>
+
+        <div class="card">
+          <div id="ag-err" class="msg err" role="alert" hidden></div>
+
+          <div id="ag-ok" class="msg ok" role="status" hidden>
+            <strong>Vielen Dank – Ihr Stellen-Steckbrief wurde sicher gespeichert.</strong>
+            <p id="ag-ok-text" style="margin:8px 0 0;">Wir prüfen Ihre Angaben und melden uns kurzfristig mit Rückfragen oder ersten anonymisierten Kandidatenprofilen.</p>
+            <div class="actions" style="justify-content:flex-start; margin-top:12px;">
+              <button type="button" class="btn sec" id="ag-neu">Weitere Stelle melden</button>
+            </div>
+          </div>
+
+          <form id="ag-form" action="/arbeitgeber.php" method="post" novalidate>
+            <div class="hp" aria-hidden="true">
+              <label for="ag-website">Website (leer lassen)</label>
+              <input id="ag-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <input type="hidden" id="ag-ts" name="ts" value="">
+            <input type="hidden" name="provision_version" value="arbeitgeber-provision-10pct-2026-12-20">
+
+            <div class="sec-title">1. Unternehmen &amp; Ansprechpartner</div>
+            <div class="field">
+              <label for="ag-firma">Unternehmen / Kanzlei / Einrichtung *</label>
+              <input id="ag-firma" name="firma" type="text" required placeholder="z. B. Muster GmbH / Kanzlei / Klinikum">
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="ag-ansprechpartner">Ansprechpartner *</label>
+                <input id="ag-ansprechpartner" name="ansprechpartner" type="text" required placeholder="Vor- und Nachname">
+              </div>
+              <div class="field">
+                <label for="ag-kontakt">E-Mail oder Telefon *</label>
+                <input id="ag-kontakt" name="ansprechpartner_kontakt" type="text" required placeholder="name@firma.de oder Telefon">
+              </div>
+            </div>
+
+            <div class="sec-title">2. Stellen-Eckdaten</div>
+            <div class="field">
+              <label for="ag-titel">Stellentitel (m/w/d) *</label>
+              <input id="ag-titel" name="titel" type="text" required placeholder="z. B. Steuerberater (m/w/d), Facharzt, Pflegedienstleitung, Elektroniker">
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="ag-branche">Branche / Bereich *</label>
+                <select id="ag-branche" name="bereich" required>
+                  <option value="">Bitte wählen</option>
+                  <option value="aerzte-medizin">Ärzte &amp; Medizin</option>
+                  <option value="pflege">Pflege</option>
+                  <option value="steuer-finanzen">Steuerberatung &amp; Finanzen</option>
+                  <option value="fuehrung">Führung &amp; Management</option>
+                  <option value="recht">Recht &amp; Kanzleien</option>
+                  <option value="handwerk-technik">Handwerk &amp; Technik</option>
+                  <option value="buero">Büro &amp; Verwaltung</option>
+                  <option value="logistik">Logistik &amp; Lager</option>
+                  <option value="verkauf">Verkauf &amp; Handel</option>
+                  <option value="weitere">Weitere Branchen</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ag-ort">Einsatzort *</label>
+                <input id="ag-ort" name="ort" type="text" required placeholder="z. B. Düsseldorf, München, Berlin">
+              </div>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="ag-umkreis">Einzugsgebiet / Mobilität <span class="opt">(optional)</span></label>
+                <select id="ag-umkreis" name="umkreis">
+                  <option value="25 km">bis 25 km</option>
+                  <option value="10 km">bis 10 km</option>
+                  <option value="50 km">bis 50 km</option>
+                  <option value="100 km">bis 100 km</option>
+                  <option value="deutschlandweit">bundesweit / Umzug möglich</option>
+                  <option value="remote-hybrid">Remote / Hybrid möglich</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ag-arbeitszeit">Arbeitszeitmodell *</label>
+                <select id="ag-arbeitszeit" name="arbeitszeit" required>
+                  <option value="">Bitte wählen</option>
+                  <option value="Vollzeit">Vollzeit</option>
+                  <option value="Teilzeit">Teilzeit</option>
+                  <option value="Vollzeit oder Teilzeit">Vollzeit oder Teilzeit</option>
+                </select>
+              </div>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="ag-startdatum">Gewünschter Start <span class="opt">(optional)</span></label>
+                <input id="ag-startdatum" name="startdatum" type="text" placeholder="z. B. ab sofort oder 01.03.2027">
+              </div>
+              <div class="field">
+                <label for="ag-arbeitszeit-detail">Arbeitszeiten / Schichten <span class="opt">(optional)</span></label>
+                <input id="ag-arbeitszeit-detail" name="arbeitszeiten_schichten" type="text" placeholder="z. B. 40 Std./Woche, Gleitzeit, 2 Tage Homeoffice">
+              </div>
+            </div>
+
+            <div class="sec-title">3. Aufgaben, Anforderungen &amp; Rahmen</div>
+            <div class="field">
+              <label for="ag-aufgaben">Wichtigste Aufgaben *</label>
+              <textarea id="ag-aufgaben" name="taetigkeiten_detail" required placeholder="Was sind die wichtigsten Aufgaben im Alltag?"></textarea>
+            </div>
+            <div class="field">
+              <label for="ag-muss">Muss-Kriterien *</label>
+              <textarea id="ag-muss" name="muss_kriterien" required placeholder="z. B. Abschluss, Approbation, Berufsexamen, Berufserfahrung, Sprache, Führerschein"></textarea>
+            </div>
+            <div class="field">
+              <label for="ag-kann">Kann-Kriterien <span class="opt">(optional)</span></label>
+              <textarea id="ag-kann" name="kann_kriterien" placeholder="Wünschenswerte Zusatzqualifikationen oder Softwarekenntnisse"></textarea>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="ag-gehalt-von">Gehaltsrahmen von (€ brutto/Jahr) <span class="opt">(optional)</span></label>
+                <input id="ag-gehalt-von" name="gehalt_von" type="number" min="0" step="500" placeholder="z. B. 65000">
+              </div>
+              <div class="field">
+                <label for="ag-gehalt-bis">Gehaltsrahmen bis (€ brutto/Jahr) <span class="opt">(optional)</span></label>
+                <input id="ag-gehalt-bis" name="gehalt_bis" type="number" min="0" step="500" placeholder="z. B. 85000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="ag-benefits">Benefits &amp; Leistungen <span class="opt">(optional)</span></label>
+              <textarea id="ag-benefits" name="benefits" placeholder="z. B. 30 Tage Urlaub, Firmenwagen, Fortbildungsbudget, betriebliche Altersvorsorge"></textarea>
+            </div>
+            <div class="field">
+              <label for="ag-sonstiges">Sonstiges <span class="opt">(optional)</span></label>
+              <textarea id="ag-sonstiges" name="sonstiges" placeholder="Alles, was für passende Kandidaten noch wichtig ist (Team, Einarbeitung, Besonderheiten)"></textarea>
+            </div>
+
+            <div class="field">
+              <label class="check" for="ag-provision">
+                <input id="ag-provision" name="provision_zustimmung" type="checkbox" value="ja" required>
+                <span>Ich bestätige die Anfrage für eine direkte Personalvermittlung (keine Zeitarbeit) auf Erfolgsbasis zu <strong>10 % des Bruttojahresgehalts zzgl. gesetzl. MwSt.</strong> (fällig bei Unterzeichnung des Arbeitsvertrags, 14 Tage Zahlungsziel; verbindliche Vereinbarung vor Vorstellung vollständiger Kandidatenprofile) und willige in die Verarbeitung meiner Angaben gemäß <a href="/datenschutz" target="_blank" rel="noopener">Datenschutzerklärung</a> ein.</span>
+              </label>
+            </div>
+
+            <div class="actions">
+              <button type="submit" class="btn" id="ag-submit">Stelle unverbindlich melden</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>PROJEKT EX · Direktvermittlung für Arbeitgeber (10 % Erfolgsprovision, keine Zeitarbeit)</span>
+      <div class="foot-links">
+        <a href="/bewerben/">Für Bewerber</a>
+        <a href="/impressum">Impressum</a>
+        <a href="/datenschutz">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/arbeitgeber/arbeitgeber.js" defer></script>
+</body>
+</html>

@@ -16,9 +16,10 @@ BASE = ["default-src 'self'", "style-src 'self' 'unsafe-inline'", "img-src 'self
         "media-src 'self' blob:", "font-src 'self'", "connect-src 'self'", "object-src 'none'",
         "base-uri 'self'", "form-action 'self'", "manifest-src 'self'", "worker-src 'self' blob:",
         "upgrade-insecure-requests"]
-# Bei Aktivierung von Tracking (nur nach Opt-in geladen) hier ergänzen, z. B.:
-EXTRA_SCRIPT = []   # ["https://www.googletagmanager.com", "https://connect.facebook.net"]
-EXTRA_CONNECT = []  # ["https://*.google-analytics.com", "https://www.facebook.com"]
+# Aktives Tracking (nur nach Opt-in geladen): GA4 G-6WK6F346T0 (live seit 20.12.2026)
+EXTRA_SCRIPT = ["https://www.googletagmanager.com"]
+EXTRA_CONNECT = ["https://*.google-analytics.com", "https://*.analytics.google.com", "https://*.googletagmanager.com"]
+EXTRA_IMG = ["https://*.google-analytics.com", "https://*.googletagmanager.com"]
 
 def hashes(html):
     out = []
@@ -33,6 +34,7 @@ def policy(hs):
     p = list(BASE)
     p.insert(1, "script-src 'self' " + ' '.join(sorted(set(hs)) + EXTRA_SCRIPT))
     if EXTRA_CONNECT: p = [x + ' ' + ' '.join(EXTRA_CONNECT) if x.startswith('connect-src') else x for x in p]
+    if EXTRA_IMG: p = [x + ' ' + ' '.join(EXTRA_IMG) if x.startswith('img-src') else x for x in p]
     return '; '.join(p)
 
 def pages():
