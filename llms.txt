@@ -16,6 +16,7 @@ Diese Datei beschreibt nur öffentliche Angaben der Website https://projektex.de
 - [App Design](https://projektex.de/leistungen/apps): App Design und Entwicklung für Handy und Browser.
 - [Bewertungs-Löschservice](https://projektex.de/leistungen/bewertungs-loeschservice): Prüfung einzelner Bewertungen und Meldung bei Regelverstößen. Sachliche Kritik bleibt erlaubt.
 - [Werbeclips](https://projektex.de/leistungen/werbeclips): Werbefilme, Motion Design und Social Ads.
+- [Leadgenerierung](https://projektex.de/leistungen/leadgenerierung): Geprüfte Firmenlisten ab 250 Betrieben und Bewertungs-Signale zur Zielgruppe für die B2B-Akquise.
 - [Ads-Management](https://projektex.de/leistungen/ads-management): Betreuung von Anzeigen auf Instagram, Facebook, TikTok und Google. Das Mediabudget zahlen Auftraggeber direkt an die Plattformen.
 - [Newsletter-Marketing](https://projektex.de/leistungen/newsletter-marketing): Aufbau, Texte, Versand und Automationen.
 - [Logo Design](https://projektex.de/leistungen/logo-design): Logo und Corporate Design.
@@ -30,6 +31,15 @@ Diese Datei beschreibt nur öffentliche Angaben der Website https://projektex.de
 - [Ablauf](https://projektex.de/prozess): Nach der Anfrage ein kurzes Gespräch, danach Moodboards, anschließend Umsetzung.
 - [FAQ](https://projektex.de/faq): Häufige Fragen zu Ablauf und Leistungen.
 - [Preise](https://projektex.de/preise): Öffentliche Preisübersicht. Verbindliche Beträge stehen im jeweiligen Angebot.
+
+## Kernseiten, Branchen und Regionen
+
+- [KI-Agentur](https://projektex.de/ki-agentur): KI-Telefonassistenten, Chatbots und Prozessautomatisierung für Unternehmen.
+- [Website-Kosten](https://projektex.de/website-kosten): Überblick zu Kostenfaktoren, Paketen und Eröffnungsangebot für Firmenwebsites.
+- [Webdesign Ratingen](https://projektex.de/webdesign-ratingen): Lokale Webdesign-Agentur in Ratingen für Handwerk, Dienstleister und Mittelstand.
+- [Webdesign Düsseldorf](https://projektex.de/webdesign-duesseldorf): Webdesign, SEO und KI-Lösungen für Unternehmen in Düsseldorf und Umgebung.
+- [Branchen](https://projektex.de/branchen): Branchenbeispiele und Musterwebsites für Handwerk, Praxen, Kanzleien, Gastronomie und Dienstleister.
+- [Referenzen & Demos](https://projektex.de/referenzen/): Interaktive Referenz- und Demoprojekte von PROJEKT EX im Überblick.
 
 ## Kontakt und Anbieter
 
