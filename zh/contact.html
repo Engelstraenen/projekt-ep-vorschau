@@ -2,11 +2,11 @@
 <html lang="zh-Hans" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>联系我们：项目咨询 | PROJEKT EX</title>
+<title>联系我们：项目咨询，拉廷根（Ratingen） | PROJEKT EX</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PROJEKT EX">
 <meta property="og:locale" content="zh_CN">
@@ -41,7 +41,7 @@
 <link rel="alternate" hreflang="nl" href="https://projektex.de/nl/contact">
 <link rel="alternate" hreflang="fr" href="https://projektex.de/fr/contact">
 <link rel="alternate" hreflang="x-default" href="https://projektex.de/kontakt">
-<meta name="description" content="向PROJEKT EX咨询项目：填写表单或发邮件至 kontakt@projektex.de。周一至周日24小时可联系。可用您的语言咨询，首次咨询免费。">
+<meta name="description" content="向PROJEKT EX咨询您的网站、App或AI项目：填写联系表单，或发送邮件至 kontakt@projektex.de。周一至周日24小时可联系，首次咨询免费。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2714%27 fill=%27none%27 stroke=%27%230071E3%27 stroke-width=%273%27/%3E%3C/svg%3E">
 <style>
   :root {
@@ -155,6 +155,8 @@
   @media (max-width: 700px) { .k-photo img { aspect-ratio: 4 / 3; } .k-photo figcaption { font-size: 12.5px; right: 14px; } }
   @media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .k-photo img { animation: k-par linear both; animation-timeline: view(); } } }
   @keyframes k-par { from { transform: scale(1.12) translateY(-3%); } to { transform: scale(1.12) translateY(3%); } }
+
+.k-subh{font-size:15px;font-weight:650;letter-spacing:-.01em;color:var(--ink,#1d1d1f);margin:24px 0 8px}
 </style>
 <link rel="stylesheet" href="/assets/nav.css">
 <style>/* Kopfzeile mit Menü wie auf den Unterseiten (Funktionscheck 30.11.: Burger-Menü fehlte) */
@@ -211,11 +213,13 @@ header.top .btn.small:hover { text-decoration: none; }
   <div class="k-intro">
   <p class="kicker">PROJEKT EX / 联系</p>
   <h1 data-hw><span class="hw"><span style="--i:0">开启您的项目</span></span></h1>
+  <h2 class="k-subh">咨询流程</h2>
   <ol class="k-steps">
     <li><i>1</i><b>您给我们写信</b><span>几句话就够：目标、时间、已有的内容。</span></li>
     <li><i>2</i><b>我们简短通个电话</b><span>面对面沟通，不讲行话。之后您就知道什么适合您。</span></li>
     <li><i>3</i><b>2–3个情绪板</b><span>您选出最喜欢的，然后我们开始制作。</span></li>
   </ol>
+  <h2 class="k-subh">直接联系我们</h2>
   <div class="k-direct">
     <span class="k-faces" aria-hidden="true"><img src="/img/team/eugen-kelberer-320.webp" alt="Eugen Kelberer，PROJEKT EX" width="320" height="320"><b>P<em>H</em></b></span>
     <div>
@@ -227,7 +231,7 @@ header.top .btn.small:hover { text-decoration: none; }
   </div>
 
   <section class="legal" aria-labelledby="h-form">
-    <h2 id="h-form">用您的语言咨询</h2>
+    <h2 id="h-form">提交咨询</h2>
     <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
     <form class="contact" id="contact-form" data-i18n="{&quot;mailto_btn&quot;: &quot;通过邮件发送请求&quot;, &quot;ok&quot;: &quot;谢谢！我们已收到您的请求，通常会在两个工作日内回复。&quot;, &quot;err&quot;: &quot;发送失败。请检查填写内容，或直接发邮件至 kontakt@projektex.de。&quot;, &quot;name&quot;: &quot;请填写姓名。&quot;, &quot;email&quot;: &quot;请填写有效的邮箱地址。&quot;, &quot;nachricht&quot;: &quot;请至少写几句话（10个字符以上）。&quot;, &quot;felder&quot;: &quot;请检查标记的字段。&quot;, &quot;mailto_status&quot;: &quot;您的邮件程序将打开已填好的请求，点击发送即可。如果没有反应，请直接发邮件至 kontakt@projektex.de。&quot;}" action="/kontakt.php" method="post" accept-charset="utf-8" novalidate>
       <div class="field"><label for="f-name">姓名 <span aria-hidden="true">*</span></label>
@@ -384,7 +388,7 @@ header.top .btn.small:hover { text-decoration: none; }
         <textarea id="f-nachricht" name="nachricht" rows="6" required minlength="10" maxlength="5000" aria-describedby="e-nachricht"></textarea><span class="err" id="e-nachricht"></span></div>
       <div class="hp" aria-hidden="true"><label for="f-website">网站（请留空）</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
       <input type="hidden" name="ts" id="f-ts" value="">
-      <p class="privacy-hint">在此 GitHub Pages 预览中，表单会在您的邮件程序中打开一封已填好的邮件；只有您在那里点击发送后，请求才会发出。服务器发送功能已在 projektex.de 上配置，但此处未启用。请只填写测试数据。为了回复您，我们需要姓名、邮箱和留言；其他字段均为选填。这不代表同意接收营销信息。详见<a href="/datenschutz#kontakt">隐私政策（德语）</a>。必填项标有 *。咨询不等于下单；首次咨询免费。我们只面向企业；所有价格均为未税价，另加德国增值税（MwSt.）。下单前您会收到我们的报价和<a href="/rechtliches#agb">一般条款（德语）</a>。</p>
+      <p class="privacy-hint">为了回复您，我们需要姓名、邮箱和留言；其他字段均为选填。这不代表同意接收营销信息。详见<a href="/datenschutz#kontakt">隐私政策（德语）</a>。必填项标有 *。咨询不等于下单；首次咨询免费。我们只面向企业；所有价格均为未税价，另加德国增值税（MwSt.）。下单前您会收到我们的报价和<a href="/rechtliches#agb">一般条款（德语）</a>。</p>
       <button class="send" type="submit">发送请求</button>
     </form>
   </section>

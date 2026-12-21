@@ -124,4 +124,5 @@ if (is_array($cfg)) {
   $codes = [];
   $ok = projektex_smtp_send($cfg, $cfgTo, $cfgFrom, $email, $subject, $body, $codes);
 }
-back($ok ? 'ok=1' : 'err=send');
+if ($ok) { header('Location: /danke', true, 303); exit; }
+back('err=send');

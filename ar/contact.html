@@ -2,11 +2,11 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>اتصل بنا: اطلب مشروعك | PROJEKT EX</title>
+<title>اتصل بنا: اطلب مشروعك، راتينغن (Ratingen) | PROJEKT EX</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PROJEKT EX">
 <meta property="og:locale" content="ar_AR">
@@ -41,7 +41,7 @@
 <link rel="alternate" hreflang="nl" href="https://projektex.de/nl/contact">
 <link rel="alternate" hreflang="fr" href="https://projektex.de/fr/contact">
 <link rel="alternate" hreflang="x-default" href="https://projektex.de/kontakt">
-<meta name="description" content="اطلب مشروعك من PROJEKT EX: النموذج أو kontakt@projektex.de. متاحون طوال أيام الأسبوع، 24 ساعة. استشارة بلغتك. استشارة أولى مجانية.">
+<meta name="description" content="اطلب مشروعك من PROJEKT EX: النموذج أو kontakt@projektex.de. متاحون طوال أيام الأسبوع، 24 ساعة. استشارة أولى مجانية.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2714%27 fill=%27none%27 stroke=%27%230071E3%27 stroke-width=%273%27/%3E%3C/svg%3E">
 <style>
   :root {
@@ -155,6 +155,8 @@
   @media (max-width: 700px) { .k-photo img { aspect-ratio: 4 / 3; } .k-photo figcaption { font-size: 12.5px; right: 14px; } }
   @media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .k-photo img { animation: k-par linear both; animation-timeline: view(); } } }
   @keyframes k-par { from { transform: scale(1.12) translateY(-3%); } to { transform: scale(1.12) translateY(3%); } }
+
+.k-subh{font-size:15px;font-weight:650;letter-spacing:-.01em;color:var(--ink,#1d1d1f);margin:24px 0 8px}
 </style>
 <link rel="stylesheet" href="/assets/nav.css">
 <style>/* Kopfzeile mit Menü wie auf den Unterseiten (Funktionscheck 30.11.: Burger-Menü fehlte) */
@@ -211,11 +213,13 @@ header.top .btn.small:hover { text-decoration: none; }
   <div class="k-intro">
   <p class="kicker">PROJEKT EX / تواصل معنا</p>
   <h1 data-hw><span class="hw"><span style="--i:0">ابدأ</span></span> <span class="hw"><span style="--i:1">مشروعك</span></span></h1>
+  <h2 class="k-subh">كيف تسير عملية الطلب</h2>
   <ol class="k-steps">
     <li><i>1</i><b>تكتب لنا</b><span>تكفي بضع جمل. الهدف والمدة وما هو موجود.</span></li>
     <li><i>2</i><b>نجري مكالمة قصيرة</b><span>بشكل شخصي ودون مصطلحات معقدة. بعدها تعرف ما المناسب.</span></li>
     <li><i>3</i><b>2–3 لوحات إلهام</b><span>تختار المفضلة، ثم نبدأ التنفيذ.</span></li>
   </ol>
+  <h2 class="k-subh">تواصلوا معنا مباشرة</h2>
   <div class="k-direct">
     <span class="k-faces" aria-hidden="true"><img src="/img/team/eugen-kelberer-320.webp" alt="Eugen Kelberer، PROJEKT EX" width="320" height="320"><b>P<em>H</em></b></span>
     <div>
@@ -227,7 +231,7 @@ header.top .btn.small:hover { text-decoration: none; }
   </div>
 
   <section class="legal" aria-labelledby="h-form">
-    <h2 id="h-form">استشارة بلغتك</h2>
+    <h2 id="h-form">أرسلوا طلبكم</h2>
     <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
     <form class="contact" id="contact-form" data-i18n="{&quot;mailto_btn&quot;: &quot;إرسال الطلب بالبريد الإلكتروني&quot;, &quot;ok&quot;: &quot;شكرًا! وصلنا طلبك. نرد عادةً خلال يومي عمل.&quot;, &quot;err&quot;: &quot;لم ينجح الإرسال. يُرجى مراجعة البيانات أو الكتابة مباشرة إلى kontakt@projektex.de.&quot;, &quot;name&quot;: &quot;يُرجى إدخال اسمك.&quot;, &quot;email&quot;: &quot;يُرجى إدخال بريد إلكتروني صحيح.&quot;, &quot;nachricht&quot;: &quot;يُرجى كتابة بضع كلمات على الأقل (10 أحرف).&quot;, &quot;felder&quot;: &quot;يُرجى مراجعة الحقول المحددة.&quot;, &quot;mailto_status&quot;: &quot;يفتح برنامج البريد مع طلب جاهز. اضغط على إرسال هناك. إن لم يحدث شيء فاكتب مباشرة إلى kontakt@projektex.de.&quot;}" action="/kontakt.php" method="post" accept-charset="utf-8" novalidate>
       <div class="field"><label for="f-name">الاسم <span aria-hidden="true">*</span></label>
@@ -384,7 +388,7 @@ header.top .btn.small:hover { text-decoration: none; }
         <textarea id="f-nachricht" name="nachricht" rows="6" required minlength="10" maxlength="5000" aria-describedby="e-nachricht"></textarea><span class="err" id="e-nachricht"></span></div>
       <div class="hp" aria-hidden="true"><label for="f-website">الموقع (اتركه فارغًا)</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
       <input type="hidden" name="ts" id="f-ts" value="">
-      <p class="privacy-hint">في معاينة GitHub Pages هذه يفتح النموذج رسالة جاهزة في برنامج البريد لديك، ولا يُرسل طلبك إلا عندما ترسله من هناك. الإرسال عبر الخادم مُعدّ على projektex.de لكنه غير مفعّل هنا. يُرجى إدخال بيانات تجريبية فقط. نحتاج إلى الاسم والبريد الإلكتروني والرسالة كي نرد عليك، وباقي الحقول اختيارية. هذه ليست موافقة على التسويق. التفاصيل في <a href="/datenschutz#kontakt">سياسة الخصوصية (بالألمانية)</a>. الحقول الإلزامية عليها علامة *. الطلب ليس طلب شراء بعد، والاستشارة الأولى مجانية. عرضنا للشركات فقط، وكل الأسعار صافية دون ضريبة القيمة المضافة (MwSt.). قبل أي طلب تصلك عرض سعر مع <a href="/rechtliches#agb">الشروط العامة (بالألمانية)</a>.</p>
+      <p class="privacy-hint">نحتاج إلى الاسم والبريد الإلكتروني والرسالة كي نرد عليك، وباقي الحقول اختيارية. هذه ليست موافقة على التسويق. التفاصيل في <a href="/datenschutz#kontakt">سياسة الخصوصية (بالألمانية)</a>. الحقول الإلزامية عليها علامة *. الطلب ليس طلب شراء بعد، والاستشارة الأولى مجانية. عرضنا للشركات فقط، وكل الأسعار صافية دون ضريبة القيمة المضافة (MwSt.). قبل أي طلب تصلك عرض سعر مع <a href="/rechtliches#agb">الشروط العامة (بالألمانية)</a>.</p>
       <button class="send" type="submit">أرسل الطلب</button>
     </form>
   </section>

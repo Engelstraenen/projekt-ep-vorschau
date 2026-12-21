@@ -7,7 +7,7 @@
 (function () {
   'use strict';
   var TRACKING = {
-    ga4: '',        // z. B. 'G-XXXXXXXXXX'   -> Kategorie "analytics" (Statistik)
+    ga4: 'G-6WK6F346T0',        // z. B. 'G-XXXXXXXXXX'   -> Kategorie "analytics" (Statistik)
     googleAds: '',  // z. B. 'AW-XXXXXXXXX'   -> Kategorie "marketing"
     metaPixel: '',  // z. B. '123456789012345' -> Kategorie "marketing"
     tiktokPixel: '' // z. B. 'CXXXXXXXXXXXXXXXXXXX' -> Kategorie "marketing"
@@ -19,7 +19,7 @@
 
   // Google (GA4 + Ads) mit Consent Mode v2: Standard "denied", Freigabe nur je erteilter Kategorie.
   // gtag.js wird erst geladen, wenn mindestens eine passende Einwilligung UND eine ID vorliegt (Basic Consent Mode).
-  var gStarted = false, gConfigured = {};
+  var gStarted = false, gConfigured = {}, gLeadSent = false;
   function gtagInit() {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
@@ -47,6 +47,9 @@
     });
     if (!gStarted) { window.gtag('js', new Date()); loadScript('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ids[0])); gStarted = true; }
     ids.forEach(function (id) { if (!gConfigured[id]) { window.gtag('config', id); gConfigured[id] = true; } });
+    if (analytics && TRACKING.ga4 && !gLeadSent && location.pathname.replace(/\/+$/, '') === '/danke') {
+      window.gtag('event', 'generate_lead'); gLeadSent = true;
+    }
   }
   function startMeta(id) {
     if (window.fbq) return;
@@ -81,7 +84,7 @@
   var root = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/assets\/consent\.js.*$/, '') : '/';
 
   window.CookieConsent.run({
-    revision: 1,
+    revision: 2,
     cookie: { name: 'cc_cookie', expiresAfterDays: 182, sameSite: 'Lax' },
     guiOptions: {
       consentModal: { layout: 'box', position: 'bottom left', equalWeightButtons: true, flipButtons: false },
@@ -100,7 +103,7 @@
         de: {
           consentModal: {
             title: 'Datenschutz-Einstellungen',
-            description: 'Hier steuerst du optionale Statistik- und Werbedienste. Deren Kennungen sind in dieser Vorschau nicht aktiviert. Deine Auswahl speichert dieses Banner lokal. Hinweise zu separaten Demo-Speichern und offenen Prüfungen stehen in der Datenschutzerklärung. Du kannst deine Wahl über „Cookie-Einstellungen“ ändern.',
+            description: 'Hier steuerst du optionale Statistik- und Werbedienste. Google Analytics 4 wird erst nach deiner Einwilligung in „Statistik“ aktiviert; Werbedienste sind derzeit nicht aktiv. Deine Auswahl speichert dieses Banner lokal. Hinweise zu separaten Demo-Speichern stehen in der Datenschutzerklärung. Du kannst deine Wahl jederzeit über „Cookie-Einstellungen“ ändern.',
             acceptAllBtn: 'Alle akzeptieren',
             acceptNecessaryBtn: 'Alle ablehnen',
             showPreferencesBtn: 'Einstellungen',
