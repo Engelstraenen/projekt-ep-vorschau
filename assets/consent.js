@@ -103,7 +103,7 @@
         de: {
           consentModal: {
             title: 'Datenschutz-Einstellungen',
-            description: 'Hier steuerst du optionale Statistik- und Werbedienste. Deren Kennungen sind in dieser Vorschau nicht aktiviert. Deine Auswahl speichert dieses Banner lokal. Hinweise zu separaten Demo-Speichern und offenen Prüfungen stehen in der Datenschutzerklärung. Du kannst deine Wahl über „Cookie-Einstellungen“ ändern.',
+            description: 'Hier steuerst du optionale Statistik- und Werbedienste. Google Analytics 4 wird erst nach deiner Einwilligung in „Statistik“ aktiviert; Werbedienste sind derzeit nicht aktiv. Deine Auswahl speichert dieses Banner lokal. Hinweise zu separaten Demo-Speichern stehen in der Datenschutzerklärung. Du kannst deine Wahl jederzeit über „Cookie-Einstellungen“ ändern.',
             acceptAllBtn: 'Alle akzeptieren',
             acceptNecessaryBtn: 'Alle ablehnen',
             showPreferencesBtn: 'Einstellungen',
