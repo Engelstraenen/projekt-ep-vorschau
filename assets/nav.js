@@ -32,7 +32,7 @@
   const onScroll = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', onScroll);
-  update();
+  bar.style.transform = 'scaleX(0)';
 })();
 
 

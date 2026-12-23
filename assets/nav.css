@@ -76,3 +76,5 @@
   .mega-head p { max-width: 26ch; }
   .mega-extra a { min-height: 44px; display: flex; align-items: center; }
 }
+
+.mega:not(.open) { content-visibility: hidden; }

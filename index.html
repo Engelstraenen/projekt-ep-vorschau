@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-WiKAw3VYcWFeTVg/uVGqSDuDwgGqSnGB2aqdirv0u98=' 'sha256-i4dp0kq44hk85Vp8B5ZtwDgc+HDZM2YYtWUAx25DEPE=' 'sha256-ix+EkQSUCty6Gsdj0p12fjKOofZE1WpxXkfda/g9CKs=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-y1cNJ2gKSBJ/XO2IOHYXoz8mVC533X9dQnJnWC1M8Vc=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-ECvHPdo9OHXnCVgaAjduCipb5OSD71g795oVbMo2WKQ=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-TJIdr008zHcxe3H6Uti7GTTPsVwkf+WlMOeEHTYQWyY=' 'sha256-ix+EkQSUCty6Gsdj0p12fjKOofZE1WpxXkfda/g9CKs=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-y1cNJ2gKSBJ/XO2IOHYXoz8mVC533X9dQnJnWC1M8Vc=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>window.__errs = []; addEventListener("error", (e) => window.__errs.push(String(e.message || e.target?.src || e))); addEventListener("unhandledrejection", (e) => window.__errs.push("Promise: " + (e.reason?.message || e.reason))); { const ce = console.error; console.error = (...a) => { window.__errs.push("Konsole: " + a.join(" ").slice(0, 300)); ce.apply(console, a); }; }</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -551,6 +551,7 @@
 .seo-faq details p{margin:0 0 18px;font-size:15.5px;line-height:1.65;color:var(--ink-2,#424245)}
 
   html:not(.fx) main > section:not(#intro), footer.epf { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+  .kino[inert] { content-visibility: hidden; }
 </style>
 <link rel="stylesheet" href="/assets/nav.css">
 <link rel="preload" as="style" href="/assets/vendor/cookieconsent/cookieconsent.css" data-async-css><noscript><link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css"></noscript>
@@ -622,10 +623,15 @@
 <script>
 (function(){
   function applyCss(){
-    document.querySelectorAll('link[data-async-css]').forEach(function(l){
+    var links = [].slice.call(document.querySelectorAll('link[data-async-css]'));
+    function next(){
+      var l = links.shift();
+      if (!l) return;
       l.rel = 'stylesheet';
       l.removeAttribute('data-async-css');
-    });
+      if (links.length) requestAnimationFrame(next);
+    }
+    next();
   }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function(){ requestAnimationFrame(applyCss); }, { once: true });
@@ -983,7 +989,7 @@
     import('/assets/stage.mjs').catch(function(e){ window.__errs && window.__errs.push(String(e)); });
   }
   var sp = new URLSearchParams(location.search);
-  if (sp.has('zeige') || (location.hash && location.hash.length > 1) || scrollY > 10) {
+  if (sp.has('zeige') || (location.hash && location.hash.length > 1)) {
     bootStage();
   } else {
     ['scroll','wheel','pointermove','pointerdown','touchstart','keydown'].forEach(function(ev){
