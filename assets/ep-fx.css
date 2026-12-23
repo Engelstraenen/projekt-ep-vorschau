@@ -423,10 +423,14 @@ footer#epf { padding-top: clamp(64px, 10vw, 140px); }
 section.ch .copy > .kicker { padding-top: 28px; margin-bottom: 26px; }
 section.ch .copy > .kicker::before { height: 1px; background: color-mix(in srgb, var(--rule), transparent 20%); }
 .home .block { padding: clamp(96px, 14vh, 140px) var(--gutter); }
-#intro .eyebrow { letter-spacing: .12em; font-size: 12px; font-weight: 580; margin-bottom: 28px; }
+#intro .eyebrow { letter-spacing: .12em; font-size: 12px; font-weight: 580; }
 #intro h1 { letter-spacing: -.052em; line-height: 1.01; }
-#intro .lead { margin-top: 28px; line-height: 1.5; }
+#intro .lead { line-height: 1.5; }
 #intro .ctas { margin-top: 38px; gap: 20px; }
+@media (min-width: 861px) {
+  #intro .eyebrow { margin-bottom: 28px; }
+  #intro .lead { margin-top: 28px; }
+}
 .home h2 { letter-spacing: -.042em; }
 .home .copy > p:not(.kicker) { line-height: 1.55; }
 .home .more { margin-top: 26px; letter-spacing: -.01em; }
