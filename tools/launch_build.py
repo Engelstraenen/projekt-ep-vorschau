@@ -41,6 +41,24 @@ ROBOTS = """User-agent: *
 Allow: /
 Disallow: /kontakt.php
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://projektex.de/sitemap.xml
 """
 
