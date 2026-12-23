@@ -207,11 +207,9 @@ function fitChapters() {
     const st = s.querySelector('.sticky'), cp = s.querySelector('.copy'), cs = getComputedStyle(st);
     const padT = parseFloat(cs.paddingTop), padB = parseFloat(cs.paddingBottom);
     let need;
-    if (stacked) { // tatsächliche Bildhöhe (CSS kann das Foto unter 3:2-Vollbreite schrumpfen, damit der Link sichtbar bleibt)
-      // Mindesthöhe der Bildzeile (CSS: minmax(96px, 1fr)) statt gemessener Höhe – die gemessene wächst mit dem Kapitel mit
-      // und schaukelte die Höhe bei jedem Aufruf um 20 px hoch (Funktionscheck 30.11.: Detail-Links unter dem sichtbaren Bereich)
-      const img = s.querySelector('.dom-img');
-      need = padT + (img ? 96 + 20 : 16) + cp.offsetHeight + padB;
+    if (stacked) { // einheitliche 3:2-Bildhöhe (Bildschirmbreite − 32 px), damit kein Kapitelbild flachgedrückt wird
+      const imgH = (W - 32) * IMG_H / IMG_W;
+      need = padT + 16 + imgH + 20 + cp.offsetHeight + padB;
     }
     else if (W > 860) need = padT + 32 + cp.offsetHeight + 32; // Text neben dem Foto
     else need = 0;
@@ -744,12 +742,11 @@ else {
       let rv = 1, out = 1, iout = 1;
       if (i === c.k + 1 && c.u > 0) rv = sec === kontakt ? clamp01((c.mix - .12) / .5) : clamp01((c.mix - .3) / .62); // Schluss-Slogan steht schon, bevor das große EX die Mitte erreicht
       else if (i === c.k) {
-        // Text (--out) und Foto (--iout) bauen getrennt ab. Der Text ist weg, bevor der Text des nächsten Kapitels
-        // erscheint (ab mix .3 ≈ u .34) – sonst liegen auf dem Handy zwei Kapiteltexte übereinander.
-        // Auf dem Handy bleibt das Foto länger stehen und blendet erst aus, wenn das nächste Foto steht (u .58–.68).
+        // Text (--out) und Foto (--iout) bauen sauber ab, bevor das nächste Kapitel (ab mix .3 ≈ u .34, Foto ab u .365)
+        // einblendet – so gibt es auf dem Handy keine doppelten Überblendungen und der Schwarm bleibt beim Übergang frei sichtbar.
         const mob = mobile && sec !== manifest;
         out = pinned ? 1 - sm((c.u - (mob ? .16 : sec === manifest ? .25 : .1)) / (mob ? .16 : .22)) : 1;
-        iout = pinned ? (mob ? 1 - sm((c.u - .58) / .1) : out) : 1;
+        iout = pinned ? (mob ? 1 - sm((c.u - .18) / .17) : out) : 1;
       }
       else if (i > c.k) rv = 0;
       else out = iout = pinned ? 0 : 1;

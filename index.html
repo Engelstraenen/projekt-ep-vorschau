@@ -270,11 +270,11 @@
     header.top .btn.small { height: 34px; padding: 0 14px; font-size: 13px; }
     header.top .right { gap: 10px; }
     header.top .menu-mobile { order: 2; } /* Menü ganz rechts, Button davor */
-    .sticky { grid-template-columns: 1fr; }
-    [data-side] .sticky, [data-side="left"] .sticky { grid-template-columns: 1fr; }
+    .sticky { grid-template-columns: minmax(0, 1fr); }
+    [data-side] .sticky, [data-side="left"] .sticky { grid-template-columns: minmax(0, 1fr); }
     .sticky { align-items: end; padding-bottom: 7vh; }
     [data-side] .copy { grid-column: 1; justify-self: start; }
-    .copy { max-width: none; }
+    .copy { max-width: 100%; min-width: 0; }
     dl.chain, .tags { display: none; }
     h2 { font-size: clamp(24px, min(8vw, 4.3vh), 34px); }
     .copy > p:not(.kicker) { font-size: clamp(14px, 2.1vh, 17px); }
@@ -293,7 +293,7 @@
     .mf-index a { font-size: 14px; padding: 11px 10px 10px 0; }
     .hud { display: none; }
     .t-swarm, .t-right, .t-drop, .t-flip, .t-drift, .t-fog { filter: none; }
-    .sub { margin-top: 16px; padding-top: 12px; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 12px; }
+    .sub { margin-top: 16px; padding-top: 12px; grid-template-columns: minmax(0, 1fr); align-items: baseline; gap: 4px; }
     .sub small { grid-column: 1 / -1; }
     .sub p { display: none; }
     .t-block { translate: 0 calc((1 - var(--o)) * 24px); } /* mobil nur senkrecht – seitlicher Versatz würde die Seite verbreitern */
@@ -327,15 +327,17 @@
   [data-side="left"] .dom-img { grid-column: 1; } [data-side="right"] .dom-img { grid-column: 2; }
   section[data-dom] .copy { grid-row: 1; }
   @media (max-width: 860px) {
-    /* minmax(0,1fr): Bildzeile darf unter die 3:2-Intrinsic-Höhe schrumpfen, damit der Detail-Link im Viewport bleibt */
-    section[data-dom] .sticky { grid-template-rows: minmax(96px, 1fr) auto; }
-    section[data-dom] .dom-img { grid-column: 1; grid-row: 1; min-height: 0; aspect-ratio: auto; width: 100%; max-width: 100%; height: 100%; max-height: 100%; justify-self: center; align-self: center; }
-    section[data-dom] .copy { grid-row: 2; background: var(--bg); }
+    /* Festes 3:2-Format für alle Kapitelbilder; bei viel Text (z. B. Ads-Management) erweitert fitChapters() das Kapitel um _over px.
+       Kein opaker weißer Hintergrund auf .copy – der WebGL-Schwarm bleibt im Hintergrund durchgängig sichtbar. */
+    section[data-dom] .sticky { grid-template-rows: 1fr auto; gap: 16px; }
+    section[data-dom] .dom-img { grid-column: 1; grid-row: 1; width: min(100%, calc((100svh - 170px) * 1.5)); aspect-ratio: 3 / 2; height: auto; max-height: none; justify-self: center; align-self: center; }
+    section[data-dom] .copy { grid-row: 2; background: transparent; text-shadow: 0 0 2px #fff, 0 0 12px rgba(255,255,255,.88); }
+    [data-dark-on] section[data-dom] .copy { text-shadow: 0 0 2px var(--night), 0 0 12px rgba(22,22,25,.88); }
   }
-  /* Fotos hinter dem Schwarm (data-flock): +50 % breiter als vorher (Handy 70 % der Inhaltsbreite → ~92 % der Bildschirmbreite,
-     16 px Rand). Der Schwarm skaliert in flockPlace() mit der Bildbreite mit und bleibt oben/unten und an den Rändern sichtbar. */
+  /* Fotos hinter dem Schwarm (data-flock): einheitliche 3:2-Breite (Bildschirmbreite − 32 px), ohne Verzerrung oder Abschneiden.
+     Der Schwarm skaliert in flockPlace() mit der Bildbreite mit und bleibt rundherum und hinter der Schrift sichtbar. */
   @media (max-width: 860px) and (orientation: portrait) {
-    section[data-flock] .dom-img { --w: calc(100% + 2 * var(--gutter) - 32px); width: var(--w); max-height: 100%; justify-self: start; margin-left: calc((100% - var(--w)) / 2); } /* gleiche Breite, Höhe aber durch die Grid-Zeile begrenzt, damit der Detail-Link sichtbar bleibt */
+    section[data-flock] .dom-img { --w: calc(100% + 2 * var(--gutter) - 32px); width: var(--w); aspect-ratio: 3 / 2; height: auto; max-height: none; justify-self: start; margin-left: calc((100% - var(--w)) / 2); }
   }
   @media (max-width: 860px) and (orientation: landscape) { section[data-flock] .dom-img { width: 70%; } } /* Handy quer: wie bisher, sonst fehlt die Höhe */
   /* Desktop/Tablet quer: das Foto wächst in den äußeren Rand und bis an die Textspalte (Text bleibt frei) */
@@ -362,7 +364,7 @@
     transform: perspective(1400px) translateY(calc((1 - var(--d)) * 90px)) rotateX(calc((1 - var(--d)) * 24deg)) scale(calc(.86 + var(--d) * .14)); }
   /* Fotos hinter dem Schwarm: von Anfang an in Endgröße – nur weich einblenden und leicht anheben, kein Kippen/Zoomen
      (scale .86 → 1 und rotateX ließen das Foto während des Aufbaus sichtbar wachsen) */
-  section[data-flock] .dom-img { transform-origin: 50% 50%; transform: translateY(calc((1 - var(--d)) * 40px)); }
+  section[data-flock] .dom-img { transform-origin: 50% 50%; transform: translateY(calc((1 - var(--d)) * 24px)); }
   @media (prefers-reduced-motion: reduce) { .dom-img, section[data-flock] .dom-img { transform: none; } } /* Bewegung reduzieren: Foto nur weich einblenden, Box bleibt fest */
   @media (prefers-reduced-motion: reduce) { .copy, #intro .hero, .rv { translate: none !important; rotate: none !important; scale: none !important; filter: none !important; } }
 
