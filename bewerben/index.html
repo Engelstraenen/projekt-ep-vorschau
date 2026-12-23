@@ -2,7 +2,6 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Neue Stelle direkt beim Arbeitgeber – Alle Berufe | PROJEKT EX</title>
   <meta name="description" content="Kostenlose direkte Personalvermittlung für alle Berufe und Branchen: Ärzte, Pflege, Steuerberatung, Führung, Recht, Handwerk, Büro und Logistik. Keine Zeitarbeit.">
@@ -75,6 +74,16 @@
     footer { border-top: 1px solid var(--line); background: #fff; padding: 24px 0; font-size: 13px; color: var(--muted); }
     .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
     .foot-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .info-sec { padding: 8px 0 42px; }
+    .info-sec h2 { font-size: 24px; margin: 0 0 16px; color: var(--ink); }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .info-grid .card h3, .faq h3 { font-size: 17px; margin: 0 0 10px; color: var(--brand); }
+    .info-grid .card p, .faq p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+    .info-grid ol, .info-grid ul { margin: 0 0 10px; padding-left: 20px; color: var(--muted); font-size: 15px; }
+    .info-grid li { margin-bottom: 6px; }
+    .faq { display: grid; gap: 14px; }
+    .faq .card { padding: 20px 22px; }
+    @media (max-width: 760px) { .info-grid { grid-template-columns: 1fr; } .info-sec h2 { font-size: 21px; } }
   </style>
 </head>
 <body>
@@ -285,6 +294,82 @@
           <span class="chip">Büro &amp; Verwaltung</span>
           <span class="chip">Logistik &amp; Lager</span>
           <span class="chip">Verkauf &amp; Handel</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-sec" id="ablauf">
+      <div class="wrap">
+        <h2>Ablauf, Dauer, Voraussetzungen &amp; Leistungsumfang</h2>
+        <div class="info-grid">
+          <div class="card">
+            <h3>Ablauf in 6 Schritten</h3>
+            <ol>
+              <li>Kurzformular ausfüllen und Einwilligung geben.</li>
+              <li>Prüfung gegen offene Stellen und deren Anforderungen.</li>
+              <li>Rückmeldung zu passenden Positionen, zunächst anonym.</li>
+              <li>Weitergabe Ihres Profils erst nach Ihrer ausdrücklichen Freigabe genau dieser Firma.</li>
+              <li>Vorstellungsgespräch und Arbeitsvertrag direkt mit dem Arbeitgeber.</li>
+              <li>Nachbetreuung nach Arbeitsbeginn.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>Dauer</h3>
+            <p>Die Dauer hängt von Beruf, Region, Spezialisierung und den Rückmeldezeiten aller Beteiligten ab. Feste Zeitversprechen geben wir deshalb nicht.</p>
+            <p>Nach der Eintragung erhalten Sie zeitnah eine erste Rückmeldung mit unserer Einschätzung.</p>
+          </div>
+          <div class="card">
+            <h3>Voraussetzungen</h3>
+            <p>Sie nennen die gesuchte Tätigkeit oder Ihren Beruf, die gewünschte Region und sind für Rückfragen erreichbar.</p>
+            <p>Sie willigen ausdrücklich in die Speicherung ein. Eine Weitergabe erfolgt erst nach Ihrer Freigabe der jeweiligen Firma.</p>
+            <p>Wir vermitteln in Deutschland, Österreich und der Schweiz sowie EU-Fachkräfte für Stellen in Deutschland.</p>
+          </div>
+          <div class="card">
+            <h3>Leistungsumfang</h3>
+            <p>PROJEKT EX Jobs übernimmt: Abgleich mit den Anforderungen, Vorprüfung anhand der Muss-Kriterien, anonymes Kurzprofil, Koordination von Terminen und Rückfragen sowie die Nachbetreuung nach dem Start.</p>
+            <p>Nicht dazu gehören: Zeitarbeit oder Arbeitnehmerüberlassung, Rechts- oder Steuerberatung. Den Arbeitsvertrag schließen Arbeitgeber und Arbeitnehmer direkt miteinander.</p>
+            <p>Für Sie ist das komplett kostenlos, auch bei Minijobs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-sec" id="fragen">
+      <div class="wrap">
+        <h2>Häufige Fragen</h2>
+        <div class="faq">
+          <div class="card">
+            <h3>Kostet mich die Vermittlung etwas?</h3>
+            <p>Für Bewerber ist die Vermittlung komplett kostenlos, auch bei Minijobs. Arbeitgeber zahlen eine Erfolgsprovision von 10 % des Bruttojahresgehalts zzgl. gesetzlicher MwSt., fällig erst bei Unterzeichnung des Arbeitsvertrags, mit 14 Tagen Zahlungsziel. Es gibt keine Vorabgebühren und keine Laufzeitkosten.</p>
+          </div>
+          <div class="card">
+            <h3>Wer sieht meine Daten?</h3>
+            <p>Ihre Daten speichern wir nur mit Ihrer dokumentierten Einwilligung. Arbeitgeber erhalten zunächst nur ein anonymes Kurzprofil ohne Namen und ohne Kontaktdaten. Vollständiger Lebenslauf und Kontaktdaten gehen erst weiter, wenn der Arbeitgeber die Provisionsvereinbarung bestätigt hat und der Bewerber genau diese Firma ausdrücklich freigegeben hat.</p>
+          </div>
+          <div class="card">
+            <h3>Ist das Zeitarbeit?</h3>
+            <p>Nein. Wir vermitteln ausschließlich in direkte Festanstellung beim Arbeitgeber. Zeitarbeit oder Arbeitnehmerüberlassung bieten wir nicht an.</p>
+          </div>
+          <div class="card">
+            <h3>Wie lange dauert es, bis ich eine Stelle habe?</h3>
+            <p>Die Dauer hängt von Beruf, Region, Spezialisierung und den Rückmeldezeiten aller Beteiligten ab. Feste Zeitversprechen geben wir deshalb nicht. Nach der Eintragung erhalten Sie zeitnah eine erste Rückmeldung mit unserer Einschätzung.</p>
+          </div>
+          <div class="card">
+            <h3>Vermitteln Sie auch in meinem Beruf?</h3>
+            <p>Ja. Wir vermitteln alle Berufe und Branchen, zum Beispiel Ärzte, Pflege, Steuerberatung, Führung, Recht, Handwerk, Büro, Logistik und Verkauf.</p>
+          </div>
+          <div class="card">
+            <h3>In welchen Ländern vermitteln Sie?</h3>
+            <p>Wir vermitteln in Deutschland, Österreich und der Schweiz sowie EU-Fachkräfte für Stellen in Deutschland.</p>
+          </div>
+          <div class="card">
+            <h3>Was passiert nach meinem Arbeitsbeginn?</h3>
+            <p>Nach dem Start halten wir Kontakt: Nachbetreuung nach 1 Woche, 1 Monat und 3 Monaten. Etwaige Regelungen für die Probezeit werden individuell im Vermittlungsvertrag festgehalten.</p>
+          </div>
+          <div class="card">
+            <h3>Wie erreiche ich Sie?</h3>
+            <p>Per E-Mail an <a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a>.</p>
+          </div>
         </div>
       </div>
     </section>

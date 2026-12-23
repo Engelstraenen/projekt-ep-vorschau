@@ -2,7 +2,6 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Offene Stelle melden – Personalvermittlung für Arbeitgeber | PROJEKT EX</title>
   <meta name="description" content="Offene Stelle direkt bei PROJEKT EX melden. 10 % Erfolgsprovision vom Bruttojahresgehalt zzgl. MwSt., nur bei Einstellung, keine Zeitarbeit, alle Branchen.">
@@ -68,6 +67,16 @@
     footer { border-top: 1px solid var(--line); background: #fff; padding: 24px 0; font-size: 13px; color: var(--muted); }
     .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
     .foot-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .info-sec { padding: 8px 0 42px; }
+    .info-sec h2 { font-size: 24px; margin: 0 0 16px; color: var(--ink); }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .info-grid .card h3, .faq h3 { font-size: 17px; margin: 0 0 10px; color: var(--brand); }
+    .info-grid .card p, .faq p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+    .info-grid ol, .info-grid ul { margin: 0 0 10px; padding-left: 20px; color: var(--muted); font-size: 15px; }
+    .info-grid li { margin-bottom: 6px; }
+    .faq { display: grid; gap: 14px; }
+    .faq .card { padding: 20px 22px; }
+    @media (max-width: 760px) { .info-grid { grid-template-columns: 1fr; } .info-sec h2 { font-size: 21px; } }
   </style>
 </head>
 <body>
@@ -249,6 +258,82 @@
               <button type="submit" class="btn" id="ag-submit">Stelle unverbindlich melden</button>
             </div>
           </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-sec" id="ablauf">
+      <div class="wrap">
+        <h2>Ablauf, Dauer, Voraussetzungen &amp; Leistungsumfang</h2>
+        <div class="info-grid">
+          <div class="card">
+            <h3>Ablauf in 6 Schritten</h3>
+            <ol>
+              <li>Offene Stelle mit Muss-Kriterien unverbindlich melden.</li>
+              <li>Abgleich mit geprüften Kandidaten bzw. gezielte Suche.</li>
+              <li>Anonymes Kurzprofil passender Kandidaten.</li>
+              <li>Nach verbindlicher Provisionsvereinbarung (10 % zzgl. MwSt.) und Freigabe durch den Kandidaten: vollständiger Lebenslauf und Terminabstimmung.</li>
+              <li>Vorstellungsgespräch und direkter Arbeitsvertrag.</li>
+              <li>Rechnung erst bei Vertragsunterzeichnung (14 Tage Zahlungsziel) und Nachbetreuung nach 1 Woche, 1 Monat und 3 Monaten.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>Dauer</h3>
+            <p>Die Dauer hängt von Beruf, Region, Spezialisierung und den Rückmeldezeiten aller Beteiligten ab. Feste Zeitversprechen geben wir deshalb nicht.</p>
+            <p>Nach der Meldung Ihrer Stelle erhalten Sie zeitnah eine erste Rückmeldung mit unserer Einschätzung.</p>
+          </div>
+          <div class="card">
+            <h3>Voraussetzungen</h3>
+            <p>Sie haben eine konkrete offene Festanstellung, keine Zeitarbeit.</p>
+            <p>Sie nennen klare Muss-Kriterien und einen Gehaltsrahmen.</p>
+            <p>Sie sind bereit, die Erfolgsprovision von 10 % zu vereinbaren, bevor Sie vollständige Kandidatenprofile erhalten. Vor der Vorstellung vollständiger Profile schließen wir einen verbindlichen Vermittlungsvertrag.</p>
+            <p>Schwerpunkt ist Deutschland, Österreich und die Schweiz, dazu EU-Fachkräfte für Stellen in Deutschland.</p>
+          </div>
+          <div class="card">
+            <h3>Leistungsumfang</h3>
+            <p>PROJEKT EX Jobs übernimmt: Abgleich mit den Anforderungen, Vorprüfung anhand der Muss-Kriterien, anonymes Kurzprofil, Koordination von Terminen und Rückfragen sowie die Nachbetreuung nach dem Start.</p>
+            <p>Nicht dazu gehören: Zeitarbeit oder Arbeitnehmerüberlassung, Rechts- oder Steuerberatung. Den Arbeitsvertrag schließen Arbeitgeber und Arbeitnehmer direkt miteinander.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-sec" id="fragen">
+      <div class="wrap">
+        <h2>Häufige Fragen</h2>
+        <div class="faq">
+          <div class="card">
+            <h3>Was kostet die Vermittlung?</h3>
+            <p>Für Bewerber ist die Vermittlung komplett kostenlos, auch bei Minijobs. Arbeitgeber zahlen eine Erfolgsprovision von 10 % des Bruttojahresgehalts zzgl. gesetzlicher MwSt., fällig erst bei Unterzeichnung des Arbeitsvertrags, mit 14 Tagen Zahlungsziel. Es gibt keine Vorabgebühren und keine Laufzeitkosten.</p>
+          </div>
+          <div class="card">
+            <h3>Wann wird die Provision fällig?</h3>
+            <p>Erst bei Unterzeichnung des Arbeitsvertrags. Die Rechnung hat 14 Tage Zahlungsziel. Vorher fallen keine Kosten an.</p>
+          </div>
+          <div class="card">
+            <h3>Wann erhalten wir den vollständigen Lebenslauf?</h3>
+            <p>Ihre Daten speichern wir nur mit Ihrer dokumentierten Einwilligung. Arbeitgeber erhalten zunächst nur ein anonymes Kurzprofil ohne Namen und ohne Kontaktdaten. Vollständiger Lebenslauf und Kontaktdaten gehen erst weiter, wenn der Arbeitgeber die Provisionsvereinbarung bestätigt hat und der Bewerber genau diese Firma ausdrücklich freigegeben hat.</p>
+          </div>
+          <div class="card">
+            <h3>Ist das Arbeitnehmerüberlassung?</h3>
+            <p>Nein. Wir vermitteln ausschließlich in direkte Festanstellung beim Arbeitgeber. Zeitarbeit oder Arbeitnehmerüberlassung bieten wir nicht an.</p>
+          </div>
+          <div class="card">
+            <h3>Wie lange dauert die Besetzung?</h3>
+            <p>Die Dauer hängt von Beruf, Region, Spezialisierung und den Rückmeldezeiten aller Beteiligten ab. Feste Zeitversprechen geben wir deshalb nicht. Nach der Meldung Ihrer Stelle erhalten Sie zeitnah eine erste Rückmeldung mit unserer Einschätzung.</p>
+          </div>
+          <div class="card">
+            <h3>Für welche Berufe können wir Stellen melden?</h3>
+            <p>Ja. Wir vermitteln alle Berufe und Branchen, zum Beispiel Ärzte, Pflege, Steuerberatung, Führung, Recht, Handwerk, Büro, Logistik und Verkauf.</p>
+          </div>
+          <div class="card">
+            <h3>Was passiert in der Probezeit?</h3>
+            <p>Nach dem Start halten wir Kontakt: Nachbetreuung nach 1 Woche, 1 Monat und 3 Monaten. Etwaige Regelungen für die Probezeit werden individuell im Vermittlungsvertrag festgehalten.</p>
+          </div>
+          <div class="card">
+            <h3>Wie erreichen wir Sie?</h3>
+            <p>Per E-Mail an <a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a>.</p>
+          </div>
         </div>
       </div>
     </section>
