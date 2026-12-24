@@ -203,3 +203,82 @@ nav.links a[aria-current="page"] { opacity: 1; font-weight: 600; }
   .prozess-film-frame { padding: 4px; border-radius: 20px; }
   .prozess-film-frame video { border-radius: 16px; }
 }
+
+/* B2A Faktenblock auf Leistungsseiten (weißer PROJEKT-EX-CI-Look) */
+.b2a-facts {
+  max-width: 1120px;
+  margin: clamp(48px, 7vh, 84px) auto;
+  padding: clamp(28px, 4vw, 44px) var(--gutter);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.b2a-facts-kicker {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-bottom: 8px;
+}
+.b2a-facts h2 {
+  font-size: clamp(22px, 2.6vw, 30px);
+  line-height: 1.18;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+.b2a-facts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 32px;
+  margin: 0;
+}
+.b2a-facts-item {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.b2a-facts-item dt {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.b2a-facts-item dd {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-2);
+  margin: 0;
+}
+.b2a-facts-foot {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.b2a-facts-link {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .18s var(--ease), color .18s var(--ease);
+}
+.b2a-facts-link:hover {
+  background: var(--ink);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+@media (max-width: 720px) {
+  .b2a-facts-grid { grid-template-columns: 1fr; gap: 16px; }
+}

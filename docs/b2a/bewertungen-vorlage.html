@@ -1,0 +1,23 @@
+<!--
+  VORLAGE – INAKTIV (wird durch tools/launch_build.py NICHT live ausgespielt).
+  STRIKTE REGEL: Erst aktivieren, wenn echte, nachweisbare, vom Kunden freigegebene Bewertungen vorliegen
+  (z. B. verifizierte Google- oder ProvenExpert-Bewertungen). NIEMALS erfundene Namen, Zitate oder Sterne verwenden!
+-->
+<section class="b2a-reviews" aria-labelledby="b2a-reviews-h">
+  <p class="b2a-facts-kicker">Kundenstimmen</p>
+  <h2 id="b2a-reviews-h">Was Unternehmen über die Zusammenarbeit sagen</h2>
+  <p class="b2a-reviews-meta">
+    <strong>{{RATING_VALUE}} / 5,0</strong> auf Basis von <strong>{{REVIEW_COUNT}} verifizierten Kundenbewertungen</strong>
+    (<a href="{{QUELLE_URL}}" target="_blank" rel="noopener">{{QUELLE_NAME}}</a>).
+  </p>
+  <ul class="b2a-reviews-grid" role="list">
+    <li class="b2a-review-card">
+      <blockquote>„{{ECHTES_KUNDENZITAT}}“</blockquote>
+      <footer>
+        <strong>{{AUTOR_NAME}}</strong> · <span>{{FIRMA_ODER_BRANCHE}}</span> ·
+        <time datetime="{{YYYY-MM-DD}}">{{DATUM_DE}}</time> ·
+        <span>{{STERNE}} / 5 Sterne</span>
+      </footer>
+    </li>
+  </ul>
+</section>

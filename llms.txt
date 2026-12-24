@@ -1,6 +1,6 @@
 # PROJEKT EX
 
-> Webdesign-Agentur aus Ratingen für Websites, SEO, KI-Assistenten, Automatisierung und Design. Das Angebot richtet sich ausschließlich an Unternehmen.
+> Webdesign-Agentur aus Ratingen für Websites, SEO & AEO (KI-Sichtbarkeit), KI-Assistenten, Automatisierung und Design. Das Angebot richtet sich ausschließlich an Unternehmen (B2B). Alle Preise gelten netto zuzüglich gesetzlicher Umsatzsteuer.
 
 PROJEKT EX ist eine Marke der Engelstränen UG (haftungsbeschränkt) i. G. mit Sitz in der Gothaerstr. 31, 40880 Ratingen. Kundinnen und Kunden schreiben an kontakt@projektex.de oder rufen +49 1520 4388945 an; am Telefon antwortet ein KI-Assistent. Erreichbarkeit: Mo–So, 24 Stunden. Das Erstgespräch ist kostenlos.
 
@@ -8,29 +8,44 @@ Diese Datei beschreibt nur öffentliche Angaben der Website https://projektex.de
 
 ## Leistungen
 
-- [Websites](https://projektex.de/leistungen/websites): Firmenwebsites, Online-Shops und interaktive Websites, inklusive Domain, Hosting und Betreuung.
-- [SEO & Sichtbarkeit](https://projektex.de/leistungen/seo): Suchmaschinenoptimierung, inklusive lokaler Suche und Sichtbarkeit in Chat-Assistenten.
-- [Systeme & Dashboards](https://projektex.de/leistungen/systeme): Warenwirtschaft, Personalwirtschaft und interaktive Dashboards.
-- [Automatisierung & Chatbots](https://projektex.de/leistungen/automatisierung-chatbots): Prozessautomatisierung sowie Chat-Assistenten für Website und Team.
-- [KI-Telefonassistent](https://projektex.de/leistungen/ki-telefonassistent): Anrufe annehmen, Fragen beantworten, an das Firmentelefon weiterleiten.
+- [Websites](https://projektex.de/leistungen/websites): Firmenwebsites, Online-Shops und interaktive Websites mit CMS, inklusive Domain, Hosting, Serverumzug und Betreuung.
+- [SEO & Sichtbarkeit (inkl. AEO / KI-Sichtbarkeit)](https://projektex.de/leistungen/seo): Suchmaschinenoptimierung, lokale Suche und Sichtbarkeit in KI-Antwortsystemen (ChatGPT, Claude, Perplexity, Google AI).
+- [Systeme & Dashboards](https://projektex.de/leistungen/systeme): Warenwirtschaft, Personalwirtschaft, Live World Design (3D-Prozesswelten) und interaktive Dashboards.
+- [Automatisierung & Chatbots](https://projektex.de/leistungen/automatisierung-chatbots): Prozessautomatisierung sowie KI-Agenten für Website-Chat, WhatsApp, E-Mail und Büroabläufe.
+- [KI-Telefonassistent](https://projektex.de/leistungen/ki-telefonassistent): Anrufe rund um die Uhr annehmen, Fragen beantworten, an das Firmentelefon weiterleiten.
 - [App Design](https://projektex.de/leistungen/apps): App Design und Entwicklung für Handy und Browser.
 - [Bewertungs-Löschservice](https://projektex.de/leistungen/bewertungs-loeschservice): Prüfung einzelner Bewertungen und Meldung bei Regelverstößen. Sachliche Kritik bleibt erlaubt.
-- [Werbeclips](https://projektex.de/leistungen/werbeclips): Werbefilme, Motion Design und Social Ads.
+- [Werbeclips](https://projektex.de/leistungen/werbeclips): Werbefilme, Reels, Motion Design, Firmenpräsentationen und Social Ads.
 - [Leadgenerierung](https://projektex.de/leistungen/leadgenerierung): Geprüfte Firmenlisten ab 250 Betrieben und Bewertungs-Signale zur Zielgruppe für die B2B-Akquise.
-- [Ads-Management](https://projektex.de/leistungen/ads-management): Betreuung von Anzeigen auf Instagram, Facebook, TikTok und Google. Das Mediabudget zahlen Auftraggeber direkt an die Plattformen.
-- [Newsletter-Marketing](https://projektex.de/leistungen/newsletter-marketing): Aufbau, Texte, Versand und Automationen.
+- [Ads-Management](https://projektex.de/leistungen/ads-management): Performance-Ad-Marketing für Instagram, TikTok und Google inkl. Creatives, Funnels, Setup, Optimierung und Reporting. Das Mediabudget zahlen Auftraggeber direkt an die Plattformen.
+- [Newsletter-Marketing](https://projektex.de/leistungen/newsletter-marketing): Aufbau, Texte, Versand und Automationen (z. B. 3 Newsletter pro Woche und 1 Retargeting).
 - [Logo Design](https://projektex.de/leistungen/logo-design): Logo und Corporate Design.
-- [Print Design](https://projektex.de/leistungen/print-design): Flyer, Etiketten und Fahrzeugfolien.
-- [Merch-Produktion](https://projektex.de/leistungen/merch): Merch-Produktion.
-- [Räume & Visualisierung](https://projektex.de/leistungen/visualisierung): Visualisierung für Interior, Garten und Immobilien.
-- [Game Design](https://projektex.de/leistungen/games): Spiele entwickeln lassen.
+- [Print Design](https://projektex.de/leistungen/print-design): Flyer, Etiketten, Verpackungen und Fahrzeugfolien.
+- [Merch-Produktion](https://projektex.de/leistungen/merch): Individuelle Textil- und Merch-Produktion.
+- [Räume & Visualisierung](https://projektex.de/leistungen/visualisierung): Visualisierung für Interior, Garten, Architektur und Immobilien.
+- [Game Design](https://projektex.de/leistungen/games): Spiele und spielbare Markenerlebnisse entwickeln lassen.
 - [Individuelle Aufträge](https://projektex.de/leistungen/individuelle-auftraege): Digitale Lösungen nach Maß.
+
+## Preise und Konditionen (B2B, netto zzgl. MwSt.)
+
+Alle Beträge entsprechen der öffentlichen Preisübersicht unter [https://projektex.de/preise](https://projektex.de/preise) (verbindliche Beträge und Umfang stehen im individuellen Angebot; Bundle-Konditionen bei Kombination mehrerer Leistungen auf Anfrage):
+
+- Websites: Kennenlernpreis Website 500 € netto (One Pager, Website oder Shop mit CMS, egal welches Design); Serverumzug und Einrichtung ab 199 € netto einmalig; Optimierung bestehender Seiten auf Anfrage.
+- SEO & Sichtbarkeit: Einrichtungsgebühr 900 € netto einmalig; laufende Betreuung 300 € netto / Monat.
+- Systeme & Dashboards: Dashboard-Design ab 500 € netto; Telefon-Agent-Dashboard 500 € netto; Live World Design, Warenwirtschaftssystem und Personalwirtschaftssystem jeweils ab 1.000 € netto (Hosting und Drittanbindungen wie DHL/DATEV nach Aufwand).
+- KI-Agenten (nur im Abo, ohne Einrichtungsgebühr, 12 Monate Mindestlaufzeit, 7 Tage kostenlos und unverbindlich testen): Telefon-Agent Basic 199 € / Monat (ca. 500 Min.), Medium 299 € / Monat (ca. 1.200 Min.), Expert 449 € / Monat (ca. 2.500 Min.); WhatsApp-Agent 129 € / Monat (zzgl. Meta-Fremdgebühren); Website-Chat-Agent 129 € / Monat; E-Mail-Agent 99 € / Monat; Büro-Agent 179 € / Monat; individueller Agent auf Anfrage.
+- Apps: Kennenlernpreis App 700 € netto.
+- Bewertungs-Löschservice: 10 € netto je erfolgreich gelöschter Bewertung (keine Vorkasse, Zahlung nur bei Löschung).
+- Video / Werbeclips: Werbevideos / Reels 5 Videos 150 € netto, 10 Videos 250 € netto, 15 Videos 300 € netto; Firmenpräsentation ab 350 € netto pro Video.
+- Performance-Ad-Marketing (Mindestlaufzeit 3 Monate, Werbebudget direkt an Plattformen): Paket Klein 1.290 € / Monat (2 Creatives/Woche & Kanal), Mittel 2.490 € / Monat (4 Creatives/Woche & Kanal), Groß 3.490 € / Monat (6 Creatives/Woche & Kanal); Posting-Bot 99 € / Monat (7 Tage kostenlos testen).
+- Newsletter-Marketing: auf Anfrage (Umsatzprovision oder monatliche Pauschale).
+- Logo-Design: 90 € netto.
 
 ## Orientierung
 
-- [Ablauf](https://projektex.de/prozess): Nach der Anfrage ein kurzes Gespräch, danach Moodboards, anschließend Umsetzung.
-- [FAQ](https://projektex.de/faq): Häufige Fragen zu Ablauf und Leistungen.
-- [Preise](https://projektex.de/preise): Öffentliche Preisübersicht. Verbindliche Beträge stehen im jeweiligen Angebot.
+- [Ablauf](https://projektex.de/prozess): Nach der Anfrage ein kostenloses Erstgespräch, danach 2–3 Moodboards, anschließend Umsetzung mit persönlichem Tracking-Link bis zum Livegang.
+- [FAQ](https://projektex.de/faq): Häufige Fragen zu Ablauf, Preisen und Leistungen.
+- [Preise](https://projektex.de/preise): Vollständige öffentliche Preisübersicht (B2B, netto).
 
 ## Kernseiten, Branchen und Regionen
 
@@ -40,6 +55,19 @@ Diese Datei beschreibt nur öffentliche Angaben der Website https://projektex.de
 - [Webdesign Düsseldorf](https://projektex.de/webdesign-duesseldorf): Webdesign, SEO und KI-Lösungen für Unternehmen in Düsseldorf und Umgebung.
 - [Branchen](https://projektex.de/branchen): Branchenbeispiele und Musterwebsites für Handwerk, Praxen, Kanzleien, Gastronomie und Dienstleister.
 - [Referenzen & Demos](https://projektex.de/referenzen/): Interaktive Referenz- und Demoprojekte von PROJEKT EX im Überblick.
+
+## Sprachversionen (10 weitere Sprachen neben Deutsch)
+
+- [English](https://projektex.de/en/)
+- [Türkçe](https://projektex.de/tr/)
+- [Русский](https://projektex.de/ru/)
+- [العربية](https://projektex.de/ar/)
+- [Українська](https://projektex.de/uk/)
+- [中文](https://projektex.de/zh/)
+- [日本語](https://projektex.de/ja/)
+- [한국어](https://projektex.de/ko/)
+- [Nederlands](https://projektex.de/nl/)
+- [Français](https://projektex.de/fr/)
 
 ## Kontakt und Anbieter
 
