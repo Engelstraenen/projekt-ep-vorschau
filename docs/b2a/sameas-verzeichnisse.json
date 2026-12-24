@@ -1,0 +1,106 @@
+{
+  "_hinweis": "NICHT automatisch in index.html übernehmen. Nur tatsächlich angelegte, öffentlich erreichbare (HTTP 200) Profile aus 'vorbereitet_nach_eintragung' nach Freischaltung in das sameAs-Array von https://projektex.de/#organisation übernehmen. So finden Google und KI-Crawler niemals tote 404-Links.",
+  "_quelle": "/workspace/seo/verzeichnisse/2026-12-24_verzeichnis-paket/03-sameas-schema-vorlage.json + AEO-Check 24.12.2026",
+  "_stand": "2026-12-24",
+  "target_id": "https://projektex.de/#organisation",
+  "aktiv_verifiziert": [
+    "https://www.instagram.com/projektex.de_/",
+    "https://www.tiktok.com/@projektex"
+  ],
+  "vorbereitet_nach_eintragung": [
+    {
+      "portal": "Google Unternehmensprofil",
+      "prioritaet": "P1",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "LinkedIn Unternehmensseite",
+      "prioritaet": "P1",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Gelbe Seiten",
+      "prioritaet": "P1",
+      "eintrags_url": "https://www.gelbeseiten.de/eintragsservice/",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Das Örtliche",
+      "prioritaet": "P1",
+      "eintrags_url": "https://www.dasoertliche.de/eintragsservice/",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Das Telefonbuch",
+      "prioritaet": "P1",
+      "hinweis": "über gemeinsames Gelbe-Seiten-Formular",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "11880",
+      "prioritaet": "P2",
+      "eintrags_url": "https://firma-eintragen-kostenlos.11880.com/",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Bing Places",
+      "prioritaet": "P2",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Sortlist",
+      "prioritaet": "P2",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Clutch",
+      "prioritaet": "P2",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "ProvenExpert",
+      "prioritaet": "P2",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "WLW (Wer liefert was)",
+      "prioritaet": "P2",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Cylex",
+      "prioritaet": "P3",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Trustlocal",
+      "prioritaet": "P3",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "Yelp",
+      "prioritaet": "P3",
+      "status": "offen",
+      "url": ""
+    },
+    {
+      "portal": "GoLocal",
+      "prioritaet": "P3",
+      "status": "offen",
+      "url": ""
+    }
+  ]
+}

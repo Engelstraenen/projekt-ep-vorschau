@@ -1,0 +1,28 @@
+{
+  "_hinweis": "VORLAGE – INAKTIV. Erst dann in index.html (im Organization-Objekt https://projektex.de/#organisation) und preise.html einbinden, wenn ECHTE, öffentlich nachprüfbare Kundenbewertungen existieren und sichtbar auf derselben Seite stehen. Keine Fake-Zahlen, keine 0-Sterne-Platzhalter!",
+  "_stand": "2026-12-24",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "ECHTER_DURCHSCHNITT_Z_B_5.0",
+    "bestRating": "5",
+    "worstRating": "1",
+    "ratingCount": "ECHTE_ANZAHL_BEWERTUNGEN"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "ECHTER_KUNDENNAME"
+      },
+      "datePublished": "YYYY-MM-DD",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "reviewBody": "ECHTES_SICHTBARES_KUNDENZITAT"
+    }
+  ]
+}
