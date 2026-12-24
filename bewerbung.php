@@ -31,6 +31,7 @@ const BW_BEREICHE = [
   'fuehrung'         => 'Führung & Management',
   'recht'            => 'Recht & Kanzleien',
   'handwerk-technik' => 'Handwerk & Technik',
+  'buero-logistik-recht' => 'Büro, Logistik, Recht & mehr',
   'buero'            => 'Büro & Verwaltung',
   'logistik'         => 'Logistik & Lager',
   'verkauf'          => 'Verkauf & Handel',
