@@ -6,14 +6,14 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Website für Steuerberater in Ratingen &amp; NRW | PROJEKT EX</title>
-<meta name="description" content="Websites für Steuerkanzleien: Leistungen klar sortiert, Steuertermine, Team und Erstgespräch. Ruhiges Editorial-Design. Live-Demo FELD &amp; PARTNER.">
+<title>Website für Steuerkanzleien: ruhig, klar und seriös | PROJEKT EX</title>
+<meta name="description" content="Websites für Steuerberater und Kanzleien – ohne Techniksprache. Klar gegliedert nach Leistungen, Ansprechpartnern und dem direkten Weg zum Erstgespräch.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PROJEKT EX">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://projektex.de/branchen/website-steuerberater">
-<meta property="og:title" content="Website für Steuerberater in Ratingen &amp; NRW | PROJEKT EX">
-<meta property="og:description" content="Websites für Steuerkanzleien: Leistungen klar sortiert, Steuertermine, Team und Erstgespräch. Ruhiges Editorial-Design. Live-Demo FELD &amp; PARTNER.">
+<meta property="og:title" content="Website für Steuerkanzleien: ruhig, klar und seriös | PROJEKT EX">
+<meta property="og:description" content="Websites für Steuerberater und Kanzleien – ohne Techniksprache. Klar gegliedert nach Leistungen, Ansprechpartnern und dem direkten Weg zum Erstgespräch.">
 <meta property="og:image" content="https://projektex.de/assets/og/websites.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,10 +29,347 @@
 <link rel="stylesheet" href="/assets/themen.css">
 <link rel="stylesheet" href="/assets/liquid-glass.css">
 <link rel="stylesheet" href="/assets/branchen.css">
-<link rel="stylesheet" href="/assets/branchen.css">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://projektex.de/branchen/website-steuerberater#webpage", "url": "https://projektex.de/branchen/website-steuerberater", "name": "Website für Steuerberater in Ratingen & NRW | PROJEKT EX", "description": "Websites für Steuerkanzleien: Leistungen klar sortiert, Steuertermine, Team und Erstgespräch. Ruhiges Editorial-Design. Live-Demo FELD & PARTNER.", "inLanguage": "de-DE", "isPartOf": {"@id": "https://projektex.de/#website"}, "about": {"@type": "Service", "serviceType": "Webdesign für Steuerkanzlei", "provider": {"@id": "https://projektex.de/#organization"}, "areaServed": "DE"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://projektex.de/"}, {"@type": "ListItem", "position": 2, "name": "Branchen", "item": "https://projektex.de/branchen"}, {"@type": "ListItem", "position": 3, "name": "Steuerkanzlei", "item": "https://projektex.de/branchen/website-steuerberater"}]}]</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Website für Steuerkanzlei?","acceptedAnswer":{"@type":"Answer","text":"Schreibt uns ein paar Sätze zu eurem Betrieb. Im kostenlosen Erstgespräch zeigen wir euch, was für eure Branche sinnvoll ist."}}]}</script>
-<link rel="stylesheet" href="/assets/i18n.css">
+<style>
+.sb-page {
+  background: #ffffff;
+  color: #1d1d1f;
+}
+.sb-wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 48px);
+}
+.sb-hero {
+  padding: clamp(32px, 5vw, 64px) 0 clamp(44px, 6vw, 76px);
+  border-bottom: 1px solid #e5e5ea;
+}
+.sb-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0071e3;
+  margin: 0 0 18px;
+}
+.sb-kicker::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: #0071e3;
+}
+.sb-hero h1 {
+  font-size: clamp(34px, 5.2vw, 60px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+  color: #1d1d1f;
+  max-width: 18ch;
+  margin: 0 0 22px;
+}
+.sb-lead {
+  font-size: clamp(18px, 2vw, 21px);
+  line-height: 1.55;
+  color: #424245;
+  max-width: 58ch;
+  margin: 0 0 32px;
+}
+.sb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+.sb-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 26px;
+  background: #1d1d1f;
+  color: #ffffff;
+  border: 1px solid #1d1d1f;
+  border-radius: 3px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+.sb-btn-primary:hover,
+.sb-btn-primary:focus-visible {
+  background: #0071e3;
+  border-color: #0071e3;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+.sb-link-quiet {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 4px;
+  color: #1d1d1f;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid #1d1d1f;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+.sb-link-quiet:hover,
+.sb-link-quiet:focus-visible {
+  color: #0071e3;
+  border-bottom-color: #0071e3;
+}
+.sb-sec {
+  padding: clamp(48px, 6.5vw, 88px) 0;
+  border-bottom: 1px solid #e5e5ea;
+}
+.sb-sec-tint {
+  background: #f5f5f7;
+}
+.sb-sec-head {
+  max-width: 64ch;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+.sb-sec-head h2 {
+  font-size: clamp(26px, 3.4vw, 40px);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 12px;
+}
+.sb-sec-head p {
+  font-size: 17px;
+  line-height: 1.55;
+  color: #515154;
+  margin: 0;
+}
+.sb-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.sb-card {
+  background: #ffffff;
+  border: 1px solid #e5e5ea;
+  border-top: 2px solid #1d1d1f;
+  border-radius: 2px;
+  padding: 28px 26px;
+}
+.sb-num {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #0071e3;
+  margin-bottom: 12px;
+}
+.sb-card h3 {
+  font-size: 20px;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 10px;
+}
+.sb-card p {
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: #424245;
+  margin: 0;
+}
+.sb-video-box {
+  background: #ffffff;
+  border: 1px solid #d2d2d7;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.sb-video-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 12px 18px;
+  background: #f5f5f7;
+  border-bottom: 1px solid #e5e5ea;
+  font-size: 13px;
+  color: #424245;
+}
+.sb-video-tag {
+  font-weight: 600;
+  color: #1d1d1f;
+  letter-spacing: 0.02em;
+}
+.sb-video-frame {
+  background: #0d193a;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+}
+.sb-video-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #0d193a;
+}
+.sb-video-caption {
+  margin: 0;
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #424245;
+  background: #ffffff;
+  border-top: 1px solid #e5e5ea;
+}
+.sb-video-caption strong {
+  color: #1d1d1f;
+}
+.sb-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sb-steps li {
+  border-top: 1px solid #d2d2d7;
+  padding-top: 20px;
+}
+.sb-steps h3 {
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 10px;
+}
+.sb-steps p {
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: #424245;
+  margin: 0;
+}
+.sb-offer {
+  background: #f5f5f7;
+  border: 1px solid #d2d2d7;
+  border-left: 4px solid #0071e3;
+  border-radius: 2px;
+  padding: clamp(28px, 4vw, 44px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px 40px;
+  align-items: center;
+}
+.sb-offer-kicker {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0071e3;
+  margin: 0 0 10px;
+}
+.sb-offer h2 {
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: #1d1d1f;
+  margin: 0 0 12px;
+}
+.sb-offer-price {
+  font-size: clamp(20px, 2.2vw, 24px);
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 10px;
+}
+.sb-offer p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #424245;
+  max-width: 58ch;
+  margin: 0;
+}
+.sb-demo-note {
+  margin-top: 28px;
+  padding: 18px 22px;
+  background: #ffffff;
+  border: 1px solid #e5e5ea;
+  border-radius: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
+}
+.sb-demo-note p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #515154;
+}
+.sb-demo-note strong {
+  color: #1d1d1f;
+}
+.sb-demo-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0071e3;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 113, 227, 0.35);
+  padding-bottom: 2px;
+  white-space: nowrap;
+}
+.sb-demo-link:hover,
+.sb-demo-link:focus-visible {
+  border-bottom-color: #0071e3;
+}
+.sb-cta {
+  padding: clamp(56px, 7vw, 96px) 0;
+  background: #ffffff;
+}
+.sb-cta-inner {
+  max-width: 660px;
+}
+.sb-cta h2 {
+  font-size: clamp(28px, 3.6vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 14px;
+}
+.sb-cta p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #424245;
+  margin: 0 0 28px;
+}
+.sb-cta-contact {
+  margin: 22px 0 0 !important;
+  font-size: 15px !important;
+  color: #515154 !important;
+}
+.sb-cta-contact a {
+  color: #1d1d1f;
+  text-decoration: none;
+  border-bottom: 1px solid #d2d2d7;
+}
+.sb-cta-contact a:hover {
+  color: #0071e3;
+  border-bottom-color: #0071e3;
+}
+@media (max-width: 860px) {
+  .sb-grid-3,
+  .sb-steps,
+  .sb-offer {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://projektex.de/branchen/website-steuerberater#webpage", "url": "https://projektex.de/branchen/website-steuerberater", "name": "Website für Steuerkanzleien: ruhig, klar und seriös | PROJEKT EX", "description": "Websites für Steuerberater und Kanzleien – ohne Techniksprache. Klar gegliedert nach Leistungen, Ansprechpartnern und dem direkten Weg zum Erstgespräch.", "inLanguage": "de-DE", "isPartOf": {"@id": "https://projektex.de/#website"}, "about": {"@type": "Service", "serviceType": "Websites für Steuerkanzleien", "provider": {"@id": "https://projektex.de/#organization"}, "areaServed": "DE"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://projektex.de/"}, {"@type": "ListItem", "position": 2, "name": "Branchen", "item": "https://projektex.de/branchen"}, {"@type": "ListItem", "position": 3, "name": "Steuerkanzlei", "item": "https://projektex.de/branchen/website-steuerberater"}]}]</script>
 </head>
 <body>
 <a class="skip" href="#main">Direkt zum Inhalt</a>
@@ -63,22 +400,130 @@
     </div>
     <nav class="mega-extra" aria-label="Weitere Seiten"><a href="/#finder">Potenzialfinder</a><a href="/prozess">Prozess</a><a href="/branchen">Branchen</a><a href="/faq">FAQ</a><a href="/#kontakt">Projekt starten</a><a href="/preise">Preise</a></nav>
   </div>
-<main id="main">
-  <nav class="crumbs" aria-label="Brotkrumen"><a href="/">Start</a> / <a href="/branchen">Branchen</a> / <span aria-current="page">Website für Steuerkanzleien</span></nav>
-  <section class="hero page-hero solo sc-hero th-hero">
-    <div>
-      <p class="kicker"><span></span><span>Branchen · Steuerberatung</span></p>
-      <h1 data-hw><span class="hw"><span style="--i:0">Website</span></span> <span class="hw"><span style="--i:1">für</span></span> <span class="hw"><span style="--i:2">Steuer­kanzleien:</span></span> <span class="hw"><span style="--i:3">ruhig,</span></span> <span class="hw"><span style="--i:4">klar,</span></span> <span class="hw"><span style="--i:5">vertrauens­würdig</span></span></h1>
-      <p class="lead">PROJEKT EX baut Websites für Steuerberater und Kanzleien, die Leistungen verständlich sortieren, das Team zeigen und Mandanten unkompliziert zum Erstgespräch führen.</p>
+<main id="main" class="sb-page">
+  <div class="sb-wrap">
+    <nav class="crumbs" aria-label="Brotkrumen"><a href="/">Start</a> / <a href="/branchen">Branchen</a> / <span aria-current="page">Website für Steuerkanzleien</span></nav>
+  </div>
+
+  <section class="sb-hero" aria-labelledby="sb-h1">
+    <div class="sb-wrap">
+      <p class="sb-kicker">Branchen · Steuerberatung</p>
+      <h1 id="sb-h1">Ihre Kanzlei. Ruhig, klar und seriös im Netz.</h1>
+      <p class="sb-lead">Wer eine Steuerberatung sucht, schaut vorher auf die Website. Dort soll sofort klar sein, wer Sie sind, wobei Sie helfen und wie man Sie erreicht.</p>
+      <div class="sb-actions">
+        <a class="sb-btn-primary" href="/kontakt">Kostenloses Erstgespräch anfragen <span aria-hidden="true">→</span></a>
+        <a class="sb-link-quiet" href="#beispielvideo">Beispielvideo ansehen <span aria-hidden="true">↓</span></a>
+      </div>
     </div>
   </section>
-  <section class="block bx-sec-refs" aria-labelledby="bx-b-h"><div class="bx-gh"><h2 id="bx-b-h">Beispiel aus dieser Branche</h2><p>Klicken für die große Ansicht, dann die Website live ausprobieren.</p></div><ul class="bx-grid" role="list"><li class="bx-card"><a class="bx-link" href="/referenzen/feld/" target="_blank" rel="noopener" data-bx-name="FELD &amp; PARTNER" data-bx-label="Steuerkanzlei" data-bx-kurz="Steuerkanzlei im ruhigen Editorial-Stil, mit Steuerterminen und Erstgespräch." data-bx-badge="Musterseite" data-bx-bild="/img/websites/feld-poster-960.webp" data-bx-branche="website-steuerberater"><span class="bx-img" aria-hidden="true"><img src="/img/websites/feld-poster-960.webp" alt="Startseite von FELD &amp; PARTNER" width="960" height="600" loading="lazy" decoding="async"></span><span class="bx-t"><b>FELD &amp; PARTNER</b><small>Steuerkanzlei</small></span><span class="bx-badge bx-demo">Musterseite</span></a></li></ul></section>
-<!--inhalt-start-->
-  <section class="block lp" aria-labelledby="lp-h1"><div class="split"><h2 id="lp-h1">Was eine Website für Steuerkanzlei leisten muss</h2><div><p>Mandanten suchen eine Kanzlei, der sie vertrauen. Die Website wirkt deshalb ruhig und klar, zeigt Fachgebiete, Ansprechpartner und den Weg zum Erstgespräch.</p><p>Steuertermine, Checklisten und ein einfaches Formular machen die Seite auch für bestehende Mandanten nützlich. Ein Ratgeberbereich verbessert die Sichtbarkeit bei Google.</p></div></div></section>
-  <section class="block lp" aria-labelledby="lp-h2"><div class="wrap"><h2 id="lp-h2">Die Bausteine</h2><div class="cards n3"><article class="card"><h3>Leistungen im Überblick</h3><p>Privat, Unternehmen, Gründung: jede Zielgruppe findet ihren Bereich.</p></article><article class="card"><h3>Team mit Fachgebieten</h3><p>Ansprechpartner mit Titel und Schwerpunkt.</p></article><article class="card"><h3>Erstgespräch anfragen</h3><p>Kurzes Formular statt langer Telefonschleife.</p></article></div></div></section>
-<!--inhalt-ende-->
-  <section class="cta-band"><h2>Website für Steuerkanzlei?</h2><p class="lp-cta-text">Schreibt uns ein paar Sätze zu eurem Betrieb. Im kostenlosen Erstgespräch zeigen wir euch, was für eure Branche sinnvoll ist.</p><div class="ctas"><a class="btn" href="/kontakt">Kostenloses Erstgespräch anfragen</a></div><p class="lp-cta-kontakt"><a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a> · <a href="tel:+4915204388945">+49 1520 4388945</a> · Mo–So, 24 Stunden erreichbar</p></section>
-<dialog class="bx-dlg" id="bx-dlg" aria-labelledby="bx-dlg-h"><div class="bx-dlg-in"><button class="bx-x" type="button" aria-label="Schließen">×</button><span class="bx-dlg-img"><img alt="Vorschau der gewählten Website" width="960" height="600"></span><div class="bx-dlg-t"><p class="bx-dlg-k"><span class="bx-badge"></span><span class="bx-dlg-l"></span></p><h2 id="bx-dlg-h"></h2><p class="bx-dlg-p"></p><p class="bx-acts"><a class="btn" target="_blank" rel="noopener">Website öffnen ↗</a><a class="bx-sec">Zur Branchenseite</a></p></div></div></dialog>
+
+  <section class="sb-sec sb-sec-tint" aria-labelledby="sb-mandanten-h">
+    <div class="sb-wrap">
+      <div class="sb-sec-head">
+        <h2 id="sb-mandanten-h">Was neue Mandanten als Erstes wissen wollen</h2>
+        <p>Eine gute Website für eine Steuerkanzlei erklärt keine Technik, sondern gibt Interessenten auf einen Blick Orientierung und Vertrauen.</p>
+      </div>
+      <div class="sb-grid-3">
+        <article class="sb-card">
+          <span class="sb-num">01</span>
+          <h3>Wobei Sie helfen.</h3>
+          <p>Ihre Leistungen in normalen Worten, getrennt nach Privatpersonen, Unternehmen und Gründern.</p>
+        </article>
+        <article class="sb-card">
+          <span class="sb-num">02</span>
+          <h3>Wer sie betreut.</h3>
+          <p>Die Menschen in Ihrer Kanzlei mit Namen, Foto und Schwerpunkt.</p>
+        </article>
+        <article class="sb-card">
+          <span class="sb-num">03</span>
+          <h3>Wie der erste Kontakt läuft.</h3>
+          <p>Ein kurzes Formular oder ein Anruf, ohne Umwege.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sb-sec" id="beispielvideo" aria-labelledby="sb-video-h">
+    <div class="sb-wrap">
+      <div class="sb-sec-head">
+        <h2 id="sb-video-h">So kann ein kurzer Auftritt für eine Steuerkanzlei aussehen</h2>
+        <p>Ein ruhiger Eindruck in 25 Sekunden – Start per Klick, Ton wird erst bei Wiedergabe abgespielt.</p>
+      </div>
+      <figure class="sb-video-box" style="margin:0">
+        <div class="sb-video-bar">
+          <span class="sb-video-tag">Beispielvideo – erfundene Kanzlei, kein Kundenprojekt</span>
+          <span>16:9 · 25 Sekunden · Start per Klick</span>
+        </div>
+        <div class="sb-video-frame">
+          <video controls preload="metadata" playsinline poster="/img/branchen/steuerberater-beispielvideo-v2-poster.webp" width="1920" height="1080" aria-label="Beispielvideo für eine erfundene Steuerkanzlei, kein Kundenprojekt">
+            <source src="/video/branchen/steuerberater-beispielvideo-v2.mp4" type="video/mp4">
+            Ihr Browser unterstützt die Videowiedergabe leider nicht.
+          </video>
+        </div>
+        <figcaption class="sb-video-caption"><strong>Beispielvideo – erfundene Kanzlei, kein Kundenprojekt.</strong> Alle gezeigten Namen und Angaben dienen ausschließlich als Muster.</figcaption>
+      </figure>
+
+      <aside class="sb-demo-note" aria-label="Weitere Musteransicht">
+        <p><strong>Weitere Musterseite (fiktive Kanzlei, kein Kundenprojekt):</strong> „FELD &amp; PARTNER“ zeigt ergänzend eine gestaltete Beispielansicht mit Steuerterminen.</p>
+        <a class="sb-demo-link" href="/referenzen/feld/" target="_blank" rel="noopener">Musterseite ansehen ↗</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sb-sec sb-sec-tint" aria-labelledby="sb-ablauf-h">
+    <div class="sb-wrap">
+      <div class="sb-sec-head">
+        <h2 id="sb-ablauf-h">Von Ihrem ersten Satz bis zur fertigen Website</h2>
+        <p>Ein ruhiger Ablauf ohne Fachchinesisch – Sie behalten in jedem Schritt den Überblick.</p>
+      </div>
+      <ol class="sb-steps">
+        <li>
+          <span class="sb-num">Schritt 01</span>
+          <h3>Sie erzählen uns kurz, was Ihre Kanzlei ausmacht.</h3>
+          <p>Im kostenlosen Erstgespräch klären wir, welche Mandanten Sie ansprechen und was auf Ihrer Website wichtig ist. Danach erhalten Sie ein klares Angebot.</p>
+        </li>
+        <li>
+          <span class="sb-num">Schritt 02</span>
+          <h3>Wir zeigen Ihnen einen Entwurf, den Sie in Ruhe ansehen können.</h3>
+          <p>Sie prüfen Struktur, Texte und Gestaltung ganz ohne Zeitdruck und sagen uns, was noch angepasst werden soll.</p>
+        </li>
+        <li>
+          <span class="sb-num">Schritt 03</span>
+          <h3>Nach Ihren Änderungen geht die Seite online.</h3>
+          <p>Wir setzen Ihre Rückmeldungen um und schalten Ihre Kanzlei-Website erst nach Ihrer ausdrücklichen Freigabe frei.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sb-sec" aria-labelledby="sb-preis-h">
+    <div class="sb-wrap">
+      <div class="sb-offer">
+        <div>
+          <p class="sb-offer-kicker">Befristetes Angebot</p>
+          <h2 id="sb-preis-h">Eröffnungsangebot bis 31.12.2026</h2>
+          <p class="sb-offer-price">Website pauschal 500 € netto.</p>
+          <p>Bis zum Jahresende sammeln wir Referenzen. Deshalb liegt der Preis im Dezember bewusst niedriger: Im Januar stehen bei vielen Betrieben ohnehin viele Zahlungen an.</p>
+        </div>
+        <div>
+          <a class="sb-btn-primary" href="/kontakt">Erstgespräch anfragen <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sb-cta" aria-labelledby="sb-cta-h">
+    <div class="sb-wrap">
+      <div class="sb-cta-inner">
+        <h2 id="sb-cta-h">Passt das zu Ihrer Kanzlei?</h2>
+        <p>Schreiben Sie uns ein paar Sätze zu Ihrer Kanzlei. Im kostenlosen Erstgespräch schauen wir gemeinsam, was für Sie sinnvoll ist.</p>
+        <div class="sb-actions">
+          <a class="sb-btn-primary" href="/kontakt">Kostenloses Erstgespräch anfragen <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="sb-cta-contact"><a href="mailto:kontakt@projektex.de">kontakt@projektex.de</a> · <a href="tel:+4915204388945">+49 1520 4388945</a> · Mo–So, 24 Stunden erreichbar</p>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="epf" id="epf" role="contentinfo">
   <div class="epf-cta">
