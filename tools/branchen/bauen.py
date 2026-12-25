@@ -93,7 +93,7 @@ def hero(kicker, h1, lead):
 def karte(ref, pre, mit_branche=True):
     r = REFS[ref]; b = br_of(ref)
     bh = (pre + 'branchen/website-' + b['slug'] + '.html') if (b and mit_branche) else ''
-    img = pre + r['bild']; href = pre + r['href']
+    img = pre + r['bild']; href = r['href'] if re.match(r'https?://', r['href']) else pre + r['href']
     ph = ' is-phone' if '-480' in r['bild'] else ''
     attrs = ' data-bx-name="%s" data-bx-label="%s" data-bx-kurz="%s" data-bx-badge="%s" data-bx-bild="%s"%s' % (
         E(r['name']), E(r['label']), E(r['kurz']), E(BADGE[r['art']]), E(img), (' data-bx-branche="' + E(bh) + '"') if bh else '')

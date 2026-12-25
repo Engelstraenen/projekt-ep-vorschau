@@ -48,6 +48,11 @@
       "text": "Umzugsunternehmen: Festpreis-Anfrage in wenigen Minuten statt Besichtigungstermin."
     },
     {
+      "id": "logistik",
+      "name": "Logistik und Spedition",
+      "text": "Speditionen und Logistik: Land, See und Luft auf einer Strecke, mit Lager und Frachtanfrage."
+    },
+    {
       "id": "immobilien",
       "name": "Immobilien",
       "text": "Neubau und Vermarktung: Wohnungen erleben, bevor sie stehen."
@@ -441,6 +446,54 @@
       "href": "referenzen/tennisclub/minimal/",
       "bild": "img/websites/tennisclub-minimal-960.webp",
       "kurz": "Dieselbe Tennisclub-Website als ruhige, minimalistische Fassung ohne Film."
+    },
+    "lademeter-schwarm-technik": {
+      "name": "Lademeter · Schwarm · Technik",
+      "label": "Spedition · Technik",
+      "art": "demo",
+      "href": "https://engelstraenen.github.io/lademeter-schwarm-site/",
+      "bild": "img/websites/lademeter-schwarm-technik-960.webp",
+      "kurz": "Spedition für Land, See und Luft: rote Container bilden einen Schwarm. Die Technik-Fassung mit Bewegung."
+    },
+    "lademeter-schwarm-minimal": {
+      "name": "Lademeter · Schwarm · Minimal",
+      "label": "Spedition · Minimal",
+      "art": "demo",
+      "href": "https://engelstraenen.github.io/lademeter-schwarm-site/minimal/",
+      "bild": "img/websites/lademeter-schwarm-minimal-960.webp",
+      "kurz": "Dieselbe Schwarm-Seite von Lademeter Spedition als ruhige Minimal-Fassung."
+    },
+    "lademeter-weltrad-technik": {
+      "name": "Lademeter · Weltrad · Technik",
+      "label": "Spedition · Technik",
+      "art": "demo",
+      "href": "https://engelstraenen.github.io/lademeter-weltrad-site/",
+      "bild": "img/websites/lademeter-weltrad-technik-960.webp",
+      "kurz": "Straße, Meer und Himmel auf einem Weltrad. Die Technik-Fassung lässt sich drehen."
+    },
+    "lademeter-weltrad-minimal": {
+      "name": "Lademeter · Weltrad · Minimal",
+      "label": "Spedition · Minimal",
+      "art": "demo",
+      "href": "https://engelstraenen.github.io/lademeter-weltrad-site/minimal/",
+      "bild": "img/websites/lademeter-weltrad-minimal-960.webp",
+      "kurz": "Dieselbe Weltrad-Seite von Lademeter Spedition als ruhige Minimal-Fassung."
+    },
+    "lademeter-kiste-technik": {
+      "name": "Lademeter · Eine Kiste · Technik",
+      "label": "Spedition · Technik",
+      "art": "demo",
+      "href": "https://engelstraenen.github.io/lademeter-kiste-site/",
+      "bild": "img/websites/lademeter-kiste-technik-960.webp",
+      "kurz": "Eine Kiste begleitet die Fracht von Lkw über Schiff bis Flugzeug. Die Technik-Fassung zum Scrollen."
+    },
+    "lademeter-kiste-minimal": {
+      "name": "Lademeter · Eine Kiste · Minimal",
+      "label": "Spedition · Minimal",
+      "art": "demo",
+      "href": "https://engelstraenen.github.io/lademeter-kiste-site/minimal/",
+      "bild": "img/websites/lademeter-kiste-minimal-960.webp",
+      "kurz": "Dieselbe Kisten-Seite von Lademeter Spedition als ruhige Minimal-Fassung."
     }
   },
   "shops_apps": [
@@ -1177,6 +1230,41 @@
         [
           "Extras verständlich",
           "Halteverbot, Möbellift, Einpackservice: was es ist und wann es sich lohnt."
+        ]
+      ]
+    },
+    {
+      "slug": "spedition",
+      "gruppe": "logistik",
+      "name": "Spedition und Logistik",
+      "refs": [
+        "lademeter-schwarm-technik",
+        "lademeter-schwarm-minimal",
+        "lademeter-weltrad-technik",
+        "lademeter-weltrad-minimal",
+        "lademeter-kiste-technik",
+        "lademeter-kiste-minimal"
+      ],
+      "title": "Website für Speditionen und Logistik | PROJEKT EX",
+      "meta": "Websites für Speditionen und Logistik: Land, See und Luft, Lager und Frachtanfrage. Drei Musterseiten von Lademeter Spedition, jeweils als Technik- und Minimal-Fassung.",
+      "h1": "Website für Speditionen: Land, See und Luft zeigen",
+      "lead": "PROJEKT EX baut Websites für Speditionen und Logistik, auf denen Auftraggeber Land, See und Luft, das Lager und die Frachtanfrage schnell finden.",
+      "text": [
+        "Wer eine Spedition sucht, will sehen, ob Land, See und Luft zusammenpassen, wo gelagert wird und wie eine Fracht angefragt wird. Die Website muss diese Strecke klar zeigen, statt nur ein Kontaktformular anzubieten.",
+        "Drei Musterseiten von Lademeter Spedition zeigen denselben Betrieb in verschiedenen Bildideen: Schwarm, Weltrad und Eine Kiste. Jede gibt es als Technik-Fassung mit Bewegung und als ruhige Minimal-Fassung."
+      ],
+      "bausteine": [
+        [
+          "Land, See und Luft",
+          "Die Verkehrsarten als eigene Bereiche, damit Auftraggeber ihre Strecke wiederfinden."
+        ],
+        [
+          "Lager und Disposition",
+          "Lager, Laufzeiten und ein Ansprechpartner für die ganze Strecke."
+        ],
+        [
+          "Fracht anfragen",
+          "Ein klarer Weg zur Anfrage, ohne Umweg über allgemeine Kontaktseiten."
         ]
       ]
     },
