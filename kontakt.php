@@ -42,10 +42,13 @@ $origin = $_SERVER['HTTP_ORIGIN'] ?? ($_SERVER['HTTP_REFERER'] ?? '');
 $host = parse_url($origin, PHP_URL_HOST) ?: '';
 if (!in_array($host, HOSTS, true)) back('err=origin');
 
-// Honeypot und Zeitfalle: Bots bekommen eine neutrale Erfolgsmeldung
-if (field('website') !== '') back('ok=1');
+// Honeypot und Zeitfalle: Die Anfrage wird nicht versendet, aber auch nicht mehr als
+// angekommen gemeldet. Stattdessen eine ehrliche Meldung mit Ausweg per E-Mail (err=blocked).
+// Grund: Das Feld "website" kann auch durch Browser-Autofill gefüllt sein, der Zeitstempel
+// fehlt ohne JavaScript, und ein lange offener Tab ist älter als 24 Stunden.
+if (field('website') !== '') back('err=blocked');
 $ts = (int)field('ts');
-if ($ts <= 0 || (time() - $ts) < MIN_SECS || (time() - $ts) > 86400) back('ok=1');
+if ($ts <= 0 || (time() - $ts) < MIN_SECS || (time() - $ts) > 86400) back('err=blocked');
 
 // Rate-Limit: gehashte IP, Datei außerhalb des Web-Roots, wenn möglich
 $dir = rtrim(sys_get_temp_dir(), '/') . '/ep-ratelimit';
@@ -100,7 +103,7 @@ if ($name === '' || mb_strlen($firma) < 2 || mb_strlen($nachricht) < 10) back('e
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) back('err=email');
 $einzeilig = $name . $email . $firma . $branche . $kanaele . $region . $ziel . $haken . $leistungen . $material . $zeitpunkt . $entscheidet . $sonstBranche . $sonstKanaele . $sonstRegion . $sonstZiel . $sonstHaken . $sonstLeistungen . $sonstMaterial . $sonstZeitpunkt . $sonstEntscheidet;
 if (preg_match('/[\r\n]/', $einzeilig)) back('err=input');
-if (preg_match_all('~https?://~i', $nachricht) > 3) back('ok=1');
+if (preg_match_all('~https?://~i', $nachricht) > 3) back('err=blocked'); // mehr als 3 Links: nicht versendet, ehrliche Meldung
 
 $betreff = $leistungen !== '' ? explode(', ', $leistungen)[0] : 'Allgemein';
 $subject = '=?UTF-8?B?' . base64_encode('Anfrage über projektex.de: ' . $betreff) . '?=';
