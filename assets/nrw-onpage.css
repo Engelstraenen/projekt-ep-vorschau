@@ -1,0 +1,41 @@
+/* WS-34: NRW-On-Page-Bloecke (Kundenprojekte, Team, Auf einen Blick). Weisser CI-Look, feine Trennlinien. */
+.nrw-kunden .nrw-lead, .nrw-team .nrw-lead { color: #3A3A3C; font-size: 19px; line-height: 1.5; margin: 0 0 18px; }
+.nrw-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.2vw, 16px); }
+.nrw-card { min-width: 0; }
+.nrw-link { display: flex; flex-direction: column; height: 100%; color: var(--ink); background: #fff; border: 1px solid #D2D2D7; border-radius: 14px; overflow: hidden; position: relative; text-decoration: none; transition: border-color .2s ease; }
+.nrw-link:hover { text-decoration: none; border-color: #86868B; }
+.nrw-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.nrw-img { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #F5F5F7; border-bottom: 1px solid #E5E5EA; }
+.nrw-img img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.nrw-t { display: flex; flex-direction: column; gap: 2px; padding: 11px 13px 13px; }
+.nrw-t b { font-size: 15px; font-weight: 650; letter-spacing: -.015em; line-height: 1.2; }
+.nrw-t small { font-size: 13px; color: var(--ink-2, #6e6e73); line-height: 1.3; }
+.nrw-badge { position: absolute; top: 9px; left: 9px; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 4px; background: var(--ink, #1d1d1f); color: #fff; }
+.nrw-sep { margin: 22px 0 0; padding-top: 14px; border-top: 1px solid #D2D2D7; font-size: 15.5px; color: var(--ink-2, #6e6e73); }
+.nrw-sep b { color: var(--ink, #1d1d1f); font-weight: 600; }
+.nrw-more { margin: 18px 0 0; font-size: 16px; }
+.nrw-more a, .nrw-team .nrw-more a { color: var(--blue-ink, #0066CC); text-decoration: underline; text-underline-offset: 3px; }
+.nrw-people { list-style: none; margin: 0; padding: 0; border-top: 1px solid #D2D2D7; }
+.nrw-people li { display: grid; grid-template-columns: 64px 1fr; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #D2D2D7; }
+.nrw-face { width: 64px; height: 64px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: #F5F5F7; }
+.nrw-face img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.nrw-face span { font-size: 20px; font-weight: 650; letter-spacing: -.04em; color: #1D1D1F; }
+.nrw-face span b { color: #0071E3; font-weight: 650; }
+.nrw-face--mono { background: #1D1D1F; }
+.nrw-face--mono span { color: #F5F5F7; }
+.nrw-people h3 { font-size: 17px; font-weight: 650; letter-spacing: -.015em; margin: 0; }
+.nrw-people p { font-size: 15px; color: var(--ink-2, #6e6e73); margin: 2px 0 0; }
+.nrw-blick ul { list-style: none; margin: 4px 0 0; padding: 0; border-top: 1px solid #D2D2D7; }
+.nrw-blick li { padding: 12px 0; border-bottom: 1px solid #D2D2D7; color: #3A3A3C; font-size: 17px; line-height: 1.5; }
+.nrw-blick li b { color: var(--ink, #1d1d1f); }
+.nrw-cmp .lp-table { margin-top: 8px; }
+.nrw-cmp .lp-table th[scope="col"]:last-child, .nrw-cmp .lp-table td:last-child { font-weight: 600; color: var(--ink, #1d1d1f); }
+.nrw-cmp-note { margin-top: 16px; }
+body:not(.home) .st-steps.nrw-steps5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 860px) {
+  .nrw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .nrw-t { padding: 9px 10px 11px; }
+  .nrw-t b { font-size: 14px; }
+  .nrw-t small { font-size: 12px; }
+  body:not(.home) .st-steps.nrw-steps5 { grid-template-columns: 1fr; }
+}
