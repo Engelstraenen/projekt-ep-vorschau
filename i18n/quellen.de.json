@@ -464,7 +464,7 @@
   "s461": "noch unklar",
   "s462": "Nachricht",
   "s463": "Website (bitte leer lassen)",
-  "s464": "In dieser GitHub-Pages-Vorschau öffnet das Formular eine vorbereitete E-Mail in Ihrem Mailprogramm; erst dortiges Senden übermittelt Ihre Anfrage. Auf projektex.de ist eine serverseitige Übermittlung vorbereitet, aber hier nicht aktiv. Bitte nur Testdaten eingeben. Name, E-Mail und Nachricht werden für eine gewünschte Antwort benötigt; optionale Angaben sind freiwillig. Dies ist keine Werbeeinwilligung. Mehr dazu in der",
+  "s464": "Name, E-Mail und Nachricht werden für eine gewünschte Antwort benötigt; optionale Angaben sind freiwillig. Dies ist keine Werbeeinwilligung. Mehr dazu in der",
   "s465": "Datenschutzerklärung",
   "s466": ". Pflichtfelder sind mit * markiert. Eine Anfrage ist noch kein Auftrag; das Erstgespräch ist kostenlos. Unser Angebot richtet sich ausschließlich an Unternehmen; alle Preise sind netto zuzüglich der gesetzlichen Umsatzsteuer. Vor dem Auftrag erhaltet ihr unser Angebot mit den",
   "s467": "Anfrage senden",
@@ -492,7 +492,7 @@
   "home_h1": "<h1>Webdesign-Agentur <span class=\"blue\">aus Ratingen.</span> Websites und KI für Unternehmen.</h1>",
   "home_lead": "<p class=\"lead\">Wir machen Ideen sichtbar und auffindbar: mit Werbeclips, Logo Design, Print, Merch und SEO. Und erlebbar als Websites, Apps, Dashboards und Abläufe, die von selbst laufen. Mehr zur <a href=\"/webdesign-ratingen\">Webdesign-Agentur in Ratingen</a>.</p>",
   "kontakt_h1": "<h1 data-hw><span class=\"hw\"><span style=\"--i:0\">Projekt</span></span> <span class=\"hw\"><span style=\"--i:1\">starten.</span></span> <span class=\"mute\"><span class=\"hw\"><span style=\"--i:2\">Erzähl</span></span> <span class=\"hw\"><span style=\"--i:3\">uns,</span></span> <span class=\"hw\"><span style=\"--i:4\">worum</span></span> <span class=\"hw\"><span style=\"--i:5\">es</span></span> <span class=\"hw\"><span style=\"--i:6\">geht.</span></span></span></h1>",
-  "privacy_hint": "<p class=\"privacy-hint\">In dieser GitHub-Pages-Vorschau öffnet das Formular eine vorbereitete E-Mail in Ihrem Mailprogramm; erst dortiges Senden übermittelt Ihre Anfrage. Auf projektex.de ist eine serverseitige Übermittlung vorbereitet, aber hier nicht aktiv. Bitte nur Testdaten eingeben. Name, E-Mail und Nachricht werden für eine gewünschte Antwort benötigt; optionale Angaben sind freiwillig. Dies ist keine Werbeeinwilligung. Mehr dazu in der <a href=\"/datenschutz#kontakt\">Datenschutzerklärung</a>. Pflichtfelder sind mit * markiert. Eine Anfrage ist noch kein Auftrag; das Erstgespräch ist kostenlos. Unser Angebot richtet sich ausschließlich an Unternehmen; alle Preise sind netto zuzüglich der gesetzlichen Umsatzsteuer. Vor dem Auftrag erhaltet ihr unser Angebot mit den <a href=\"/rechtliches#agb\">AGB</a>.</p>",
+  "privacy_hint": "<p class=\"privacy-hint\">Name, E-Mail und Nachricht werden für eine gewünschte Antwort benötigt; optionale Angaben sind freiwillig. Dies ist keine Werbeeinwilligung. Mehr dazu in der <a href=\"/datenschutz#kontakt\">Datenschutzerklärung</a>. Pflichtfelder sind mit * markiert. Eine Anfrage ist noch kein Auftrag; das Erstgespräch ist kostenlos. Unser Angebot richtet sich ausschließlich an Unternehmen; alle Preise sind netto zuzüglich der gesetzlichen Umsatzsteuer. Vor dem Auftrag erhaltet ihr unser Angebot mit den <a href=\"/rechtliches#agb\">AGB</a>.</p>",
   "preise_h1": "<h1>Alles im Überblick.<br>Bis ins Detail.</h1>"
  },
  "skript": {

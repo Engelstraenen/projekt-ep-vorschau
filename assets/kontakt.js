@@ -52,6 +52,7 @@
   if (prof && ta && !ta.value) ta.value = 'Google-Profil: ' + prof.slice(0, 300) + '\n\nDiese Bewertungen möchten wir prüfen lassen (mit Grund):\n';
   if (q.get('ok') === '1') status.textContent = 'Danke! Deine Anfrage ist angekommen. Wir melden uns in der Regel innerhalb von zwei Werktagen.';
   if (q.get('err')) status.textContent = 'Das hat leider nicht geklappt. Bitte prüfe die Angaben oder schreib direkt an kontakt@projektex.de.';
+  if (q.get('err') === 'blocked') status.textContent = 'Ihre Nachricht wurde aus Sicherheitsgründen nicht über das Formular übertragen und ist nicht bei uns angekommen. Bitte schreiben Sie uns direkt an kontakt@projektex.de.';
   var msgs = {
     name: 'Bitte gib deinen Namen an.',
     email: 'Bitte gib eine gültige E-Mail-Adresse an.',
