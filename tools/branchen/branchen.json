@@ -448,12 +448,13 @@
       "kurz": "Dieselbe Tennisclub-Website als ruhige, minimalistische Fassung ohne Film."
     },
     "lademeter-schwarm-technik": {
-      "name": "Lademeter · Schwarm · Technik",
-      "label": "Spedition · Technik",
+      "name": "Lademeter · Schwarm",
+      "label": "Spedition · Technik & Minimal",
       "art": "demo",
-      "href": "https://engelstraenen.github.io/lademeter-schwarm-site/",
+      "href": "demo/?p=lademeter-schwarm",
       "bild": "img/websites/lademeter-schwarm-technik-960.webp",
-      "kurz": "Spedition für Land, See und Luft: rote Container bilden einen Schwarm. Die Technik-Fassung mit Bewegung."
+      "kurz": "Spedition für Land, See und Luft: rote Container bilden einen Schwarm. Mit Schalter zwischen Technik-Fassung mit Bewegung und ruhiger Minimal-Fassung.",
+      "viewer": true
     },
     "lademeter-schwarm-minimal": {
       "name": "Lademeter · Schwarm · Minimal",
@@ -464,12 +465,13 @@
       "kurz": "Dieselbe Schwarm-Seite von Lademeter Spedition als ruhige Minimal-Fassung."
     },
     "lademeter-weltrad-technik": {
-      "name": "Lademeter · Weltrad · Technik",
-      "label": "Spedition · Technik",
+      "name": "Lademeter · Weltrad",
+      "label": "Spedition · Technik & Minimal",
       "art": "demo",
-      "href": "https://engelstraenen.github.io/lademeter-weltrad-site/",
+      "href": "demo/?p=lademeter-weltrad",
       "bild": "img/websites/lademeter-weltrad-technik-960.webp",
-      "kurz": "Straße, Meer und Himmel auf einem Weltrad. Die Technik-Fassung lässt sich drehen."
+      "kurz": "Straße, Meer und Himmel auf einem Weltrad. Mit Schalter zwischen Technik-Fassung zum Drehen und ruhiger Minimal-Fassung.",
+      "viewer": true
     },
     "lademeter-weltrad-minimal": {
       "name": "Lademeter · Weltrad · Minimal",
@@ -480,12 +482,13 @@
       "kurz": "Dieselbe Weltrad-Seite von Lademeter Spedition als ruhige Minimal-Fassung."
     },
     "lademeter-kiste-technik": {
-      "name": "Lademeter · Eine Kiste · Technik",
-      "label": "Spedition · Technik",
+      "name": "Lademeter · Eine Kiste",
+      "label": "Spedition · Technik & Minimal",
       "art": "demo",
-      "href": "https://engelstraenen.github.io/lademeter-kiste-site/",
+      "href": "demo/?p=lademeter-kiste",
       "bild": "img/websites/lademeter-kiste-technik-960.webp",
-      "kurz": "Eine Kiste begleitet die Fracht von Lkw über Schiff bis Flugzeug. Die Technik-Fassung zum Scrollen."
+      "kurz": "Eine Kiste begleitet die Fracht von Lkw über Schiff bis Flugzeug. Mit Schalter zwischen Technik-Fassung zum Scrollen und ruhiger Minimal-Fassung.",
+      "viewer": true
     },
     "lademeter-kiste-minimal": {
       "name": "Lademeter · Eine Kiste · Minimal",
@@ -1239,11 +1242,8 @@
       "name": "Spedition und Logistik",
       "refs": [
         "lademeter-schwarm-technik",
-        "lademeter-schwarm-minimal",
         "lademeter-weltrad-technik",
-        "lademeter-weltrad-minimal",
-        "lademeter-kiste-technik",
-        "lademeter-kiste-minimal"
+        "lademeter-kiste-technik"
       ],
       "title": "Website für Speditionen und Logistik | PROJEKT EX",
       "meta": "Websites für Speditionen und Logistik: Land, See und Luft, Lager und Frachtanfrage. Drei Musterseiten von Lademeter Spedition, jeweils als Technik- und Minimal-Fassung.",

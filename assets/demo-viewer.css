@@ -1,0 +1,72 @@
+/* Zentrale Vollbild-Ansicht für Website-Demos mit Technik-/Minimal-Schalter (WS-36). Farben wie assets/sub.css. */
+:root {
+  --bg: #FFFFFF; --bg-2: #F5F5F7; --ink: #1D1D1F; --ink-2: #6E6E73; --line: #D2D2D7;
+  --blue: #0071E3; --blue-ink: #0066CC;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Segoe UI", Inter, Arial, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --bar-h: 48px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body.dv { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; background: var(--bg); color: var(--ink);
+  font-family: var(--font); font-size: 14px; letter-spacing: -.006em; -webkit-font-smoothing: antialiased; }
+
+/* Top-Leiste: eigene Zeile, verdeckt nichts von der Demo darunter */
+.dv-bar { flex: 0 0 auto; height: calc(var(--bar-h) + env(safe-area-inset-top, 0px)); padding: env(safe-area-inset-top, 0px) max(12px, env(safe-area-inset-right, 0px)) 0 max(12px, env(safe-area-inset-left, 0px));
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px;
+  background: var(--bg); border-bottom: 1px solid var(--line); position: relative; z-index: 2; }
+.dv-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.dv-back { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 10px; border: 1px solid var(--line); border-radius: 5px;
+  color: var(--ink); font-weight: 550; white-space: nowrap; text-decoration: none; background: var(--bg); transition: border-color .15s var(--ease), background .15s var(--ease); }
+.dv-back:hover { border-color: var(--ink); background: var(--bg-2); text-decoration: none; }
+.dv-sep { width: 1px; height: 20px; background: var(--line); flex: 0 0 auto; }
+.dv-name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* Segment-Schalter: eckig-präzise, kein Pill */
+.dv-seg { display: inline-flex; padding: 2px; gap: 2px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); }
+.dv-seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; font-weight: 600;
+  height: 30px; min-width: 76px; padding: 0 14px; border-radius: 4px; cursor: pointer; transition: background .15s var(--ease), color .15s var(--ease); }
+.dv-seg button:hover { color: var(--ink); }
+.dv-seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.dv-seg button:focus-visible, .dv-back:focus-visible, .dv-direct:focus-visible, .dv-missing-a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+.dv-right { display: flex; justify-content: flex-end; min-width: 0; }
+.dv-direct { display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 8px; border-radius: 5px; color: var(--ink-2); font-weight: 550; white-space: nowrap; text-decoration: none; }
+.dv-direct:hover { color: var(--ink); text-decoration: none; background: var(--bg-2); }
+
+/* Bühne: nimmt exakt den Rest des Viewports ein */
+.dv-stage { flex: 1 1 auto; position: relative; min-height: 0; width: 100%; background: var(--bg-2); }
+.dv-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: #fff; opacity: 0; pointer-events: none; transition: opacity .18s var(--ease); }
+.dv-frame.is-on { opacity: 1; pointer-events: auto; }
+/* Nicht per display:none verstecken: vorab geladene Fassungen sollen fertig gerendert sein (sonst kurz leer auf dem Handy) */
+.dv-frame:not(.is-on) { visibility: hidden; }
+
+.dv-load { position: absolute; top: 0; left: 0; right: 0; height: 2px; overflow: hidden; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 3; }
+.dv-load.is-on { opacity: 1; }
+.dv-load span { display: block; height: 100%; width: 40%; background: var(--blue); animation: dv-slide 1s var(--ease) infinite; }
+@keyframes dv-slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+.dv-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.dv-missing { position: absolute; inset: 0; display: grid; align-content: center; justify-items: start; gap: 10px; padding: 24px clamp(20px, 6vw, 96px); background: var(--bg); }
+.dv-missing[hidden] { display: none; }
+.dv-missing-k { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.dv-missing h1 { font-size: clamp(28px, 4vw, 44px); letter-spacing: -.03em; line-height: 1.1; }
+.dv-missing p { color: var(--ink-2); max-width: 52ch; }
+.dv-missing-a { display: inline-flex; align-items: center; height: 40px; padding: 0 16px; margin-top: 8px; border-radius: 5px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; }
+.dv-missing-a:hover { text-decoration: none; background: #000; }
+
+@media (max-width: 720px) {
+  :root { --bar-h: 46px; }
+  .dv-bar { gap: 8px; padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(8px, env(safe-area-inset-right, 0px)); }
+  .dv-name, .dv-sep { display: none; }
+  .dv-seg button { min-width: 68px; padding: 0 10px; }
+}
+@media (max-width: 400px) {
+  .dv-direct-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .dv-direct { font-size: 18px; padding: 0 6px; }
+  .dv-seg button { min-width: 62px; padding: 0 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dv-frame, .dv-seg button, .dv-back { transition: none; }
+  .dv-load span { animation: none; width: 100%; }
+}
