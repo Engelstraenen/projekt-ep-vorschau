@@ -55,57 +55,75 @@
   else document.addEventListener('DOMContentLoaded', mount);
 })();
 
-// WS-37: Handy-Anrufleiste unter der Kopfzeile (nur Mobil bis 860 px).
-// Telefonnummer und KI-Hinweis werden aus dem vorhandenen Fußbereich der Seite übernommen.
+// WS-37 V2.1: kompakte Anruf-Kachel unten rechts (nur Mobil bis 860 px, erscheint nach kurzem Scrollen).
+// Ausgeblendet, solange der Cookie-Banner sichtbar oder das mobile Menü offen ist. Ersetzt die Anrufleiste aus PR #109.
+// Telefonnummer wird aus dem Fußbereich der Seite übernommen.
 (() => {
   const header = document.querySelector('header.top');
-  if (!header || document.querySelector('.px-callbar')) return;
+  if (!header) return;
   const mq = matchMedia('(max-width: 860px)');
   const LABEL = { de: 'Anrufen', en: 'Call', fr: 'Appeler', nl: 'Bellen', tr: 'Ara', ru: 'Позвонить', uk: 'Подзвонити', ar: 'اتصال', ja: '電話する', ko: '전화하기', zh: '致电' };
-  let bar = null;
-  const build = () => {
-    if (bar || !mq.matches) return;
-    const src = document.querySelector('a[href^="tel:"]');
+  const KI_SHORT = { de: 'KI-Assistent', en: 'AI assistant', fr: 'Assistant IA', nl: 'AI-assistent', tr: 'YZ asistanı', ru: 'ИИ-ассистент', uk: 'ШІ-асистент', ar: 'مساعد الذكاء الاصطناعي', ja: 'AIアシスタント', ko: 'AI 어시스턴트', zh: 'AI 助手' };
+  const lang = (document.documentElement.lang || 'de').slice(0, 2).toLowerCase();
+  const label = LABEL[lang] || LABEL.de;
+  const ICON = (s) => '<svg class="px2-ico" viewBox="0 0 24 24" width="' + s + '" height="' + s + '" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.2l1.6 4-1.9 1.2a11 11 0 0 0 6.8 6.8l1.2-1.9 4 1.6v2.2c0 1.1-.9 2-2 2A15.5 15.5 0 0 1 4.6 5.5c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+  let mounted = false;
+  let cleanups = [];
+  let tile = null;
+
+  function mountV21() {
+    if (document.querySelector('.px2-tile')) return;
+    const src = document.querySelector('.epf-phone a[href^="tel:"]') || [...document.querySelectorAll('a[href^="tel:"]')].find((a) => !a.closest('.px2-tile') && /^\+?[\d\s]+$/.test(a.textContent.trim()));
     const tel = src ? src.getAttribute('href') : 'tel:+4915204388945';
-    const number = src && src.textContent.trim() ? src.textContent.trim() : '+49 1520 4388945';
+    const rawNum = src ? src.textContent.trim() : '';
+    const number = /^\+?[\d\s]+$/.test(rawNum) ? rawNum : '+49 1520 4388945';
     const hintEl = document.querySelector('.wa-ki');
-    const lang = (document.documentElement.lang || 'de').slice(0, 2).toLowerCase();
     const hint = hintEl && hintEl.textContent.trim() ? hintEl.textContent.trim() : 'Hier antwortet unser KI-Assistent';
-    const label = LABEL[lang] || LABEL.de;
-    bar = document.createElement('div');
-    bar.className = 'px-callbar';
-    bar.setAttribute('role', 'region');
-    bar.setAttribute('aria-label', label);
-    const a = document.createElement('a');
-    a.className = 'px-callbar-link';
+    const a = el('a', 'px2-tile');
     a.href = tel;
-    a.setAttribute('aria-describedby', 'px-callbar-ki');
-    a.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.2l1.6 4-1.9 1.2a11 11 0 0 0 6.8 6.8l1.2-1.9 4 1.6v2.2c0 1.1-.9 2-2 2A15.5 15.5 0 0 1 4.6 5.5c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
-    const l = document.createElement('span'); l.className = 'px-callbar-label'; l.textContent = label;
-    const sep = document.createElement('span'); sep.className = 'px-callbar-sep'; sep.setAttribute('aria-hidden', 'true');
-    const n = document.createElement('span'); n.className = 'px-callbar-num'; n.textContent = number; n.dir = 'ltr';
-    a.append(l, sep, n);
-    const k = document.createElement('small'); k.className = 'px-callbar-ki'; k.id = 'px-callbar-ki'; k.textContent = hint;
-    bar.append(a, k);
-    header.insertAdjacentElement('afterend', bar);
-    if (getComputedStyle(header).position === 'fixed') bar.classList.add('px-callbar--fixed-hdr');
-    document.documentElement.classList.add('px-has-callbar');
-    measure();
+    a.setAttribute('aria-label', label + ' ' + number + '. ' + hint);
+    a.setAttribute('aria-describedby', 'px2-tile-ki');
+    a.insertAdjacentHTML('beforeend', ICON(18));
+    const txt = el('span', 'px2-tile-txt');
+    const ki = el('small', 'px2-tile-ki', KI_SHORT[lang] || KI_SHORT.de); ki.id = 'px2-tile-ki';
+    txt.append(el('span', 'px2-tile-main', label), ki);
+    a.appendChild(txt);
+    document.body.appendChild(a);
+    tile = a;
+    const mega = document.getElementById('mega');
+    const update = () => {
+      const cookieOpen = document.documentElement.classList.contains('show--consent') || document.documentElement.classList.contains('show--preferences');
+      const menuOpen = !!(mega && mega.classList.contains('open'));
+      const scrolled = (window.scrollY || window.pageYOffset || 0) >= 120;
+      a.classList.toggle('show', mq.matches && scrolled && !cookieOpen && !menuOpen);
+    };
+    addEventListener('scroll', update, { passive: true });
+    const mo1 = new MutationObserver(update);
+    mo1.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+    cleanups.push(() => mo1.disconnect());
+    if (mega) {
+      const mo2 = new MutationObserver(update);
+      mo2.observe(mega, { attributes: true, attributeFilter: ['class'] });
+      cleanups.push(() => mo2.disconnect());
+    }
+    update();
+    const t = setTimeout(update, 800);
+    cleanups.push(() => clearTimeout(t));
+    cleanups.push(() => { removeEventListener('scroll', update); a.remove(); tile = null; });
+  }
+
+  const mount = () => {
+    if (mounted || !mq.matches) return;
+    mounted = true;
+    mountV21();
   };
-  const measure = () => {
-    if (!bar) return;
-    const r = header.getBoundingClientRect();
-    // Höhe der Kopfzeile inkl. eventueller Rahmen
-    document.documentElement.style.setProperty('--px-hdr-h', Math.round(header.offsetHeight) + 'px');
-    document.documentElement.style.setProperty('--px-callbar-h', bar.offsetHeight + 'px');
+  const unmount = () => {
+    if (!mounted || mq.matches) return;
+    while (cleanups.length) cleanups.pop()();
+    mounted = false;
   };
-  const remove = () => {
-    if (!bar || mq.matches) return;
-    bar.remove(); bar = null;
-    document.documentElement.classList.remove('px-has-callbar');
-  };
-  build();
-  mq.addEventListener('change', () => { build(); remove(); measure(); });
-  addEventListener('resize', measure, { passive: true });
-  addEventListener('load', measure);
+  mount();
+  mq.addEventListener('change', () => { mount(); unmount(); });
 })();
