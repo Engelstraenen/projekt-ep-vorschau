@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI-Zeitersparnis- &amp; Workshop-Check für KMU | AI Academy</title>
+<meta name="description" content="Kostenloser KI-Zeitersparnis-Check für KMU: Branche, Teamgröße und Büro-Zeitfresser wählen und sofort das passende Workshop-Format erhalten.">
+<link rel="canonical" href="https://projektex.de/ki/zeitersparnis-check.html">
+<meta name="robots" content="index,follow">
+<style>
+:root{--p:#0f2a4a;--a:#1f8a8a;--a2:#f2a541;--h:#f4f7fa;--t:#1d2733;--g:#5b6b7c;--r:14px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--t);background:#fff;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:var(--p);color:#fff;padding:14px 0}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.marke{font-weight:700;letter-spacing:.3px}
+.marke span{color:var(--a2)}
+header.top nav a{color:#dbe6f1;text-decoration:none;margin-left:16px;font-size:.95rem}
+.hero{background:linear-gradient(135deg,var(--p),#17456f 60%,var(--a));color:#fff;padding:56px 0 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.2;margin:0 0 14px}
+.hero p{font-size:1.1rem;max-width:760px;opacity:.95}
+.btn{display:inline-block;background:var(--a2);color:#1d2733;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin-top:10px}
+.btn.sek{background:transparent;color:#fff;border:2px solid #fff;margin-left:8px}
+section{padding:40px 0}
+section.hell{background:var(--h)}
+h2{color:var(--p);font-size:1.6rem;margin:0 0 18px}
+h3{color:var(--p);margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.karte{background:#fff;border:1px solid #e3e9ef;border-radius:var(--r);padding:20px;box-shadow:0 2px 8px rgba(15,42,74,.05)}
+.karte .nutzen{display:inline-block;margin-top:8px;background:#e6f4f4;color:#136666;border-radius:999px;padding:3px 12px;font-size:.88rem;font-weight:600}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+ul.checks{list-style:none;padding:0}
+ul.checks li{padding-left:30px;position:relative;margin:8px 0}
+ul.checks li:before{content:"✓";position:absolute;left:0;top:0;color:var(--a);font-weight:700}
+.hinweis{border-left:4px solid var(--a2);background:#fff8ec;padding:12px 16px;border-radius:8px;color:#4a3b1e}
+details{background:#fff;border:1px solid #e3e9ef;border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer;color:var(--p)}
+.cta{background:var(--p);color:#fff;border-radius:var(--r);padding:32px;text-align:center}
+.cta h2{color:#fff}
+footer{background:#0b1f38;color:#b9c6d4;padding:26px 0;font-size:.9rem;margin-top:20px}
+footer a{color:#dbe6f1}
+.klein{font-size:.88rem;color:var(--g)}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #dde4ea;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--h);color:var(--p)}
+@media (max-width:720px){.zwei{grid-template-columns:1fr}.hero{padding:40px 0 34px}.btn.sek{margin-left:0}}
+@media print{
+  header.top nav,.btn,.no-print{display:none!important}
+  body{font-size:11pt}
+  .hero{background:#fff!important;color:#000!important;padding:10px 0}
+  .karte,details{box-shadow:none;break-inside:avoid}
+  a{color:#000;text-decoration:none}
+}
+
+.check-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
+.feld{margin-bottom:18px}
+.feld label.kopf{display:block;font-weight:700;color:var(--p);margin-bottom:6px}
+select,input[type=range]{width:100%}
+select{padding:10px 12px;border:1px solid #cfd8e3;border-radius:10px;font-size:1rem;background:#fff;color:var(--t)}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #dde4ea;border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--a)}
+.opt input{margin-top:4px;accent-color:var(--a)}
+.erg{position:sticky;top:16px;background:var(--p);color:#fff;border-radius:var(--r);padding:24px}
+.erg h2,.erg h3{color:#fff}
+.zahl{font-size:2.2rem;font-weight:800;color:var(--a2);line-height:1.1;margin:8px 0}
+.box-innen{background:rgba(255,255,255,.08);border-radius:10px;padding:14px;margin:14px 0}
+.erg .btn{width:100%;text-align:center;border:none;cursor:pointer;font-size:1rem}
+.erg .btn.sek{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);margin-left:0;margin-top:8px}
+.erg .klein{color:#dbe6f1}
+.pill-val{display:inline-block;background:#e6f4f4;color:#136666;border-radius:999px;padding:2px 10px;font-weight:700;margin-left:6px}
+@media (max-width:860px){.check-grid{grid-template-columns:1fr}.erg{position:static}}
+</style>
+</head>
+<body class="">
+<header class="top"><div class="wrap"><div class="marke">PROJEKT EX <span>· AI Academy</span></div><nav><a href="index.html">Alle Branchen</a><a href="https://projektex.de">projektex.de</a></nav></div></header>
+<div class="hero"><div class="wrap">
+<p class="klein" style="color:#dbe6f1">PROJEKT EX – AI Academy · Kostenloser Selbst-Check (100 % lokal im Browser)</p>
+<h1>KI-Zeitersparnis- &amp; Workshop-Check für KMU</h1>
+<p>Wählen Sie Branche, Teamgröße und Ihre größten Büro-Zeitfresser. Sie sehen sofort einen realistischen Orientierungswert und das passende Workshop-Format – ohne Anmeldung, ohne Tracking.</p>
+</div></div>
+
+<section><div class="wrap check-grid">
+<div class="karte">
+<h2>1. Ihre Situation im Betrieb</h2>
+
+<div class="feld">
+  <label class="kopf" for="branche">Branche</label>
+  <select id="branche"><option value="Handwerk" data-slug="ki-im-handwerk">Handwerk</option><option value="Steuerberatung" data-slug="ki-in-der-steuerberatung">Steuerberatung</option><option value="Immobilien" data-slug="ki-fuer-immobilienmakler">Immobilien</option><option value="E-Commerce &amp; Handel" data-slug="ki-im-e-commerce-handel">E-Commerce &amp; Handel</option><option value="Dienstleister &amp; Agenturen" data-slug="ki-fuer-dienstleister-agenturen">Dienstleister &amp; Agenturen</option><option value="Gastronomie &amp; Hotellerie" data-slug="ki-in-der-gastronomie-hotellerie">Gastronomie &amp; Hotellerie</option><option value="Arzt- und Zahnarztpraxen" data-slug="ki-in-der-arztpraxis">Arzt- und Zahnarztpraxen</option><option value="Bau, Architektur &amp; Ingenieurbüros" data-slug="ki-in-bau-und-architektur">Bau, Architektur &amp; Ingenieurbüros</option><option value="Sonstiges KMU" data-slug="">Sonstiges KMU / Mittelstand</option></select>
+</div>
+
+<div class="feld">
+  <label class="kopf" for="team">Mitarbeitende mit Büro-/Organisationsanteil: <span class="pill-val" id="teamVal">5 Personen</span></label>
+  <input id="team" type="range" min="1" max="30" value="5">
+</div>
+
+<div class="feld">
+  <label class="kopf">Wo verliert Ihr Team heute die meiste Zeit? (Mehrfachauswahl)</label>
+  <div class="opts" id="aufgaben">
+    <label class="opt"><input type="checkbox" value="35" data-name="Angebote &amp; Leistungsbeschreibungen" checked><span><strong>Angebote &amp; Leistungsbeschreibungen</strong><br><span class="klein">Richtwert: ~35 Min./Woche je Person</span></span></label>
+    <label class="opt"><input type="checkbox" value="40" data-name="Wiederkehrende E-Mails &amp; Kundenanfragen" checked><span><strong>Wiederkehrende E-Mails &amp; Standard-Anfragen</strong><br><span class="klein">Richtwert: ~40 Min./Woche je Person</span></span></label>
+    <label class="opt"><input type="checkbox" value="25" data-name="Protokolle, Berichte &amp; Dokumentation"><span><strong>Protokolle, Berichte &amp; Dokumentation</strong><br><span class="klein">Richtwert: ~25 Min./Woche je Person</span></span></label>
+    <label class="opt"><input type="checkbox" value="25" data-name="Checklisten, Vorlagen &amp; Einarbeitung"><span><strong>Checklisten, Vorlagen &amp; internes Wissen</strong><br><span class="klein">Richtwert: ~25 Min./Woche je Person</span></span></label>
+    <label class="opt"><input type="checkbox" value="20" data-name="Website-, Stellen- &amp; Social-Media-Texte"><span><strong>Stellenanzeigen, Website- &amp; Social-Media-Texte</strong><br><span class="klein">Richtwert: ~20 Min./Woche je Person</span></span></label>
+    <label class="opt"><input type="checkbox" value="30" data-name="Belege, Listen &amp; Daten vorsortieren"><span><strong>Belege, Tabellen &amp; Listen vorsortieren</strong><br><span class="klein">Richtwert: ~30 Min./Woche je Person</span></span></label>
+  </div>
+</div>
+
+<div class="feld">
+  <label class="kopf" for="ziel">Was ist Ihnen für den Start am wichtigsten?</label>
+  <select id="ziel">
+    <option value="impuls">Schneller Überblick in 90 Minuten (Erstorientierung)</option>
+    <option value="team" selected>Praxis-Workshop für das Team an echten Aufgaben</option>
+    <option value="chef">Strategie, Datenschutz, klare KI-Regeln &amp; ROI für die Leitung</option>
+  </select>
+</div>
+
+<div class="hinweis">
+  <strong>Transparenz-Hinweis:</strong> Alle Angaben bleiben ausschließlich lokal in Ihrem Browser. Es werden keine Daten gespeichert oder übertragen. Die Werte sind konservative Beispielrechnungen zur Orientierung, keine garantierten Ergebnisse.
+</div>
+</div>
+
+<aside class="erg" aria-live="polite">
+  <h2>2. Ihre Orientierung</h2>
+  <p class="klein">Geschätztes Potenzial (Richtwert, konservativ gerechnet):</p>
+  <div class="zahl" id="stundenWoche">–</div>
+  <p id="stundenMonat" class="klein">–</p>
+
+  <div class="box-innen">
+    <h3 id="empfTitel">Empfohlenes Format</h3>
+    <p id="empfText">–</p>
+  </div>
+
+  <div class="box-innen" id="sensibelHinweis" style="display:none">
+    <h3>Hinweis für sensible Branchen</h3>
+    <p class="klein">In Praxen und Kanzleien arbeiten wir strikt mit allgemeinen Verwaltungs- und Organisationsbeispielen – ohne personenbezogene Patienten- oder Mandantendaten.</p>
+  </div>
+
+  <a class="btn" id="mailBtn" href="mailto:vertrieb@projektex.de">Unverbindliches Erstgespräch anfragen</a>
+  <button class="btn sek" type="button" id="copyBtn">Kurz-Auswertung kopieren</button>
+  <p class="klein" id="copyStatus" style="margin-top:8px;min-height:1.2em"></p>
+</aside>
+</div></section>
+
+<script>
+(function(){
+  var brancheEl = document.getElementById("branche");
+  var teamEl = document.getElementById("team");
+  var teamVal = document.getElementById("teamVal");
+  var zielEl = document.getElementById("ziel");
+  var stundenWoche = document.getElementById("stundenWoche");
+  var stundenMonat = document.getElementById("stundenMonat");
+  var empfTitel = document.getElementById("empfTitel");
+  var empfText = document.getElementById("empfText");
+  var sensibel = document.getElementById("sensibelHinweis");
+  var mailBtn = document.getElementById("mailBtn");
+  var copyBtn = document.getElementById("copyBtn");
+  var copyStatus = document.getElementById("copyStatus");
+  var kontakt = "vertrieb@projektex.de";
+  var letzteZusammenfassung = "";
+
+  function berechne(){
+    var team = parseInt(teamEl.value, 10) || 1;
+    teamVal.textContent = team + (team === 1 ? " Person" : " Personen");
+    var boxes = document.querySelectorAll("#aufgaben input[type=checkbox]:checked");
+    var minProPerson = 0;
+    var namen = [];
+    boxes.forEach(function(b){
+      minProPerson += parseInt(b.value, 10) || 0;
+      namen.push(b.getAttribute("data-name"));
+    });
+    // Konservativer Faktor 0,75 (nicht jede Person macht jede Aufgabe in vollem Umfang)
+    var gesamtMin = Math.round(minProPerson * team * 0.75);
+    var stdWoche = (gesamtMin / 60).toFixed(1).replace(".", ",");
+    var stdMonat = ((gesamtMin / 60) * 4.2).toFixed(0);
+    stundenWoche.textContent = stdWoche + " Std. / Woche";
+    stundenMonat.textContent = "≈ " + stdMonat + " Stunden pro Monat im gesamten Team (Orientierungswert)";
+
+    var branche = brancheEl.value;
+    var ziel = zielEl.value;
+    var istSensibel = (branche.indexOf("Arzt") !== -1 || branche.indexOf("Steuer") !== -1);
+    sensibel.style.display = istSensibel ? "block" : "none";
+
+    var formatTitel = "Halbtages-Workshop: KI-Grundlagen & Prompting (Modul 1)";
+    var formatText = "Ideal für Teams, die in 3–4 Stunden direkt an echten Aufgaben üben und sofort mit fertigen Vorlagen starten wollen.";
+    if (ziel === "impuls" || team <= 3) {
+      formatTitel = "KI-Impuls für KMU (90 Minuten, online oder vor Ort)";
+      formatText = "Kompakter Einstieg für Inhaber und kleine Teams: Live-Beispiele, klare Datenschutz-Leitplanken und ein kurzer Check Ihrer 3 größten Zeitfresser.";
+    } else if (ziel === "chef" || istSensibel) {
+      formatTitel = "Chef-Workshop: KI-Strategie, Datenschutz & ROI (Modul 3)";
+      formatText = "Fokus auf klare Spielregeln, Datenschutz-Grenzen, EU-AI-Act-Orientierung und eine priorisierte Roadmap für die ersten Pilotprojekte.";
+    } else if (team >= 10 && namen.length >= 4) {
+      formatTitel = "Tages-Workshop: KI-Automatisierung in Vertrieb & Backoffice (Modul 2)";
+      formatText = "Für größere Teams mit mehreren Zeitfressern: Wir bauen direkt erste wiederkehrende Abläufe und priorisieren 2–3 konkrete Umsetzungsprojekte.";
+    }
+    empfTitel.textContent = formatTitel;
+    empfText.textContent = formatText;
+
+    var aufgabenTxt = namen.length ? namen.join(", ") : "noch offen";
+    letzteZusammenfassung =
+      "Branche: " + branche + "\n" +
+      "Teamgröße (Büro/Orga): " + team + " Personen\n" +
+      "Ausgewählte Zeitfresser: " + aufgabenTxt + "\n" +
+      "Geschätzter Orientierungswert: ca. " + stdWoche + " Std./Woche (~" + stdMonat + " Std./Monat)\n" +
+      "Empfohlenes Format: " + formatTitel;
+
+    var subject = "KI-Workshop Anfrage (" + branche + ")";
+    var mailBody =
+      "Hallo Herr Kelberer,\n\n" +
+      "ich habe gerade den KI-Zeitersparnis-Check ausgefüllt und interessiere mich für ein kurzes, unverbindliches Erstgespräch:\n\n" +
+      letzteZusammenfassung + "\n\n" +
+      "Wann passt es Ihnen für ein kurzes Gespräch?\n\nViele Grüße\n";
+    mailBtn.href = "mailto:" + kontakt + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(mailBody);
+  }
+
+  brancheEl.addEventListener("change", berechne);
+  teamEl.addEventListener("input", berechne);
+  zielEl.addEventListener("change", berechne);
+  document.getElementById("aufgaben").addEventListener("change", berechne);
+  copyBtn.addEventListener("click", function(){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(letzteZusammenfassung).then(function(){
+        copyStatus.textContent = "Kurz-Auswertung in die Zwischenablage kopiert.";
+      }).catch(function(){
+        copyStatus.textContent = "Kopieren nicht möglich. Bitte direkt den E-Mail-Button nutzen.";
+      });
+    } else {
+      copyStatus.textContent = "Bitte direkt den E-Mail-Button nutzen.";
+    }
+  });
+  berechne();
+})();
+</script>
+<footer><div class="wrap">© 2026 PROJEKT EX – AI Academy · Eugen Kelberer · <a href="https://projektex.de">projektex.de</a> · <a href="https://projektex.de/impressum">Impressum</a> · <a href="https://projektex.de/datenschutz">Datenschutz</a> · Stand 28.12.2026</div></footer>
+</body>
+</html>
