@@ -314,3 +314,13 @@
 @media (prefers-reduced-motion: reduce) { .pp-view, .pp-chip, .pp-card, .pp-card .pr i, .pp-steps li, .pp-steps li span { transition: none; } .pp-card.flash { animation: none; } }
 .pb-sub, .pb-sub + .pb { margin-top: clamp(72px, 12vh, 140px); }
 .pb-lead { max-width: 640px; margin: -6px 0 clamp(28px, 4vw, 44px); font-size: 17px; line-height: 1.5; color: #6E6E73; }
+
+/* V2.0 Upgrade: NIVORA Produkt-Thumbnails & Lagerstatus-Badges */
+.ck-prod, .ck-al-prod { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.ck-pimg { width: 38px; height: 38px; border-radius: 9px; object-fit: cover; background: #fff; border: 1px solid rgba(255,255,255,.16); flex-shrink: 0; padding: 2px; }
+.ck-pimg-s { width: 34px; height: 34px; border-radius: 8px; }
+.ck-st-wrap { display: inline-flex; align-items: center; gap: 8px; flex-wrap: nowrap; }
+.ck-sbadge { display: inline-flex; align-items: center; padding: 2px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 700; letter-spacing: .01em; white-space: nowrap; }
+.ck-sbadge.ok { background: rgba(126,226,184,.14); color: #7EE2B8; border: 1px solid rgba(126,226,184,.28); }
+.ck-sbadge.low { background: rgba(255,154,138,.15); color: #FF9A8A; border: 1px solid rgba(255,154,138,.32); }
+.ck-sbadge.ord { background: rgba(143,211,255,.15); color: #8FD3FF; border: 1px solid rgba(143,211,255,.32); }

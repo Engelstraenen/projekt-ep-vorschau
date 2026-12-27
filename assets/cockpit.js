@@ -6,6 +6,11 @@
     ['Altitude 96', 'Ski', 890, 14, 10, 1.0], ['Freeride 106', 'Ski', 940, 6, 8, .7], ['Apex 88', 'Ski', 760, 22, 8, .8],
     ['Glacier Shell', 'Bekleidung', 520, 9, 12, 1.4], ['Summit Shell', 'Bekleidung', 495, 31, 12, 1.1], ['Alpine Pants', 'Bekleidung', 320, 18, 15, 1.2], ['Ivory Shell', 'Bekleidung', 540, 4, 6, .6],
     ['Vista Pro', 'Accessoires', 185, 46, 20, 1.6], ['Apex Helmet', 'Accessoires', 225, 12, 15, 1.0], ['Junior Helmet', 'Accessoires', 129, 27, 10, .7]];
+  const P_IMG = [
+    '../../assets/nivora-img/ski.webp', '../../assets/nivora-img/ski.webp', '../../assets/nivora-img/ski.webp',
+    '../../assets/nivora-img/shell-glacier.webp', '../../assets/nivora-img/shell-summit.webp', '../../assets/nivora-img/alpine-pants.webp', '../../assets/nivora-img/shell-ivory.webp',
+    '../../assets/nivora-img/helmet.webp', '../../assets/nivora-img/helmet.webp', '../../assets/nivora-img/helmet.webp'
+  ];
   const CATS = ['Alle', 'Ski', 'Bekleidung', 'Accessoires'];
   const PER = { '7': { n: 7, lab: (i) => ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][i], name: 'letzte 7 Tage', unit: 'Tag' },
     '30': { n: 30, lab: (i) => (i % 5 === 0 ? `${i + 1}.` : ''), name: 'letzte 30 Tage', unit: 'Tag' },
@@ -83,12 +88,18 @@
       rows.sort((a, b) => (a[S.sort] - b[S.sort]) * S.dir);
       $$('[data-sort]').forEach((b) => { b.dataset.on = b.dataset.sort === S.sort ? (S.dir < 0 ? 'down' : 'up') : ''; });
       const smax = Math.max(...P.map((x) => x[3]));
-      $('.ck-tbl tbody').innerHTML = rows.map((r) => `<tr><th scope="row"><span>${r.n}</span><small>${r.c}</small></th><td>${num(r.u)}</td><td>${eur(r.r)}</td><td><span class="ck-st ${r.s < r.m && !S.ordered.has(r.i) ? 'low' : ''}"><i style="width:${r.s / smax * 100}%"></i><em style="left:${r.m / smax * 100}%"></em></span><b>${r.s}</b></td></tr>`).join('');
+      $('.ck-tbl tbody').innerHTML = rows.map((r) => {
+        const isLow = r.s < r.m && !S.ordered.has(r.i);
+        const isOrd = S.ordered.has(r.i);
+        const stCls = isOrd ? 'ord' : isLow ? 'low' : 'ok';
+        const stLbl = isOrd ? 'Bestellt' : isLow ? 'Nachbestellen' : 'Auf Lager';
+        return `<tr><th scope="row"><div class="ck-prod"><img class="ck-pimg" src="${P_IMG[r.i]}" alt="${r.n}" width="38" height="38"><div><span>${r.n}</span><small>${r.c}</small></div></div></th><td>${num(r.u)}</td><td>${eur(r.r)}</td><td><div class="ck-st-wrap"><span class="ck-st ${isLow ? 'low' : ''}"><i style="width:${r.s / smax * 100}%"></i><em style="left:${r.m / smax * 100}%"></em></span><b>${r.s}</b><span class="ck-sbadge ${stCls}">${stLbl}</span></div></td></tr>`;
+      }).join('');
       // Warnungen
       const low = sel().filter((i) => P[i][3] < P[i][4]);
       $('.ck-cnt').textContent = low.filter((i) => !S.ordered.has(i)).length + ' offen';
       $('.ck-al').innerHTML = low.length ? low.map((i) => { const need = P[i][4] * 2 - P[i][3]; const done = S.ordered.has(i);
-        return `<li class="${done ? 'done' : ''}"><div><b>${P[i][0]}</b><small>${P[i][3]} auf Lager · Mindestbestand ${P[i][4]}</small></div><button type="button" data-ord="${i}" ${done ? 'disabled' : ''}>${done ? 'Bestellt ✓' : `${need} Stück bestellen`}</button></li>`; }).join('') : '<li class="ok"><div><b>Alles im grünen Bereich</b><small>Kein Artikel unter Mindestbestand</small></div></li>';
+        return `<li class="${done ? 'done' : ''}"><div class="ck-al-prod"><img class="ck-pimg ck-pimg-s" src="${P_IMG[i]}" alt="${P[i][0]}" width="34" height="34"><div><b>${P[i][0]}</b><small>${P[i][3]} auf Lager · Mindestbestand ${P[i][4]}</small></div></div><button type="button" data-ord="${i}" ${done ? 'disabled' : ''}>${done ? 'Bestellt ✓' : `${need} Stück bestellen`}</button></li>`; }).join('') : '<li class="ok"><div><b>Alles im grünen Bereich</b><small>Kein Artikel unter Mindestbestand</small></div></li>';
     };
     root.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return;
