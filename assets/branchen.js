@@ -10,6 +10,7 @@
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[data-bx-name]');
     if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (!a.target) return; // Karten ohne target (Technik-/Minimal-Paare) fuehren direkt zur Vollbild-Ansicht /demo/
     e.preventDefault(); last = a;
     const d = a.dataset;
     img.src = d.bxBild; img.alt = 'Startseite von ' + d.bxName;

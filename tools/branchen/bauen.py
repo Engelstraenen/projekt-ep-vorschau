@@ -102,7 +102,9 @@ def karte(ref, pre, mit_branche=True):
                 '<span class="bx2-t"><b>' + E(r['name']) + '</b><small>' + E(r['label']) + '</small></span><span class="bx-badge bx-' + r['art'] + '">' + BADGE[r['art']] + '</span></summary>'
                 '<div class="bx2-body"><img src="' + img + '" alt="Startseite von ' + E(r['name']) + '" width="960" height="600" loading="lazy" decoding="async"><p>' + E(r['kurz']) + '</p>'
                 '<p class="bx-acts"><a class="btn small" href="' + href + '" target="_blank" rel="noopener">Website öffnen ↗</a>' + (('<a class="bx-sec" href="' + bh + '">Zur Branchenseite</a>') if bh else '') + '</p></div></details></li>')
-    return ('<li class="bx-card"><a class="bx-link" href="' + href + '" target="_blank" rel="noopener"' + attrs + '>'
+    # Technik-/Minimal-Paare oeffnen die zentrale Vollbild-Ansicht /demo/ im selben Tab (WS-36)
+    ziel = '' if r.get('viewer') else ' target="_blank" rel="noopener"'
+    return ('<li class="bx-card"><a class="bx-link" href="' + href + '"' + ziel + attrs + '>'
             '<span class="bx-img' + ph + '" aria-hidden="true"><img src="' + img + '" alt="Startseite von ' + E(r['name']) + '" width="960" height="600" loading="lazy" decoding="async"></span>'
             '<span class="bx-t"><b>' + E(r['name']) + '</b><small>' + E(r['label']) + '</small></span>'
             '<span class="bx-badge bx-' + r['art'] + '">' + BADGE[r['art']] + '</span></a></li>')

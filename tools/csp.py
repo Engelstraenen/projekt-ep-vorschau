@@ -14,6 +14,8 @@ META_RE = re.compile(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?')
 
 BASE = ["default-src 'self'", "style-src 'self' 'unsafe-inline'", "img-src 'self' data: blob:",
         "media-src 'self' blob:", "font-src 'self'", "connect-src 'self'", "object-src 'none'",
+        # Zentrale Demo-Ansicht /demo/ bettet GitHub-Pages-Demos ein (WS-36)
+        "frame-src 'self' https://engelstraenen.github.io",
         "base-uri 'self'", "form-action 'self'", "manifest-src 'self'", "worker-src 'self' blob:",
         "upgrade-insecure-requests"]
 # Aktives Tracking (nur nach Opt-in geladen): GA4 G-6WK6F346T0 (live seit 20.12.2026)
