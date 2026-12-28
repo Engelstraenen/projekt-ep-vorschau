@@ -42,7 +42,7 @@
   document.title = demo.name + ' | PROJEKT EX';
   // Einzelansicht: Einträge ohne Minimal-Fassung zeigen keinen Technik-/Minimal-Schalter
   const single = !demo.minimal;
-  if (single) seg.hidden = true;
+  if (single) { seg.hidden = true; seg.style.display = 'none'; } // .dv-seg setzt display:inline-flex und würde [hidden] überstimmen
   let current = !single && params.get('v') === 'minimal' ? 'minimal' : 'technik';
   const frames = {};
 
