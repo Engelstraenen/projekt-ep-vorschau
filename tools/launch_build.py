@@ -60,6 +60,7 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://projektex.de/sitemap.xml
+Sitemap: https://projektex.de/ki/sitemap.xml
 """
 
 S = re.S
