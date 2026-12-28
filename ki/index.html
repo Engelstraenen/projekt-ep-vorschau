@@ -71,7 +71,8 @@ th{background:var(--h);color:var(--p)}
 .newsbox li{margin:6px 0}
 
 /* WS-39: Bilder */
-.hero-split{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero-split{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center}
+@media (min-width:861px){.hero-split .hero-btns{flex-wrap:nowrap}.hero-split .hero-btns .btn{white-space:nowrap;padding-left:18px;padding-right:18px}}
 .hero-split .hero-text{min-width:0}
 .hero-bild{margin:0;border-radius:4px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 18px 44px rgba(4,16,32,.38);background:rgba(255,255,255,.06)}
 .hero-bild img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
