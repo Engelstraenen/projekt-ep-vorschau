@@ -1,10 +1,10 @@
 # PROJEKT EX
 
-> Webdesign-Agentur aus Ratingen für Websites, SEO & AEO (KI-Sichtbarkeit), KI-Assistenten, Automatisierung und Design. Das Angebot richtet sich ausschließlich an Unternehmen (B2B). Alle Preise gelten netto zuzüglich gesetzlicher Umsatzsteuer.
+> Webdesign-Agentur aus Ratingen für Websites, SEO & AEO (KI-Sichtbarkeit), KI-Assistenten, Automatisierung und Design. Das Angebot richtet sich ausschließlich an Unternehmen (B2B), vor allem kleine und mittlere Betriebe. Öffentliche Auftraggeber auf Anfrage. Alle Preise gelten netto zuzüglich gesetzlicher Umsatzsteuer.
 
-PROJEKT EX ist eine Marke der Engelstränen UG (haftungsbeschränkt) i. G. mit Sitz in der Gothaerstr. 31, 40880 Ratingen. Kundinnen und Kunden schreiben an kontakt@projektex.de oder rufen +49 1520 4388945 an; am Telefon antwortet ein KI-Assistent. Erreichbarkeit: Mo–So, 24 Stunden. Das Erstgespräch ist kostenlos.
+PROJEKT EX ist eine Marke der Engelstränen UG (haftungsbeschränkt) i. G. mit Sitz in der Gothaerstr. 31, 40880 Ratingen. Einsatzgebiet: Ratingen, Kreis Mettmann, Düsseldorf, ganz NRW und der deutschsprachige Raum (DACH). Erstgespräche laufen telefonisch oder online. Kundinnen und Kunden schreiben an kontakt@projektex.de oder rufen +49 1520 4388945 an; am Telefon antwortet ein KI-Assistent. Erreichbarkeit: Mo–So, 24 Stunden. Das Erstgespräch ist kostenlos.
 
-Diese Datei beschreibt nur öffentliche Angaben der Website https://projektex.de/. Demos und Mustermarken auf der Website sind fiktiv und keine Kundenreferenzen.
+Diese Datei beschreibt nur öffentliche Angaben der Website https://projektex.de/. Echte Kundenprojekte sind auf der Website als „Kundenprojekt“ gekennzeichnet. Demos und Mustermarken sind fiktiv und keine Kundenreferenzen.
 
 ## Leistungen
 
@@ -30,7 +30,7 @@ Diese Datei beschreibt nur öffentliche Angaben der Website https://projektex.de
 
 Alle Beträge entsprechen der öffentlichen Preisübersicht unter [https://projektex.de/preise](https://projektex.de/preise) (verbindliche Beträge und Umfang stehen im individuellen Angebot; Bundle-Konditionen bei Kombination mehrerer Leistungen auf Anfrage):
 
-- Websites: Kennenlernpreis Website 500 € netto (One Pager, Website oder Shop mit CMS, egal welches Design); Serverumzug und Einrichtung ab 199 € netto einmalig; Optimierung bestehender Seiten auf Anfrage.
+- Websites: Kennenlernpreis Website 500 € netto (One Pager, Website oder Shop mit CMS, egal welches Design); Serverumzug und Einrichtung ab 199 € netto einmalig; Optimierung bestehender Seiten auf Anfrage. Zu jedem Paket gehört eine monatliche Wartungspauschale; Umfang, Preis, Beginn, Laufzeit und Kündigung stehen vorher im Angebot.
 - SEO & Sichtbarkeit: Einrichtungsgebühr 900 € netto einmalig; laufende Betreuung 300 € netto / Monat.
 - Systeme & Dashboards: Dashboard-Design ab 500 € netto; Telefon-Agent-Dashboard 500 € netto; Live World Design, Warenwirtschaftssystem und Personalwirtschaftssystem jeweils ab 1.000 € netto (Hosting und Drittanbindungen wie DHL/DATEV nach Aufwand).
 - KI-Agenten (nur im Abo, ohne Einrichtungsgebühr, 12 Monate Mindestlaufzeit, 7 Tage kostenlos und unverbindlich testen): Telefon-Agent Basic 199 € / Monat (ca. 500 Min.), Medium 299 € / Monat (ca. 1.200 Min.), Expert 449 € / Monat (ca. 2.500 Min.); WhatsApp-Agent 129 € / Monat (zzgl. Meta-Fremdgebühren); Website-Chat-Agent 129 € / Monat; E-Mail-Agent 99 € / Monat; Büro-Agent 179 € / Monat; individueller Agent auf Anfrage.
@@ -43,14 +43,30 @@ Alle Beträge entsprechen der öffentlichen Preisübersicht unter [https://proje
 
 ## Orientierung
 
-- [Ablauf](https://projektex.de/prozess): Nach der Anfrage ein kostenloses Erstgespräch, danach 2–3 Moodboards, anschließend Umsetzung mit persönlichem Tracking-Link bis zum Livegang.
+- [Ablauf](https://projektex.de/prozess): Nach der Anfrage ein kostenloses Erstgespräch, dann ein Angebot mit Ergebnis, Zeitrahmen und Budget, nach dem Auftrag 2–3 Moodboards, anschließend Umsetzung mit persönlichem Tracking-Link bis zum Livegang, danach Wartung und Änderungen.
 - [FAQ](https://projektex.de/faq): Häufige Fragen zu Ablauf, Preisen und Leistungen.
 - [Preise](https://projektex.de/preise): Vollständige öffentliche Preisübersicht (B2B, netto).
+
+## Kundenprojekte
+
+Auf der [Startseite](https://projektex.de/) als Kundenprojekt gekennzeichnete Websites:
+
+- Edelmatt Wohnkonzepte (Spachteltechniken)
+- BAU Facility Services (Facility Management und Hausmeisterservice)
+- Service Point (Gebäudereinigung)
+- Fahrschule Neandertal (Fahrschule)
+- Car Service TAN (Lackiererei und Karosserie)
+- Dr. Schiwago (Gastronomie)
+- NANIWA (Ramen und Sushi)
+
+## Häufige Frage zu AEO
+
+- Was bedeutet AEO bei PROJEKT EX? AEO heißt Sichtbarkeit in KI-Antworten. Inhalte werden so strukturiert, dass KI-Assistenten wie ChatGPT, Gemini oder Perplexity klar erkennen, was ein Unternehmen anbietet, für wen und wo. Eine Nennung lässt sich dabei nicht garantieren. AEO ist Teil der Leistung SEO & Sichtbarkeit.
 
 ## Kernseiten, Branchen und Regionen
 
 - [KI-Agentur](https://projektex.de/ki-agentur): KI-Telefonassistenten, Chatbots und Prozessautomatisierung für Unternehmen.
-- [Website-Kosten](https://projektex.de/website-kosten): Überblick zu Kostenfaktoren, Paketen und Eröffnungsangebot für Firmenwebsites.
+- [Website-Kosten](https://projektex.de/website-kosten): Überblick zu Kostenfaktoren, Paketen und Kennenlernpreis für Firmenwebsites.
 - [Webdesign Ratingen](https://projektex.de/webdesign-ratingen): Lokale Webdesign-Agentur in Ratingen für Handwerk, Dienstleister und Mittelstand.
 - [Webdesign Düsseldorf](https://projektex.de/webdesign-duesseldorf): Webdesign, SEO und KI-Lösungen für Unternehmen in Düsseldorf und Umgebung.
 - [Branchen](https://projektex.de/branchen): Branchenbeispiele und Musterwebsites für Handwerk, Praxen, Kanzleien, Gastronomie und Dienstleister.
