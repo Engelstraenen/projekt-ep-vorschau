@@ -271,6 +271,15 @@
       "bild": "img/websites/lumen-poster-960.webp",
       "kurz": "Zahnarztpraxis in Hellblau und Weiß, Milchglas über bewegten Praxis-Clips."
     },
+    "angerhaus-technik": {
+      "name": "ANGERHAUS Immobilien",
+      "label": "Immobilien · Technik & Minimal",
+      "art": "demo",
+      "href": "demo/?p=angerhaus",
+      "bild": "img/websites/angerhaus-technik-960.webp",
+      "kurz": "Maklerbüro in Ratingen: vom Grundstück zum Haus in einer durchgehenden 3D-Szene, Etagen auseinanderziehen und Wohnungen begehen. Mit Schalter zwischen Technik-Fassung mit 3D und ruhiger Minimal-Fassung.",
+      "viewer": true
+    },
     "quartier": {
       "name": "QUARTIER AERO",
       "label": "Immobilien",
@@ -1273,7 +1282,8 @@
       "gruppe": "immobilien",
       "name": "Immobilien und Neubauprojekte",
       "refs": [
-        "quartier"
+        "quartier",
+        "angerhaus-technik"
       ],
       "title": "Website für Immobilienprojekte in Ratingen | PROJEKT EX",
       "meta": "Websites für Neubauprojekte und Immobilien: 3D-Kamerafahrt, Wohnungen und Ausstattung, Exposé anfragen. Live-Demo QUARTIER AERO.",

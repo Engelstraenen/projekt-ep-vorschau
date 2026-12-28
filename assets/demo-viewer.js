@@ -5,6 +5,7 @@
     'lademeter-schwarm': { name: 'Lademeter · Schwarm', technik: 'https://engelstraenen.github.io/lademeter-schwarm-site/', minimal: 'https://engelstraenen.github.io/lademeter-schwarm-site/minimal/' },
     'lademeter-weltrad': { name: 'Lademeter · Weltrad', technik: 'https://engelstraenen.github.io/lademeter-weltrad-site/', minimal: 'https://engelstraenen.github.io/lademeter-weltrad-site/minimal/' },
     'lademeter-kiste':   { name: 'Lademeter · Eine Kiste', technik: 'https://engelstraenen.github.io/lademeter-kiste-site/', minimal: 'https://engelstraenen.github.io/lademeter-kiste-site/minimal/' },
+    'angerhaus':         { name: 'ANGERHAUS Immobilien', technik: 'https://engelstraenen.github.io/angerhaus-site/', minimal: 'https://engelstraenen.github.io/angerhaus-site/minimal/' },
   };
   const LABEL = { technik: 'Technik', minimal: 'Minimal' };
 
